@@ -1,0 +1,93 @@
+format = """
+$username\
+$hostname\
+$directory\
+$git_branch\
+$git_state\
+$git_status\
+$line_break\
+$python\
+$jobs\
+$cmd_duration\
+$status\
+$shlvl\
+$character"""
+
+[username]
+format = '([$user]($style)@)'
+style_user = 'bold bright-green'
+aliases = { "mcompton" = '' }
+
+[hostname]
+format = '[$hostname]($style):'
+style = 'bold cyan'
+
+[directory]
+# Uses unicode zero-width space to set the style between regular and read only
+format = '[​]($style)[$read_only]($read_only_style)[$path](prev_fg)'
+read_only = '​'
+read_only_style = 'bold red'
+fish_style_pwd_dir_length = 1
+style = "bold blue"
+truncate_to_repo = false
+truncation_length = 8
+truncation_symbol = '…/'
+
+[git_branch]
+format = "[ $branch]($style)"
+style = "bold bright-purple"
+
+[git_state]
+format = '\([$state( $progress_current/$progress_total)]($style)\) '
+style = "bold bright-purple"
+
+[git_status]
+# Treats conflicted through deleted as a generic "modified" with a * indicator,
+# each is set to unicode zero-width space so they don't show up in the prompt
+#format = "[[(*$conflicted$untracked$modified$staged$renamed$deleted)]($style)($ahead_behind$stashed)]($style)"
+#format = "[($ahead_behind$stashed)[(*$all_status)]($style)]($style)"
+format = "[$ahead_behind(△$conflicted$deleted$renamed$modified$typechanged$staged$untracked)($stashed)]($style)"
+#style = "bold 218"
+style = "bold white"
+conflicted = "​"
+untracked = "​"
+modified = "​"
+staged = "​"
+renamed = "​"
+deleted = "​"
+ahead = '↑'
+behind = '↓'
+stashed = "≡"
+
+[python]
+format = "[$virtualenv]($style) "
+style = "bright-black"
+
+[jobs]
+symbol = '⧾'
+format = '[$number$symbol]($style) '
+style = "bold green"
+
+[cmd_duration]
+format = "([$duration]($style) )"
+style = "bold yellow"
+
+[status]
+style = 'bold red'
+success_style = 'hidden'
+format = '[$int‼ ]($style)'
+map_symbol = true
+disabled = false
+
+[shlvl]
+disabled = false
+format = '[$symbol](bold white)'
+repeat = true
+symbol = '❯'
+repeat_offset = 1
+threshold = 0
+
+[character]
+success_symbol = "[❯](bold white)"
+error_symbol = "[❯](bold red)"
+vimcmd_symbol = "[❮](bold green)"
