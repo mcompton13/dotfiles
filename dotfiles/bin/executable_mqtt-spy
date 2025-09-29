@@ -1,0 +1,4 @@
+#!/bin/sh
+
+java -jar ~/bin/mqtt-spy-1.0.0.jar
+

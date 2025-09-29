@@ -1,0 +1,38 @@
+#!/bin/bash
+
+#set -e
+#path="$1"
+#shift 1
+#while [[ $path != / ]];
+#do
+#    find "$path" -maxdepth 1 -mindepth 1 "$@"
+#    path="$(cd $path/..; pwd)"
+#done
+
+find-up-dir()
+{
+    local DIR_NAME_TO_FIND="${1}"
+    local CURRENT_PATH=$(pwd)
+    local RESULT=""
+
+    while [ "${CURRENT_PATH}" != "/" ] && [ -z "${RESULT}" ];
+    do
+        RESULT=$(/usr/bin/find "${CURRENT_PATH}" -maxdepth 1 -mindepth 1 -type d -name "${DIR_NAME_TO_FIND}")
+        CURRENT_PATH=$(cd "${CURRENT_PATH}/.."; pwd)
+    done
+    
+    if [ ! -z "${RESULT}" ]; then
+        echo ${RESULT}
+    fi
+}
+
+find-up-dir ${1}
+
+RELEASE_INFO_DIR=$(find-up-dir ReleaseInfo)
+GIT_DIR=$(find-up-dir .git)
+NOT_FOUND_DIR=$(find-up-dir "space dir")
+
+echo ${RELEASE_INFO_DIR}
+echo ${GIT_DIR}
+echo $NOT_FOUND_DIR
+
