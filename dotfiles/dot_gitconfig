@@ -43,3 +43,16 @@
 
 [alias]
   root = rev-parse --show-toplevel
+
+[safe]
+  bareRepository = explicit
+
+[init]
+  defaultBranch = main
+
+[pull]
+  rebase = true
+
+[merge]
+  ff = only
+
