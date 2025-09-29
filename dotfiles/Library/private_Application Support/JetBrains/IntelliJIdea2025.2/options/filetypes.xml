@@ -1,0 +1,10 @@
+<application>
+  <component name="FileTypeManager" version="19">
+    <extensionMap>
+      <mapping pattern="mcp.json" type="JSON5" />
+      <mapping ext="mobileconfig" type="PLAIN_TEXT" />
+      <mapping ext="wsdd" type="XML" />
+      <mapping ext="xjb" type="XML" />
+    </extensionMap>
+  </component>
+</application>

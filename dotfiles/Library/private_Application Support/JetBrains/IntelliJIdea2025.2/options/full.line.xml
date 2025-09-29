@@ -1,0 +1,13 @@
+<application>
+  <component name="DownloadModelConsentState">
+    <option name="lastNotificationTimestamps">
+      <map>
+        <entry language="HCL-Terraform" lastNotificationTimestamp="1751377221560" />
+        <entry language="Python" lastNotificationTimestamp="1735330861005" />
+      </map>
+    </option>
+  </component>
+  <component name="InlineShortcutChoice">
+    <option name="choiceShownTimes" value="50" />
+  </component>
+</application>

@@ -1,0 +1,50 @@
+<templateSet group="Logger">
+  <template name="logt" value="$LOGGER$.$LOGMETHOD$&quot;$LOGMSG$$END$&quot;);" description="Log a message at TRACE level" toReformat="false" toShortenFQNames="true">
+    <variable name="LOGGER" expression="variableOfType(&quot;org.slf4j.Logger&quot;)" defaultValue="" alwaysStopAt="false" />
+    <variable name="LOGMETHOD" expression="&quot;trace(&quot;" defaultValue="" alwaysStopAt="false" />
+    <variable name="LOGMSG" expression="concat(methodName(), &quot;(): &quot;)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_STATEMENT" value="true" />
+    </context>
+  </template>
+  <template name="logd" value="$LOGGER$.$LOGMETHOD$(&quot;$LOGMSG$$END$&quot;);" description="Log a message at DEBUG level" toReformat="false" toShortenFQNames="true">
+    <variable name="LOGGER" expression="variableOfType(&quot;org.slf4j.Logger&quot;)" defaultValue="" alwaysStopAt="false" />
+    <variable name="LOGMETHOD" expression="&quot;debug&quot;" defaultValue="debug" alwaysStopAt="false" />
+    <variable name="LOGMSG" expression="concat(methodName(), &quot;(): &quot;)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_STATEMENT" value="true" />
+    </context>
+  </template>
+  <template name="logi" value="$LOGGER$.$LOGMETHOD$&quot;$LOGMSG$$END$&quot;);" description="Log a message at INFO level" toReformat="false" toShortenFQNames="true">
+    <variable name="LOGGER" expression="variableOfType(&quot;org.slf4j.Logger&quot;)" defaultValue="" alwaysStopAt="false" />
+    <variable name="LOGMETHOD" expression="&quot;info(&quot;" defaultValue="" alwaysStopAt="false" />
+    <variable name="LOGMSG" expression="concat(methodName(), &quot;(): &quot;)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_STATEMENT" value="true" />
+    </context>
+  </template>
+  <template name="logm" value="$LOGGER$.$LOGMETHOD$&quot;$LOGMSG$$END$&quot;);" description="Log a message at MATT DEBUG level" toReformat="false" toShortenFQNames="true">
+    <variable name="LOGGER" expression="variableOfType(&quot;org.slf4j.Logger&quot;)" defaultValue="" alwaysStopAt="false" />
+    <variable name="LOGMETHOD" expression="&quot;info(/*XXX: REMOVE!*/&quot;" defaultValue="" alwaysStopAt="false" />
+    <variable name="LOGMSG" expression="concat(methodName(), &quot;(): MATT: &quot;)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_STATEMENT" value="true" />
+    </context>
+  </template>
+  <template name="logw" value="$LOGGER$.$LOGMETHOD$&quot;$LOGMSG$$END$&quot;);" description="Log a message at WARN level" toReformat="false" toShortenFQNames="true">
+    <variable name="LOGGER" expression="variableOfType(&quot;org.slf4j.Logger&quot;)" defaultValue="" alwaysStopAt="false" />
+    <variable name="LOGMETHOD" expression="&quot;warn(&quot;" defaultValue="" alwaysStopAt="false" />
+    <variable name="LOGMSG" expression="concat(methodName(), &quot;(): &quot;)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_STATEMENT" value="true" />
+    </context>
+  </template>
+  <template name="loge" value="$LOGGER$.$LOGMETHOD$&quot;$LOGMSG$$END$&quot;);" description="Log a message at ERROR level" toReformat="false" toShortenFQNames="true">
+    <variable name="LOGGER" expression="variableOfType(&quot;org.slf4j.Logger&quot;)" defaultValue="" alwaysStopAt="false" />
+    <variable name="LOGMETHOD" expression="&quot;error(&quot;" defaultValue="" alwaysStopAt="false" />
+    <variable name="LOGMSG" expression="concat(methodName(), &quot;(): &quot;)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_STATEMENT" value="true" />
+    </context>
+  </template>
+</templateSet>

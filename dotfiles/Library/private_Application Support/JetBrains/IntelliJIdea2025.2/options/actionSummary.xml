@@ -1,0 +1,1402 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="$Copy">
+      <i c="45" l="1757972296976" />
+    </e>
+    <e n="$Cut">
+      <i c="2" l="1743082345525" />
+    </e>
+    <e n="$Delete">
+      <i c="73" l="1758246048882" />
+    </e>
+    <e n="$Paste">
+      <i c="35" l="1757972310002" />
+    </e>
+    <e n="$Redo">
+      <i c="100" l="1754448929288" />
+    </e>
+    <e n="$SelectAll">
+      <i c="113" l="1758929824900" />
+    </e>
+    <e n="$Undo">
+      <i c="85" l="1754447850236" />
+    </e>
+    <e n="ActivateBookmarksToolWindow">
+      <i c="10" l="1749834804919" />
+    </e>
+    <e n="ActivateCommitToolWindow">
+      <i c="2" l="1736812050442" />
+    </e>
+    <e n="ActivateDebugToolWindow">
+      <i c="50" l="1758047574978" />
+    </e>
+    <e n="ActivateFindToolWindow">
+      <i c="26" l="1758047573598" />
+    </e>
+    <e n="ActivateMavenToolWindow">
+      <i c="1" l="1757968370537" />
+    </e>
+    <e n="ActivateProblemsViewToolWindow">
+      <i c="31" l="1758047582883" />
+    </e>
+    <e n="ActivateProjectToolWindow">
+      <i c="28" l="1752766149471" />
+    </e>
+    <e n="ActivateRunToolWindow">
+      <i c="74" l="1758047574366" />
+    </e>
+    <e n="ActivateServicesToolWindow">
+      <i c="8" l="1758047580897" />
+    </e>
+    <e n="ActivateStructureToolWindow">
+      <i c="21" l="1758047581367" />
+    </e>
+    <e n="ActivateTerminalToolWindow">
+      <i c="963" l="1758929883818" />
+    </e>
+    <e n="ActivateVersionControlToolWindow">
+      <i c="308" l="1758924053715" />
+    </e>
+    <e n="ActivateWelcometoGitHubCopilotToolWindow">
+      <i c="1" l="1741623221900" />
+    </e>
+    <e n="ActivityView.Revert">
+      <i c="2" l="1749680690209" />
+    </e>
+    <e n="Annotate">
+      <i c="42" l="1758042056406" />
+    </e>
+    <e n="AutoIndentLines">
+      <i c="561" l="1758576318633" />
+    </e>
+    <e n="Back">
+      <i c="681" l="1758929963877" />
+    </e>
+    <e n="BraceOrQuoteOut">
+      <i c="4" l="1746231890069" />
+    </e>
+    <e n="CWMHostShowPopupAction">
+      <i c="1" l="1743785951119" />
+    </e>
+    <e n="CallSaul">
+      <i c="3" l="1746825211274" />
+    </e>
+    <e n="ChangeIdeScale">
+      <i c="17" l="1753979686502" />
+    </e>
+    <e n="ChangeSignature">
+      <i c="1" l="1739674757094" />
+    </e>
+    <e n="ChangeSplitOrientation">
+      <i c="2" l="1738022608917" />
+    </e>
+    <e n="ChangesView.AddUnversioned">
+      <i c="3" l="1740199869641" />
+    </e>
+    <e n="ChangesView.GroupBy.Directory">
+      <i c="4" l="1751389984331" />
+    </e>
+    <e n="ChangesView.GroupBy.Module">
+      <i c="4" l="1758245799502" />
+    </e>
+    <e n="ChangesView.Move">
+      <i c="4" l="1750985222542" />
+    </e>
+    <e n="ChangesView.NewChangeList">
+      <i c="15" l="1751399838859" />
+    </e>
+    <e n="ChangesView.Refresh">
+      <i c="1" l="1741810333669" />
+    </e>
+    <e n="ChangesView.RemoveChangeList">
+      <i c="6" l="1751414930698" />
+    </e>
+    <e n="ChangesView.Rename">
+      <i c="5" l="1750095846311" />
+    </e>
+    <e n="ChangesView.Revert">
+      <i c="43" l="1758335313877" />
+    </e>
+    <e n="ChangesView.SetDefault">
+      <i c="4" l="1749531646484" />
+    </e>
+    <e n="ChangesView.Shelve">
+      <i c="3" l="1746832897938" />
+    </e>
+    <e n="ChangesView.ShowCommitOptions">
+      <i c="2" l="1741810270611" />
+    </e>
+    <e n="CheckForUpdate">
+      <i c="15" l="1757964813686" />
+    </e>
+    <e n="CheckinFiles">
+      <i c="5" l="1751414941881" />
+    </e>
+    <e n="CheckinProject">
+      <i c="359" l="1758924077919" />
+    </e>
+    <e n="CloseAllEditorsButActive">
+      <i c="51" l="1758924529203" />
+    </e>
+    <e n="CloseAllToTheLeft">
+      <i c="1" l="1741733295918" />
+    </e>
+    <e n="CloseAllToTheRight">
+      <i c="2" l="1747261631135" />
+    </e>
+    <e n="CloseContent">
+      <i c="20" l="1758246246661" />
+    </e>
+    <e n="CloseDiffEditor">
+      <i c="2" l="1758246508993" />
+    </e>
+    <e n="CodeCompletion">
+      <i c="64" l="1758243653252" />
+    </e>
+    <e n="CollapseRegion">
+      <i c="4" l="1736812053305" />
+    </e>
+    <e n="CommentByLineComment">
+      <i c="505" l="1758926269385" />
+    </e>
+    <e n="CommitView.ShowOnDoubleClick.Source">
+      <i c="1" l="1737219173263" />
+    </e>
+    <e n="Compare.SameVersion">
+      <i c="6" l="1758246490570" />
+    </e>
+    <e n="CompareClipboardWithSelection">
+      <i c="11" l="1758929830103" />
+    </e>
+    <e n="CompareTwoFiles">
+      <i c="30" l="1758246400312" />
+    </e>
+    <e n="CompileDirty">
+      <i c="1" l="1744408916255" />
+    </e>
+    <e n="ContextHelp">
+      <i c="1" l="1743187036383" />
+    </e>
+    <e n="CopyAbsolutePath">
+      <i c="1" l="1758926144201" />
+    </e>
+    <e n="CopyAsPlainText">
+      <i c="2" l="1754456242396" />
+    </e>
+    <e n="CopyContentRootPath">
+      <i c="2" l="1753369739872" />
+    </e>
+    <e n="CopyFileName">
+      <i c="2" l="1746629921152" />
+    </e>
+    <e n="CopyPathFromRepositoryRootProvider">
+      <i c="1" l="1737502438300" />
+    </e>
+    <e n="CopyReference">
+      <i c="10" l="1757970901845" />
+    </e>
+    <e n="CopyReferencePopupGroup">
+      <i c="7" l="1758926142834" />
+    </e>
+    <e n="DebugClass">
+      <i c="10" l="1748043662208" />
+    </e>
+    <e n="Debugger.LibraryFramesToggle">
+      <i c="1" l="1749833555423" />
+    </e>
+    <e n="Diff.NextChange">
+      <i c="1" l="1757973878066" />
+    </e>
+    <e n="Diff.ShowDiff">
+      <i c="766" l="1758335303500" />
+    </e>
+    <e n="EditCustomVmOptions">
+      <i c="1" l="1736232777477" />
+    </e>
+    <e n="EditSource">
+      <i c="7" l="1754455679354" />
+    </e>
+    <e n="EditorBackSpace">
+      <i c="12187" l="1759156862162" />
+    </e>
+    <e n="EditorChooseLookupItem">
+      <i c="2124" l="1758580082371" />
+    </e>
+    <e n="EditorChooseLookupItemReplace">
+      <i c="146" l="1758067757703" />
+    </e>
+    <e n="EditorCopy">
+      <i c="797" l="1758930237490" />
+    </e>
+    <e n="EditorCut">
+      <i c="77" l="1757971861047" />
+    </e>
+    <e n="EditorDelete">
+      <i c="23" l="1751399356093" />
+    </e>
+    <e n="EditorDeleteLine">
+      <i c="2" l="1746138063862" />
+    </e>
+    <e n="EditorDown">
+      <i c="886" l="1758580038512" />
+    </e>
+    <e n="EditorDuplicate">
+      <i c="11" l="1751400432264" />
+    </e>
+    <e n="EditorEnter">
+      <i c="4283" l="1758730375476" />
+    </e>
+    <e n="EditorEscape">
+      <i c="16241" l="1759020212508" />
+    </e>
+    <e n="EditorLeft">
+      <i c="472" l="1758066003470" />
+    </e>
+    <e n="EditorLineEnd">
+      <i c="1" l="1737599115027" />
+    </e>
+    <e n="EditorLineStart">
+      <i c="2" l="1745970252742" />
+    </e>
+    <e n="EditorPaste">
+      <i c="1243" l="1758929871947" />
+    </e>
+    <e n="EditorPasteSimple">
+      <i c="10" l="1755642325719" />
+    </e>
+    <e n="EditorRight">
+      <i c="183" l="1758066062231" />
+    </e>
+    <e n="EditorRightWithSelection">
+      <i c="30" l="1757972178818" />
+    </e>
+    <e n="EditorSplitLine">
+      <i c="3" l="1754427394394" />
+    </e>
+    <e n="EditorStartNewLine">
+      <i c="3" l="1748363136771" />
+    </e>
+    <e n="EditorTab">
+      <i c="69" l="1757984669587" />
+    </e>
+    <e n="EditorTabsEntryPoint">
+      <i c="3" l="1738022637841" />
+    </e>
+    <e n="EditorUnindentSelection">
+      <i c="5" l="1743731336273" />
+    </e>
+    <e n="EditorUp">
+      <i c="957" l="1758579999396" />
+    </e>
+    <e n="EvaluateExpression">
+      <i c="9" l="1748043691573" />
+    </e>
+    <e n="ExpandAllRegions">
+      <i c="1" l="1747852178854" />
+    </e>
+    <e n="ExpandLiveTemplateByTab">
+      <i c="1" l="1739582120251" />
+    </e>
+    <e n="ExpandRecursively">
+      <i c="1" l="1743186781360" />
+    </e>
+    <e n="ExpandRegionRecursively">
+      <i c="9" l="1747852180447" />
+    </e>
+    <e n="ExportSettings">
+      <i c="1" l="1759156611254" />
+    </e>
+    <e n="ExternalSystem.ShowCommonSettings">
+      <i c="1" l="1746833080251" />
+    </e>
+    <e n="FileStructurePopup">
+      <i c="2" l="1750774393328" />
+    </e>
+    <e n="Find">
+      <i c="49" l="1758048856735" />
+    </e>
+    <e n="FindInPath">
+      <i c="274" l="1758245876901" />
+    </e>
+    <e n="FindNext">
+      <i c="1" l="1747102743769" />
+    </e>
+    <e n="FindUsages">
+      <i c="1" l="1749833481929" />
+    </e>
+    <e n="Floating.CodeToolbar.Extract">
+      <i c="10" l="1755710679971" />
+    </e>
+    <e n="Floating.CodeToolbar.Surround">
+      <i c="15" l="1755710719076" />
+    </e>
+    <e n="Forward">
+      <i c="31" l="1758246178405" />
+    </e>
+    <e n="Frontend.EditSource">
+      <i c="1" l="1748363835982" />
+    </e>
+    <e n="Generate">
+      <i c="4" l="1757998318305" />
+    </e>
+    <e n="Git.Add">
+      <i c="9" l="1749531435327" />
+    </e>
+    <e n="Git.Commit.And.Push.Executor">
+      <i c="9" l="1754457804479" />
+    </e>
+    <e n="Git.Configure.Remotes">
+      <i c="22" l="1744666363641" />
+    </e>
+    <e n="Git.CreateNewBranch">
+      <i c="11" l="1758246617307" />
+    </e>
+    <e n="Git.CreateNewBranch.FromCommit">
+      <i c="3" l="1749532370697" />
+    </e>
+    <e n="Git.CreateNewTag">
+      <i c="3" l="1750986555620" />
+    </e>
+    <e n="Git.Drop.Commits">
+      <i c="3" l="1749536667486" />
+    </e>
+    <e n="Git.Fetch">
+      <i c="2" l="1736807208428" />
+    </e>
+    <e n="Git.Log.Branches.Change.Branch.Filter">
+      <i c="17" l="1751505702944" />
+    </e>
+    <e n="Git.Log.Branches.Grouping.Settings">
+      <i c="1" l="1736543455749" />
+    </e>
+    <e n="Git.Log.Branches.Navigate.Log.To.Selected.Branch">
+      <i c="1" l="1736543452409" />
+    </e>
+    <e n="Git.Log.Branches.Settings">
+      <i c="1" l="1736543449086" />
+    </e>
+    <e n="Git.Pull">
+      <i c="3" l="1739909055544" />
+    </e>
+    <e n="Git.Rebase.Abort">
+      <i c="1" l="1746503350553" />
+    </e>
+    <e n="Git.Rename.Local.Branch">
+      <i c="7" l="1755820055176" />
+    </e>
+    <e n="Git.Reset.In.Log">
+      <i c="1" l="1749536737621" />
+    </e>
+    <e n="Git.Revert.In.Log">
+      <i c="9" l="1751412992184" />
+    </e>
+    <e n="Git.Reword.Commit">
+      <i c="36" l="1752766337334" />
+    </e>
+    <e n="Git.Squash.Commits">
+      <i c="65" l="1754492771203" />
+    </e>
+    <e n="Git.Squash.Into.Commit">
+      <i c="1" l="1748636666804" />
+    </e>
+    <e n="Git.Uncommit">
+      <i c="9" l="1754449001413" />
+    </e>
+    <e n="GitCheckoutAction">
+      <i c="32" l="1758924068006" />
+    </e>
+    <e n="GitCheckoutAsNewBranch">
+      <i c="2" l="1752765720213" />
+    </e>
+    <e n="GitDeleteRefAction">
+      <i c="11" l="1751505713943" />
+    </e>
+    <e n="GitLab.Create.Snippet">
+      <i c="1" l="1738270608286" />
+    </e>
+    <e n="GitNewBranchAction">
+      <i c="4" l="1743187378550" />
+    </e>
+    <e n="GitRebaseBranchAction">
+      <i c="4" l="1751309890985" />
+    </e>
+    <e n="GitUpdateSelectedBranchAction">
+      <i c="1" l="1741219654711" />
+    </e>
+    <e n="GotoAction">
+      <i c="3" l="1757968327960" />
+    </e>
+    <e n="GotoCustomRegion">
+      <i c="1" l="1743124083542" />
+    </e>
+    <e n="GotoDeclaration">
+      <i c="1794" l="1758929956415" />
+    </e>
+    <e n="GotoFile">
+      <i c="2" l="1748356779016" />
+    </e>
+    <e n="GotoLine">
+      <i c="3" l="1743727121972" />
+    </e>
+    <e n="GotoSymbol">
+      <i c="1" l="1748361591414" />
+    </e>
+    <e n="GotoTest">
+      <i c="49" l="1758047518764" />
+    </e>
+    <e n="HideActiveWindow">
+      <i c="3" l="1746484271714" />
+    </e>
+    <e n="HideAllWindows">
+      <i c="1" l="1740418336196" />
+    </e>
+    <e n="ImportProject">
+      <i c="14" l="1747712505319" />
+    </e>
+    <e n="InsertInlineCompletionAction">
+      <i c="398" l="1758580083786" />
+    </e>
+    <e n="IntroduceVariable">
+      <i c="1" l="1743124134998" />
+    </e>
+    <e n="InvalidateCaches">
+      <i c="1" l="1736810180740" />
+    </e>
+    <e n="JBang.Reload">
+      <i c="1" l="1737473228283" />
+    </e>
+    <e n="JumpToLastWindow">
+      <i c="5" l="1737502113104" />
+    </e>
+    <e n="Kotlin.RunScratch">
+      <i c="12" l="1758042010196" />
+    </e>
+    <e n="Kubernetes.ConfigureExternalSchema">
+      <i c="1" l="1743515692701" />
+    </e>
+    <e n="Kubernetes.RefreshModel">
+      <i c="5" l="1751325910216" />
+    </e>
+    <e n="List-selectNextRow">
+      <i c="26" l="1748113562444" />
+    </e>
+    <e n="List-selectPreviousRow">
+      <i c="28" l="1758342333255" />
+    </e>
+    <e n="LocalHistory.ShowHistory">
+      <i c="15" l="1754450486186" />
+    </e>
+    <e n="LocalHistory.ShowSelectionHistory">
+      <i c="5" l="1754446871043" />
+    </e>
+    <e n="ManageRecentProjects">
+      <i c="1" l="1742599252405" />
+    </e>
+    <e n="MarkGeneratedSourceRoot">
+      <i c="6" l="1754370688136" />
+    </e>
+    <e n="Maven.DownloadAllGroupPopup">
+      <i c="2" l="1741220876193" />
+    </e>
+    <e n="Maven.DownloadAllSources">
+      <i c="1" l="1741220878646" />
+    </e>
+    <e n="Maven.DownloadAllSourcesAndDocs">
+      <i c="1" l="1736810012124" />
+    </e>
+    <e n="Maven.ExecuteGoal">
+      <i c="2" l="1746833229939" />
+    </e>
+    <e n="Maven.NavigatorDependencyAnalyzer">
+      <i c="2" l="1757968452533" />
+    </e>
+    <e n="Maven.OpenSettingsXml">
+      <i c="1" l="1736809727599" />
+    </e>
+    <e n="Maven.ProjectViewDependencyAnalyzer">
+      <i c="1" l="1736809653913" />
+    </e>
+    <e n="Maven.Reimport">
+      <i c="11" l="1757990689475" />
+    </e>
+    <e n="Maven.ReimportProject">
+      <i c="3" l="1748648328196" />
+    </e>
+    <e n="Maven.ShowSettingsGroup">
+      <i c="1" l="1746833077314" />
+    </e>
+    <e n="Maven.SyncAllGroupPopup">
+      <i c="15" l="1757990687290" />
+    </e>
+    <e n="Maven.SyncIncrementally">
+      <i c="5" l="1747714384749" />
+    </e>
+    <e n="Maven.UpdateFolders">
+      <i c="7" l="1757990693271" />
+    </e>
+    <e n="Maven.UpdateFoldersForProject">
+      <i c="3" l="1746825432610" />
+    </e>
+    <e n="MinimizeCurrentWindow">
+      <i c="1" l="1744815593625" />
+    </e>
+    <e n="MoreRunToolbarActions">
+      <i c="2" l="1754448691935" />
+    </e>
+    <e n="Move">
+      <i c="8" l="1747505039026" />
+    </e>
+    <e n="NavBarLocationBottom">
+      <i c="1" l="1737599698299" />
+    </e>
+    <e n="NavBarLocationTop">
+      <i c="1" l="1737599686118" />
+    </e>
+    <e n="NewClass">
+      <i c="3" l="1739837790989" />
+    </e>
+    <e n="NewDir">
+      <i c="22" l="1749514885379" />
+    </e>
+    <e n="NewFile">
+      <i c="34" l="1752765638211" />
+    </e>
+    <e n="NewProject">
+      <i c="1" l="1742849756697" />
+    </e>
+    <e n="NewScratchFile">
+      <i c="1" l="1750814454894" />
+    </e>
+    <e n="NextTemplateVariable">
+      <i c="65" l="1758067760136" />
+    </e>
+    <e n="NextWindow">
+      <i c="97" l="1743038741861" />
+    </e>
+    <e n="OpenFile">
+      <i c="3" l="1742599258782" />
+    </e>
+    <e n="OpenInRightSplit">
+      <i c="1" l="1741714521585" />
+    </e>
+    <e n="OpenModuleSettings">
+      <i c="1" l="1736809670630" />
+    </e>
+    <e n="OptimizeImports">
+      <i c="4" d="1" l="1748361594214" k="1748055408768" />
+    </e>
+    <e n="ParameterInfo">
+      <i c="4" l="1757968324857" />
+    </e>
+    <e n="PinToolwindowTab">
+      <i c="2" l="1758042165234" />
+    </e>
+    <e n="PreviousTemplateVariable">
+      <i c="2" l="1758066071651" />
+    </e>
+    <e n="PreviousWindow">
+      <i c="11" l="1743031029661" />
+    </e>
+    <e n="Print">
+      <i c="1" l="1735251882008" />
+    </e>
+    <e n="ProjectFromVersionControl">
+      <i c="18" l="1747712700006" />
+    </e>
+    <e n="ProjectView.HideEmptyMiddlePackages">
+      <i c="2" l="1743186803844" />
+    </e>
+    <e n="PySyncPythonRequirements">
+      <i c="1" l="1735703973141" />
+    </e>
+    <e n="QuickImplementations">
+      <i c="1" l="1740148925575" />
+    </e>
+    <e n="QuickJavaDoc">
+      <i c="5" l="1743731096816" />
+    </e>
+    <e n="QuickPreview">
+      <i c="5" l="1758246665046" />
+    </e>
+    <e n="RecentFiles">
+      <i c="3" l="1750946855619" />
+    </e>
+    <e n="RedesignedRunConfigurationSelector">
+      <i c="1" l="1739624531579" />
+    </e>
+    <e n="ReformatCode">
+      <i c="228" l="1758244910874" />
+    </e>
+    <e n="Register">
+      <i c="1" l="1749073474499" />
+    </e>
+    <e n="RenameElement">
+      <i c="121" l="1758246472472" />
+    </e>
+    <e n="Replace">
+      <i c="4" l="1759020359120" />
+    </e>
+    <e n="Rerun">
+      <i c="3" l="1737516213291" />
+    </e>
+    <e n="Resume">
+      <i c="16" l="1754370891967" />
+    </e>
+    <e n="RevealIn">
+      <i c="1" l="1744233945872" />
+    </e>
+    <e n="Run">
+      <i c="8" l="1739803673708" />
+    </e>
+    <e n="RunClass">
+      <i c="59" l="1749835328324" />
+    </e>
+    <e n="RunJsbtTask">
+      <i c="6" l="1757977902564" />
+    </e>
+    <e n="RunToCursor">
+      <i c="5" l="1754413523676" />
+    </e>
+    <e n="SaveAll">
+      <i c="1574" l="1758929882596" />
+    </e>
+    <e n="ScopeView.EditScopes">
+      <i c="1" l="1743186807787" />
+    </e>
+    <e n="SearchEverywhere">
+      <i c="329" l="1758926851366" />
+    </e>
+    <e n="SettingsEntryPoint">
+      <i c="2" l="1737219613083" />
+    </e>
+    <e n="SettingsSyncOpenSettingsAction">
+      <i c="1" l="1759156598684" />
+    </e>
+    <e n="ShelveChanges.UnshelveWithDialog">
+      <i c="6" l="1750985637647" />
+    </e>
+    <e n="ShowFilePath">
+      <i c="1" l="1742835658617" />
+    </e>
+    <e n="ShowIntentionActions">
+      <i c="290" l="1758579000983" />
+    </e>
+    <e n="ShowPackageCycles">
+      <i c="1" l="1743085162017" />
+    </e>
+    <e n="ShowProjectStructureSettings">
+      <i c="112" l="1758342476791" />
+    </e>
+    <e n="ShowReformatFileDialog">
+      <i c="1" l="1755642346604" />
+    </e>
+    <e n="ShowUmlDiagramPopup">
+      <i c="1" l="1750967893750" />
+    </e>
+    <e n="ShowUsages">
+      <i c="8" l="1749834607670" />
+    </e>
+    <e n="SpeedSearch">
+      <i c="3" l="1758583526535" />
+    </e>
+    <e n="StepInto">
+      <i c="15" l="1739672853577" />
+    </e>
+    <e n="StepIntoMyCode">
+      <i c="1" l="1735704116308" />
+    </e>
+    <e n="StepOver">
+      <i c="7" l="1754408551270" />
+    </e>
+    <e n="Stop">
+      <i c="13" l="1754448691111" />
+    </e>
+    <e n="SwapSidesInDiffWindow">
+      <i c="2" l="1735658203563" />
+    </e>
+    <e n="SwitchIdeScaleAction">
+      <i c="17" l="1753979686500" />
+    </e>
+    <e n="Synchronize">
+      <i c="2" l="1741313020824" />
+    </e>
+    <e n="SynchronizeCurrentFile">
+      <i c="2" l="1736808637448" />
+    </e>
+    <e n="TFFmtFileAction">
+      <i c="1" l="1743130125282" />
+    </e>
+    <e n="TemplateProjectProperties">
+      <i c="5" l="1737608949116" />
+    </e>
+    <e n="Terminal.ClearBuffer">
+      <i c="3" l="1735876535515" />
+    </e>
+    <e n="Terminal.ClearPrompt">
+      <i c="4" l="1748357747225" />
+    </e>
+    <e n="Terminal.CloseSession">
+      <i c="2" l="1735335248316" />
+    </e>
+    <e n="Terminal.CommandCompletion">
+      <i c="81" l="1752590241447" />
+    </e>
+    <e n="Terminal.CopySelectedText">
+      <i c="29" l="1758929859210" />
+    </e>
+    <e n="Terminal.Escape">
+      <i c="17" l="1736837396821" />
+    </e>
+    <e n="Terminal.NewTab">
+      <i c="25" l="1758031357394" />
+    </e>
+    <e n="Terminal.OpenInTerminal">
+      <i c="1" l="1743187081339" />
+    </e>
+    <e n="Terminal.Paste">
+      <i c="46" l="1758926155429" />
+    </e>
+    <e n="Terminal.Settings">
+      <i c="1" l="1758332000751" />
+    </e>
+    <e n="Terminal.UseClassicEngine">
+      <i c="1" l="1758331926050" />
+    </e>
+    <e n="Terminal.UseReworkedEngine">
+      <i c="2" l="1758331989650" />
+    </e>
+    <e n="TextEditorWithPreview.Layout.EditorAndPreview">
+      <i c="13" l="1750999287609" />
+    </e>
+    <e n="TextEditorWithPreview.Layout.EditorOnly">
+      <i c="83" l="1753801462227" />
+    </e>
+    <e n="TextEditorWithPreview.Layout.PreviewOnly">
+      <i c="75" l="1751423188399" />
+    </e>
+    <e n="ToggleLineBreakpoint">
+      <i c="117" l="1758929242954" />
+    </e>
+    <e n="Tree-selectNext">
+      <i c="84" l="1758669142097" />
+    </e>
+    <e n="Tree-selectNextExtendSelection">
+      <i c="3" l="1743786833224" />
+    </e>
+    <e n="Tree-selectPrevious">
+      <i c="34" l="1758668897639" />
+    </e>
+    <e n="UnmarkGeneratedSourceRoot">
+      <i c="2" l="1754370510946" />
+    </e>
+    <e n="UnmarkRoot">
+      <i c="2" l="1754370517378" />
+    </e>
+    <e n="UsageGrouping.FileStructure">
+      <i c="1" l="1749837759423" />
+    </e>
+    <e n="UsageGrouping.Scope">
+      <i c="1" l="1749837751778" />
+    </e>
+    <e n="Vcs.CopyRevisionNumberAction">
+      <i c="1" l="1741138644859" />
+    </e>
+    <e n="Vcs.Log.ChangesBrowser.PresentationSettings">
+      <i c="1" l="1741625240343" />
+    </e>
+    <e n="Vcs.Log.CompareRevisions">
+      <i c="16" l="1749680726544" />
+    </e>
+    <e n="Vcs.Log.EnableFilterByRegexAction">
+      <i c="2" l="1754448989338" />
+    </e>
+    <e n="Vcs.Log.GoToRef">
+      <i c="3" l="1755818689381" />
+    </e>
+    <e n="Vcs.Log.OpenAnotherTab">
+      <i c="1" l="1755818646423" />
+    </e>
+    <e n="Vcs.Log.PresentationSettings">
+      <i c="2" l="1741625233717" />
+    </e>
+    <e n="Vcs.Log.Refresh">
+      <i c="4" l="1751494090400" />
+    </e>
+    <e n="Vcs.Log.ResumeIndexing">
+      <i c="1" l="1741625228577" />
+    </e>
+    <e n="Vcs.Log.SelectInLog">
+      <i c="6" l="1749750140190" />
+    </e>
+    <e n="Vcs.Push">
+      <i c="170" l="1757453213226" />
+    </e>
+    <e n="Vcs.Push.Force">
+      <i c="83" l="1754492841480" />
+    </e>
+    <e n="Vcs.QuickListPopupAction">
+      <i c="2" l="1739915712179" />
+    </e>
+    <e n="Vcs.RevertSelectedChanges">
+      <i c="9" l="1751401391589" />
+    </e>
+    <e n="Vcs.Shelf.Pop">
+      <i c="1" l="1750985578661" />
+    </e>
+    <e n="Vcs.ShowHistoryForBlock">
+      <i c="16" l="1756497189165" />
+    </e>
+    <e n="Vcs.ShowMessageHistory">
+      <i c="15" l="1750985519088" />
+    </e>
+    <e n="Vcs.ShowTabbedFileHistory">
+      <i c="21" l="1758042221321" />
+    </e>
+    <e n="Vcs.ToggleAmendCommitMode">
+      <i c="67" l="1752766162878" />
+    </e>
+    <e n="Vcs.UpdateProject">
+      <i c="13" l="1751494146925" />
+    </e>
+    <e n="WelcomeScreen.OpenProject">
+      <i c="1" l="1735241827372" />
+    </e>
+    <e n="XDebugger.CopyValue">
+      <i c="1" l="1739678832565" />
+    </e>
+    <e n="XDebugger.JumpToTypeSource">
+      <i c="1" l="1739557265960" />
+    </e>
+    <e n="ZoomCurrentWindow">
+      <i c="3" l="1744386236274" />
+    </e>
+    <e n="com.github.copilot.chat.inline.CloseInlineChatAction">
+      <i c="1" l="1743055911715" />
+    </e>
+    <e n="com.github.copilot.chat.inline.InlineChatGutterIconRenderer$getClickAction$1">
+      <i c="1" l="1743055905730" />
+    </e>
+    <e n="com.github.copilot.chat.references.ReferenceAction">
+      <i c="1" l="1743187215820" />
+    </e>
+    <e n="com.github.copilot.chat.window.actions.ConversationHistoryAction">
+      <i c="1" l="1741313983271" />
+    </e>
+    <e n="com.github.l34130.mise.core.toolwindow.MiseTreeToolWindow$1">
+      <i c="11" l="1758245043156" />
+    </e>
+    <e n="com.github.l34130.mise.core.toolwindow.MiseTreeToolWindow$2">
+      <i c="7" l="1758033776712" />
+    </e>
+    <e n="com.github.l34130.mise.idea.jdk.MiseProjectJdkSetup">
+      <i c="18" l="1758342490799" />
+    </e>
+    <e n="com.intellij.application.options.schemes.AbstractSchemeActions$CopyAction">
+      <i c="3" l="1737141536553" />
+    </e>
+    <e n="com.intellij.application.options.schemes.AbstractSchemeActions$ExportAction">
+      <i c="2" l="1737480084589" />
+    </e>
+    <e n="com.intellij.application.options.schemes.AbstractSchemeActions$ImportAction">
+      <i c="1" l="1737147549688" />
+    </e>
+    <e n="com.intellij.application.options.schemes.AbstractSchemesPanel$ShowSchemesActionsListAction">
+      <i c="9" l="1758034584299" />
+    </e>
+    <e n="com.intellij.build.WarningsToggleAction">
+      <i c="3" l="1746040168109" />
+    </e>
+    <e n="com.intellij.codeInsight.daemon.NavigateAction">
+      <i c="155" l="1759020368982" />
+    </e>
+    <e n="com.intellij.codeInsight.daemon.impl.DaemonTooltipWithActionRenderer$SettingsActionGroup">
+      <i c="7" l="1754446906441" />
+    </e>
+    <e n="com.intellij.codeInsight.daemon.impl.DaemonTooltipWithActionRenderer$ShowDocAction">
+      <i c="5" l="1754446908572" />
+    </e>
+    <e n="com.intellij.codeInsight.daemon.impl.DaemonTooltipWithActionRenderer$addActionsRow$2">
+      <i c="3" l="1754427694917" />
+    </e>
+    <e n="com.intellij.codeInsight.documentation.render.DocRenderer$ToggleRenderingAction">
+      <i c="9" l="1739721766535" />
+    </e>
+    <e n="com.intellij.codeInsight.template.impl.TemplateListPanel$11">
+      <i c="4" l="1757969980783" />
+    </e>
+    <e n="com.intellij.codeInsight.template.impl.TemplateListPanel$12">
+      <i c="1" l="1757969967842" />
+    </e>
+    <e n="com.intellij.compiler.impl.CompilerPropertiesAction">
+      <i c="1" l="1747524182925" />
+    </e>
+    <e n="com.intellij.diff.actions.ProxyUndoRedoAction">
+      <i c="3" l="1742999413973" />
+    </e>
+    <e n="com.intellij.diff.impl.DiffRequestProcessor$DiffToolToggleAction">
+      <i c="1" l="1758926405852" />
+    </e>
+    <e n="com.intellij.diff.impl.DiffRequestProcessor$MyNextChangeAction">
+      <i c="468" l="1755818949319" />
+    </e>
+    <e n="com.intellij.diff.impl.DiffRequestProcessor$MyNextDifferenceAction">
+      <i c="191" l="1748356150519" />
+    </e>
+    <e n="com.intellij.diff.impl.DiffRequestProcessor$MyPrevChangeAction">
+      <i c="78" l="1751413203957" />
+    </e>
+    <e n="com.intellij.diff.impl.DiffRequestProcessor$MyPrevDifferenceAction">
+      <i c="44" l="1747185743454" />
+    </e>
+    <e n="com.intellij.diff.merge.MergeThreesideViewer$MagicResolvedConflictsAction">
+      <i c="12" l="1750985643263" />
+    </e>
+    <e n="com.intellij.diff.tools.simple.SimpleDiffViewer$MyToggleExpandByDefaultAction">
+      <i c="1" l="1747185762134" />
+    </e>
+    <e n="com.intellij.diff.tools.util.base.TextDiffViewerUtil$ComboBoxSettingAction$MyAction">
+      <i c="2" l="1740188629749" />
+    </e>
+    <e n="com.intellij.execution.actions.BaseRunConfigurationAction$1">
+      <i c="4" l="1746825522930" />
+    </e>
+    <e n="com.intellij.execution.impl.ConsoleViewImpl$HyperlinkNavigationAction">
+      <i c="2" l="1748038319716" />
+    </e>
+    <e n="com.intellij.execution.lineMarker.LineMarkerActionWrapper">
+      <i c="360" l="1758578747922" />
+    </e>
+    <e n="com.intellij.facet.impl.ui.actions.AddFacetToModuleAction">
+      <i c="1" l="1735331879337" />
+    </e>
+    <e n="com.intellij.find.SearchReplaceComponent$CloseAction">
+      <i c="8" l="1759020361326" />
+    </e>
+    <e n="com.intellij.find.SearchTextArea$NewLineAction">
+      <i c="2" l="1740179068883" />
+    </e>
+    <e n="com.intellij.find.SearchTextArea$ShowHistoryAction">
+      <i c="6" l="1747098903025" />
+    </e>
+    <e n="com.intellij.find.actions.ShowUsagesPopupData$createPinButton$pinAction$1">
+      <i c="4" l="1749839581317" />
+    </e>
+    <e n="com.intellij.find.editorHeaderActions.NextOccurrenceAction">
+      <i c="27" l="1754447813339" />
+    </e>
+    <e n="com.intellij.find.editorHeaderActions.PrevOccurrenceAction">
+      <i c="53" l="1749878292754" />
+    </e>
+    <e n="com.intellij.find.impl.FindPopupDirectoryChooser$MyRecursiveDirectoryAction">
+      <i c="2" l="1746134941661" />
+    </e>
+    <e n="com.intellij.find.impl.FindPopupPanel$MyEnterAction">
+      <i c="15" l="1746846822677" />
+    </e>
+    <e n="com.intellij.find.impl.FindPopupPanel$MyPinAction">
+      <i c="2" l="1749838875153" />
+    </e>
+    <e n="com.intellij.find.impl.FindPopupPanel$MySelectScopeToggleAction">
+      <i c="22" l="1755648243027" />
+    </e>
+    <e n="com.intellij.find.impl.FindPopupPanel$MyShowFilterPopupAction">
+      <i c="2" l="1749838863137" />
+    </e>
+    <e n="com.intellij.find.impl.FindPopupPanel$MySwitchContextToggleAction">
+      <i c="1" l="1749838869553" />
+    </e>
+    <e n="com.intellij.find.impl.FindPopupPanel$MySwitchStateToggleAction">
+      <i c="1" l="1749535350034" />
+    </e>
+    <e n="com.intellij.find.impl.FindUIHelper$1">
+      <i c="1" l="1743187013224" />
+    </e>
+    <e n="com.intellij.ide.F.p.Fd">
+      <i c="1" l="1726028961282" />
+    </e>
+    <e n="com.intellij.ide.ReopenProjectAction">
+      <i c="79" l="1758332800073" />
+    </e>
+    <e n="com.intellij.ide.actions.CollapseAllAction">
+      <i c="2" l="1736813746906" />
+    </e>
+    <e n="com.intellij.ide.actions.CustomLayoutsActionGroup$CustomLayoutActionGroup$Restore">
+      <i c="7" l="1747715939553" />
+    </e>
+    <e n="com.intellij.ide.actions.CustomLayoutsActionGroup$CustomLayoutActionGroup$Save">
+      <i c="1" l="1737220373884" />
+    </e>
+    <e n="com.intellij.ide.actions.ExpandAllAction">
+      <i c="4" l="1747096904850" />
+    </e>
+    <e n="com.intellij.ide.actions.QuickChangeIdeScaleAction$ChangeScaleAction">
+      <i c="14" l="1753979689127" />
+    </e>
+    <e n="com.intellij.ide.actions.RenameLayoutAction">
+      <i c="1" l="1737220378690" />
+    </e>
+    <e n="com.intellij.ide.actions.ToolWindowMoveAction">
+      <i c="6" l="1741623256371" />
+    </e>
+    <e n="com.intellij.ide.actions.searcheverywhere.SearchEverywhereFiltersAction">
+      <i c="2" l="1736211493247" />
+    </e>
+    <e n="com.intellij.ide.actions.searcheverywhere.SearchEverywhereUI$ShowInFindToolWindowAction">
+      <i c="1" l="1736211496349" />
+    </e>
+    <e n="com.intellij.ide.lightEdit.actions.LightEditSaveAsAction">
+      <i c="1" l="1735241657092" />
+    </e>
+    <e n="com.intellij.ide.lightEdit.statusBar.LightEditModeNotificationWidget$LightEditDelegatingAction">
+      <i c="1" l="1735241547084" />
+    </e>
+    <e n="com.intellij.ide.plugins.PluginManagerMain$3">
+      <i c="2" l="1747841284880" />
+    </e>
+    <e n="com.intellij.ide.projectView.actions.MarkSourceRootAction">
+      <i c="7" l="1747176275359" />
+    </e>
+    <e n="com.intellij.ide.structureView.newStructureView.TreeActionWrapper">
+      <i c="2" l="1746846255561" />
+    </e>
+    <e n="com.intellij.ide.ui.OpenEditorSchemeConfigurableAction">
+      <i c="1" l="1737077797375" />
+    </e>
+    <e n="com.intellij.ide.util.DirectoryChooser$FilterExistentAction">
+      <i c="1" l="1739803771697" />
+    </e>
+    <e n="com.intellij.ide.util.scopeChooser.FlattenPackagesAction">
+      <i c="1" l="1737153980045" />
+    </e>
+    <e n="com.intellij.ide.util.scopeChooser.GroupByScopeTypeAction">
+      <i c="2" l="1737153979413" />
+    </e>
+    <e n="com.intellij.ide.util.scopeChooser.ScopeChooserConfigurable$MyAddAction$1">
+      <i c="3" l="1758668764666" />
+    </e>
+    <e n="com.intellij.ide.util.scopeChooser.ScopeChooserGroup">
+      <i c="1" l="1749839535393" />
+    </e>
+    <e n="com.intellij.ide.util.scopeChooser.ScopeEditorPanel$FilterLegalsAction">
+      <i c="1" l="1737153970627" />
+    </e>
+    <e n="com.intellij.kubernetes.config.KubernetesConfigurable$createSpecTableDecorator$1$group$1$2">
+      <i c="2" l="1741812836838" />
+    </e>
+    <e n="com.intellij.ml.inline.completion.impl.MLCompletionNotifications$action$1">
+      <i c="3" l="1742600429625" />
+    </e>
+    <e n="com.intellij.notification.NotificationAction$Simple">
+      <i c="70" l="1758924044026" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.AnActionWrapper">
+      <i c="11964" l="1758929769488" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.DefaultActionGroup">
+      <i c="37" l="1758245796215" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.EmptyAction">
+      <i c="1" l="1743453025555" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.impl.MoreActionGroup">
+      <i c="11" l="1756497921591" />
+    </e>
+    <e n="com.intellij.openapi.editor.impl.EditorGutterComponentImpl$CloseAnnotationsAction">
+      <i c="23" l="1758042060538" />
+    </e>
+    <e n="com.intellij.openapi.editor.impl.EditorMarkupModelImpl$TrafficLightAction">
+      <i c="8" l="1758043264507" />
+    </e>
+    <e n="com.intellij.openapi.externalSystem.dependency.analyzer.util.UiUtilsKt$action$1">
+      <i c="4" l="1757969052672" />
+    </e>
+    <e n="com.intellij.openapi.externalSystem.dependency.analyzer.util.UiUtilsKt$toggleAction$1">
+      <i c="7" l="1757968813838" />
+    </e>
+    <e n="com.intellij.openapi.fileEditor.impl.tabActions.CloseTab">
+      <i c="701" l="1758927365146" />
+    </e>
+    <e n="com.intellij.openapi.project.DumbAwareAction$SimpleDumbAwareAction">
+      <i c="641" l="1758925688246" />
+    </e>
+    <e n="com.intellij.openapi.project.LightEditActionFactory$SimpleLightEditCompatibleAction">
+      <i c="37" l="1751423272990" />
+    </e>
+    <e n="com.intellij.openapi.roots.ui.configuration.CommonContentEntriesEditor$AddContentEntryAction">
+      <i c="1" l="1737501766779" />
+    </e>
+    <e n="com.intellij.openapi.roots.ui.configuration.actions.ToggleSourcesStateAction">
+      <i c="11" l="1746041566449" />
+    </e>
+    <e n="com.intellij.openapi.roots.ui.configuration.projectRoot.BaseStructureConfigurable$MyRemoveAction">
+      <i c="12" l="1757986662833" />
+    </e>
+    <e n="com.intellij.openapi.roots.ui.configuration.projectRoot.JdkListConfigurable$AddSdkAction">
+      <i c="10" l="1754365631428" />
+    </e>
+    <e n="com.intellij.openapi.roots.ui.configuration.projectRoot.ModuleStructureConfigurable$AddModuleAction">
+      <i c="1" l="1746041510235" />
+    </e>
+    <e n="com.intellij.openapi.ui.MasterDetailsComponent$MyActionGroupWrapper">
+      <i c="7" l="1758668762960" />
+    </e>
+    <e n="com.intellij.openapi.ui.MasterDetailsComponent$MyDeleteAction">
+      <i c="2" l="1758668783884" />
+    </e>
+    <e n="com.intellij.openapi.ui.impl.DialogWrapperPeerImpl$AnCancelAction">
+      <i c="3" l="1739838101624" />
+    </e>
+    <e n="com.intellij.openapi.updateSettings.impl.PluginUpdateDialog$4$2">
+      <i c="1" l="1747841281119" />
+    </e>
+    <e n="com.intellij.openapi.updateSettings.impl.UpdateSettingsEntryPointActionProvider$IdeUpdateAction">
+      <i c="1" l="1737219256737" />
+    </e>
+    <e n="com.intellij.openapi.vcs.changes.ChangeViewDiffRequestProcessor$MyGoToChangePopupAction">
+      <i c="1" l="1755818948534" />
+    </e>
+    <e n="com.intellij.openapi.vcs.changes.EditorTabDiffPreview$DiffEditorPreviewEscapeAction">
+      <i c="73" l="1758246287894" />
+    </e>
+    <e n="com.intellij.openapi.vcs.changes.actions.diff.lst.LocalTrackerDiffUtil$MoveSelectedChangesToAnotherChangelistAction">
+      <i c="35" l="1751400890135" />
+    </e>
+    <e n="com.intellij.openapi.vcs.changes.ignore.actions.IgnoreFileAction">
+      <i c="2" l="1742606938787" />
+    </e>
+    <e n="com.intellij.openapi.vcs.changes.ui.ChangesBrowserBase$MyShowDiffAction">
+      <i c="264" l="1758246362937" />
+    </e>
+    <e n="com.intellij.openapi.vcs.changes.ui.ChangesTree$MyToggleSelectionAction">
+      <i c="2" l="1737595851645" />
+    </e>
+    <e n="com.intellij.openapi.vcs.configurable.IssueNavigationConfigurable$AddIssueNavigationLinkAction">
+      <i c="9" l="1737608579673" />
+    </e>
+    <e n="com.intellij.openapi.vcs.configurable.IssueNavigationConfigurable$AddJiraLinkAction">
+      <i c="5" l="1737608953552" />
+    </e>
+    <e n="com.intellij.openapi.vcs.ex.ChangelistsLocalLineStatusTracker$MyLineStatusMarkerRenderer$MoveToChangeListToggleAction">
+      <i c="4" l="1758043332345" />
+    </e>
+    <e n="com.intellij.openapi.vcs.ex.LocalLineStatusTrackerImpl$LocalLineStatusMarkerRenderer$RollbackLineStatusRangeAction">
+      <i c="67" l="1758047567994" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.HideAction">
+      <i c="7" l="1754364226302" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.ProjectWindowAction">
+      <i c="294" l="1758655737074" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
+      <i c="512" l="1758343193659" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.status.widget.StatusBarWidgetsActionGroup$ToggleWidgetAction">
+      <i c="5" l="1737599766459" />
+    </e>
+    <e n="com.intellij.profile.codeInspection.ui.LevelChooserAction$HighlightSeverityAction">
+      <i c="2" l="1748653894649" />
+    </e>
+    <e n="com.intellij.tasks.config.TaskRepositoriesConfigurable$1">
+      <i c="2" l="1757965829696" />
+    </e>
+    <e n="com.intellij.terminal.actions.TerminalActionWrapper">
+      <i c="6" l="1753980738758" />
+    </e>
+    <e n="com.intellij.terminal.frontend.action.SendShortcutToTerminalAction">
+      <i c="247" l="1758929888605" />
+    </e>
+    <e n="com.intellij.toolWindow.ShowMoreToolWindowsAction">
+      <i c="4" l="1741623215784" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$HideAction">
+      <i c="1416" l="1758930223182" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$ShowOptionsAction">
+      <i c="16" l="1754370990904" />
+    </e>
+    <e n="com.intellij.ui.CommonActionsPanel$1">
+      <i c="1" l="1739581901246" />
+    </e>
+    <e n="com.intellij.ui.CommonActionsPanel$AddButton">
+      <i c="25" l="1758332206969" />
+    </e>
+    <e n="com.intellij.ui.CommonActionsPanel$DownButton">
+      <i c="2" l="1758342343547" />
+    </e>
+    <e n="com.intellij.ui.CommonActionsPanel$EditButton">
+      <i c="34" l="1757975084355" />
+    </e>
+    <e n="com.intellij.ui.CommonActionsPanel$RemoveButton">
+      <i c="8" l="1758332212858" />
+    </e>
+    <e n="com.intellij.ui.CommonActionsPanel$UpButton">
+      <i c="5" l="1758332283484" />
+    </e>
+    <e n="com.intellij.ui.ScrollingUtil$ListMoveDownAction">
+      <i c="38" l="1751423182500" />
+    </e>
+    <e n="com.intellij.ui.ScrollingUtil$ListMoveUpAction">
+      <i c="7" l="1742516333299" />
+    </e>
+    <e n="com.intellij.ui.ScrollingUtil$TableMoveDownAction">
+      <i c="82" l="1751415032331" />
+    </e>
+    <e n="com.intellij.ui.ScrollingUtil$TableMoveUpAction">
+      <i c="31" l="1749535574178" />
+    </e>
+    <e n="com.intellij.ui.SearchTextField$FindAction">
+      <i c="1" l="1758583517865" />
+    </e>
+    <e n="com.intellij.ui.codeFloatingToolbar.CustomizeCodeFloatingToolbarAction">
+      <i c="1" l="1746562293661" />
+    </e>
+    <e n="com.intellij.ui.dsl.builder.components.SegmentedButtonAction">
+      <i c="2" l="1737142265454" />
+    </e>
+    <e n="com.intellij.usages.impl.PreviewUsageAction">
+      <i c="2" l="1747096946451" />
+    </e>
+    <e n="com.intellij.usages.impl.UsageFilteringRuleAction">
+      <i c="10" l="1749839547437" />
+    </e>
+    <e n="com.intellij.usages.impl.UsageViewImpl$ShowSettings">
+      <i c="1" l="1747096967062" />
+    </e>
+    <e n="com.intellij.util.ui.tree.PerFileConfigurableBase$9">
+      <i c="1" l="1737491015760" />
+    </e>
+    <e n="com.intellij.vcs.commit.RerunCommitChecksAction">
+      <i c="2" l="1748655376828" />
+    </e>
+    <e n="com.intellij.vcs.log.history.FileHistoryPanel$5">
+      <i c="2" l="1743187278899" />
+    </e>
+    <e n="com.intellij.vcs.log.ui.filter.BranchFilterPopupComponent$MyBranchPopupBuilder$BranchFilterAction">
+      <i c="1" l="1757991121017" />
+    </e>
+    <e n="com.intellij.vcs.log.ui.filter.DateFilterPopupComponent$SelectAction">
+      <i c="1" l="1740683597215" />
+    </e>
+    <e n="com.intellij.vcs.log.ui.filter.MultilinePopupBuilder$1">
+      <i c="3" l="1736209036132" />
+    </e>
+    <e n="com.intellij.vcs.log.ui.filter.MultipleValueFilterPopupComponent$PredefinedValueAction">
+      <i c="1" l="1749749436267" />
+    </e>
+    <e n="com.intellij.vcs.log.ui.filter.MultipleValueFilterPopupComponent$SelectMultipleValuesAction">
+      <i c="4" l="1755818635458" />
+    </e>
+    <e n="com.intellij.vcs.log.ui.filter.StructureFilterPopupComponent$SelectVisibleRootAction">
+      <i c="6" l="1749749424131" />
+    </e>
+    <e n="com.intellij.vcs.log.ui.filter.VcsLogGraphOptionsChooserGroup">
+      <i c="6" l="1749749418614" />
+    </e>
+    <e n="com.intellij.xdebugger.impl.breakpoints.RemoveBreakpointGutterIconAction">
+      <i c="53" l="1758929244197" />
+    </e>
+    <e n="com.jetbrains.jsonSchema.settings.mappings.JsonSchemaMappingsConfigurable$1">
+      <i c="1" l="1741812241007" />
+    </e>
+    <e n="com.maddyhome.idea.vim.group.NotificationService$OpenIdeaVimRcAction">
+      <i c="1" l="1737599775874" />
+    </e>
+    <e n="com.maddyhome.idea.vim.ui.HelpLink">
+      <i c="2" l="1737599812956" />
+    </e>
+    <e n="com.maddyhome.idea.vim.ui.ShortcutConflictsSettings">
+      <i c="1" l="1737585172235" />
+    </e>
+    <e n="com.maddyhome.idea.vim.ui.ex.ExShortcutKeyAction">
+      <i c="1823" l="1754509161407" />
+    </e>
+    <e n="copilot.applyInlays">
+      <i c="170" l="1741369320406" />
+    </e>
+    <e n="copilot.applyInlaysNextWord">
+      <i c="3" l="1741362100980" />
+    </e>
+    <e n="copilot.disableCopilot">
+      <i c="1" l="1748356780809" />
+    </e>
+    <e n="copilot.git.commit.button">
+      <i c="14" l="1746314535277" />
+    </e>
+    <e n="copilot.loginGitHub">
+      <i c="1" d="1" l="1741297297062" k="1741297297062" />
+    </e>
+    <e n="copilot.requestCompletions">
+      <i c="3" l="1754407827269" />
+    </e>
+    <e n="de.plushnikov.intellij.plugin.activity.LombokBuildManagerListener$1">
+      <i c="2" l="1748033490015" />
+    </e>
+    <e n="git4idea.actions.GitCheckoutAction">
+      <i c="3" l="1751467798808" />
+    </e>
+    <e n="git4idea.push.GitPushResultNotification$ForcePushNotificationAction">
+      <i c="1" l="1740505325120" />
+    </e>
+    <e n="git4idea.ui.branch.GitBranchActionWrapper">
+      <i c="71" l="1758924094404" />
+    </e>
+    <e n="git4idea.ui.branch.GitBranchPopupActions$CheckoutAsNewBranch">
+      <i c="1" l="1736537658705" />
+    </e>
+    <e n="git4idea.ui.branch.GitBranchPopupActions$LocalBranchActions$CheckoutAction">
+      <i c="2" l="1737685721923" />
+    </e>
+    <e n="git4idea.ui.branch.GitBranchPopupActions$LocalBranchActions$DeleteAction">
+      <i c="2" l="1737057931789" />
+    </e>
+    <e n="git4idea.ui.branch.GitBranchPopupActions$RebaseAction">
+      <i c="1" l="1736543387162" />
+    </e>
+    <e n="git4idea.ui.branch.GitBranchPopupActions$RemoteBranchActions$CheckoutRemoteBranchAction">
+      <i c="6" l="1737601550821" />
+    </e>
+    <e n="git4idea.ui.branch.GitBranchPopupActions$ShowDiffWithBranchAction">
+      <i c="1" l="1736543609770" />
+    </e>
+    <e n="git4idea.ui.branch.GitBranchPopupActions$TagActions$DeleteTagAction">
+      <i c="2" l="1750986700314" />
+    </e>
+    <e n="git4idea.ui.branch.GitBranchPopupActions$UpdateSelectedBranchAction">
+      <i c="1" l="1737685780304" />
+    </e>
+    <e n="git4idea.ui.branch.dashboard.BranchesDashboardActions$DeleteBranchAction">
+      <i c="3" l="1742606275233" />
+    </e>
+    <e n="krasa.mavenhelper.action.MyReimportProjectAction">
+      <i c="2" l="1746825462405" />
+    </e>
+    <e n="krasa.mavenhelper.analyzer.action.JumpToLeftTreeListAction">
+      <i c="1" l="1742514326399" />
+    </e>
+    <e n="krasa.mavenhelper.analyzer.action.JumpToSourceAction">
+      <i c="8" l="1742514422892" />
+    </e>
+    <e n="org.jetbrains.idea.maven.buildtool.MavenSyncConsole$startImport$restartAction$1">
+      <i c="1" l="1736809269070" />
+    </e>
+    <e n="org.jetbrains.plugins.terminal.action.EnableBlockTerminalUiAction">
+      <i c="1" l="1735241935528" />
+    </e>
+    <e n="org.sonarlint.intellij.ui.traffic.light.SonarLintTrafficLightAction">
+      <i c="5" l="1758246668352" />
+    </e>
+    <e n="uk.co.ben_gibson.git.link.ui.actions.menu.BrowserAction">
+      <i c="5" l="1758042251869" />
+    </e>
+    <e n="uk.co.ben_gibson.git.link.ui.actions.menu.CopyAction">
+      <i c="17" l="1753363670944" />
+    </e>
+    <e n="uk.co.ben_gibson.git.link.ui.actions.menu.MarkdownAction">
+      <i c="3" l="1750787748617" />
+    </e>
+    <e n="uk.co.ben_gibson.git.link.ui.actions.vcslog.BrowserAction">
+      <i c="2" l="1749750181788" />
+    </e>
+  </component>
+</application>

@@ -1,0 +1,5 @@
+<application>
+  <component name="PySdkSettings">
+    <option name="PREFERRED_VIRTUALENV_BASE_SDK" value="/opt/homebrew/bin/python3.12" />
+  </component>
+</application>

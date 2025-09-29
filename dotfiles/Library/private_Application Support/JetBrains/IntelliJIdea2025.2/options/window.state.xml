@@ -1,0 +1,51 @@
+<application>
+  <component name="DimensionService">
+    <location key="find.popup.0.0.3600.2338@192dpi" x="1184" y="394" />
+    <location key="find.popup.-1061.-2160.3840.2160" x="623" y="-2000" />
+    <location key="find.popup.-439.-1440.2560.1440" x="501" y="-1246" />
+    <location key="find.popup.-928.-2160.3840.2160@120dpi" x="755" y="-2000" />
+    <location key="find.popup.-928.-2160.3840.2160" x="335" y="-1845" />
+    <size key="find.popup.0.0.3600.2338@192dpi" width="2080" height="1800" />
+    <size key="GridCell.Tab.0.left.0.0.3600.2338@192dpi" width="3468" height="1102" />
+    <size key="GridCell.Tab.0.center.0.0.3600.2338@192dpi" width="3468" height="1102" />
+    <size key="GridCell.Tab.0.right.0.0.3600.2338@192dpi" width="3468" height="1102" />
+    <size key="GridCell.Tab.0.bottom.0.0.3600.2338@192dpi" width="3468" height="1102" />
+    <size key="GridCell.Tab.1.left.0.0.3600.2338@192dpi" width="3468" height="1490" />
+    <size key="GridCell.Tab.1.center.0.0.3600.2338@192dpi" width="3468" height="1490" />
+    <size key="GridCell.Tab.1.right.0.0.3600.2338@192dpi" width="3468" height="1490" />
+    <size key="GridCell.Tab.1.bottom.0.0.3600.2338@192dpi" width="3468" height="1490" />
+    <size key="find.popup.-1061.-2160.3840.2160" width="649" height="834" />
+    <size key="GridCell.Tab.0.left.-1061.-2160.3840.2160" width="3758" height="1328" />
+    <size key="GridCell.Tab.0.center.-1061.-2160.3840.2160" width="3758" height="1328" />
+    <size key="GridCell.Tab.0.right.-1061.-2160.3840.2160" width="3758" height="1328" />
+    <size key="GridCell.Tab.0.bottom.-1061.-2160.3840.2160" width="3758" height="1328" />
+    <size key="GridCell.Tab.0.left.-886.-2160.3840.2160@120dpi" width="3798" height="665" />
+    <size key="GridCell.Tab.0.center.-886.-2160.3840.2160@120dpi" width="3798" height="665" />
+    <size key="GridCell.Tab.0.right.-886.-2160.3840.2160@120dpi" width="3798" height="665" />
+    <size key="GridCell.Tab.0.bottom.-886.-2160.3840.2160@120dpi" width="3798" height="665" />
+    <size key="GridCell.Tab.1.left.-886.-2160.3840.2160@120dpi" width="3798" height="331" />
+    <size key="GridCell.Tab.1.center.-886.-2160.3840.2160@120dpi" width="3798" height="331" />
+    <size key="GridCell.Tab.1.right.-886.-2160.3840.2160@120dpi" width="3798" height="331" />
+    <size key="GridCell.Tab.1.bottom.-886.-2160.3840.2160@120dpi" width="3798" height="331" />
+    <size key="find.popup.-439.-1440.2560.1440" width="1480" height="1132" />
+    <size key="GridCell.Tab.0.left.-928.-2160.3840.2160@120dpi" width="3758" height="1380" />
+    <size key="GridCell.Tab.0.center.-928.-2160.3840.2160@120dpi" width="3758" height="1380" />
+    <size key="GridCell.Tab.0.right.-928.-2160.3840.2160@120dpi" width="3758" height="1380" />
+    <size key="GridCell.Tab.0.bottom.-928.-2160.3840.2160@120dpi" width="3758" height="1380" />
+    <size key="find.popup.-928.-2160.3840.2160@120dpi" width="1792" height="1551" />
+    <size key="find.popup.-928.-2160.3840.2160" width="1233" height="1708" />
+  </component>
+  <component name="WindowManager">
+    <frame x="0" y="44" width="1800" height="1125" extendedState="6" />
+  </component>
+  <component name="WindowStateApplicationService">
+    <state width="621" height="164" key="ShowUsagesActions.dimensionServiceKey" timestamp="1758925615316">
+      <screen x="0" y="44" width="1800" height="1125" />
+    </state>
+    <state width="833" height="768" key="ShowUsagesActions.dimensionServiceKey.ideScale=110" timestamp="1753363289853">
+      <screen x="0" y="44" width="1800" height="1125" />
+    </state>
+    <state width="833" height="768" key="ShowUsagesActions.dimensionServiceKey.ideScale=110/0.44.1800.1125" timestamp="1753363289853" />
+    <state width="621" height="164" key="ShowUsagesActions.dimensionServiceKey/0.44.1800.1125" timestamp="1758925615316" />
+  </component>
+</application>

@@ -1,0 +1,39 @@
+<application>
+  <component name="GitToolBoxAppSettings2">
+    <option name="commitMessageIssueKeyValidation" value="true" />
+    <option name="completionConfigs">
+      <list>
+        <CommitCompletionConfig>
+          <option name="pattern" value="[a-z]+/[^\d]*(\d+).*" />
+          <option name="testInput" value="mcompton/foo_1234-asdf" />
+          <option name="type" value="PATTERN" />
+        </CommitCompletionConfig>
+        <CommitCompletionConfig>
+          <option name="type" value="ISSUE_NAVIGATION" />
+        </CommitCompletionConfig>
+        <CommitCompletionConfig />
+      </list>
+    </option>
+    <option name="decorationParts">
+      <list>
+        <DecorationPartConfig>
+          <option name="type" value="BRANCH" />
+        </DecorationPartConfig>
+        <DecorationPartConfig>
+          <option name="type" value="STATUS" />
+        </DecorationPartConfig>
+        <DecorationPartConfig>
+          <option name="prefix" value="/ " />
+          <option name="type" value="CHANGED_COUNT" />
+        </DecorationPartConfig>
+        <DecorationPartConfig>
+          <option name="postfix" value=")" />
+          <option name="prefix" value="(" />
+          <option name="type" value="TAGS_ON_HEAD" />
+        </DecorationPartConfig>
+      </list>
+    </option>
+    <option name="showPromos" value="false" />
+    <option name="useClickLinkActionToOpenLinks" value="true" />
+  </component>
+</application>

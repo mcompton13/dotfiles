@@ -1,0 +1,562 @@
+<application>
+  <component name="ProjectJdkTable">
+    <jdk version="2">
+      <name value="openjdk-23" />
+      <type value="JavaSDK" />
+      <version value="Oracle OpenJDK 23.0.1 - aarch64" />
+      <homePath value="$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home" />
+      <roots>
+        <annotationsPath>
+          <root type="composite">
+            <root url="jar://$APPLICATION_HOME_DIR$/plugins/java/lib/resources/jdkAnnotations.jar!/" type="simple" />
+          </root>
+        </annotationsPath>
+        <classPath>
+          <root type="composite">
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.base" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.compiler" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.datatransfer" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.desktop" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.instrument" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.logging" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.management" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.management.rmi" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.naming" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.net.http" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.prefs" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.rmi" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.scripting" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.se" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.security.jgss" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.security.sasl" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.smartcardio" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.sql" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.sql.rowset" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.transaction.xa" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.xml" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/java.xml.crypto" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.accessibility" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.attach" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.charsets" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.compiler" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.crypto.cryptoki" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.crypto.ec" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.dynalink" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.editpad" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.graal.compiler" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.graal.compiler.management" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.hotspot.agent" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.httpserver" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.incubator.vector" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.internal.ed" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.internal.jvmstat" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.internal.le" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.internal.md" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.internal.opt" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.internal.vm.ci" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.jartool" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.javadoc" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.jcmd" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.jconsole" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.jdeps" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.jdi" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.jdwp.agent" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.jfr" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.jlink" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.jpackage" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.jshell" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.jsobject" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.jstatd" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.localedata" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.management" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.management.agent" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.management.jfr" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.naming.dns" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.naming.rmi" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.net" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.nio.mapmode" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.sctp" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.security.auth" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.security.jgss" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.unsupported" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.unsupported.desktop" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.xml.dom" type="simple" />
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home!/jdk.zipfs" type="simple" />
+          </root>
+        </classPath>
+        <javadocPath>
+          <root type="composite" />
+        </javadocPath>
+        <sourcePath>
+          <root type="composite">
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.se" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.jdi" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.jfr" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.net" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.rmi" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.sql" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.xml" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.jcmd" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.sctp" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.base" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.jdeps" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.jlink" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.zipfs" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.prefs" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.attach" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.jshell" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.jstatd" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.naming" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.editpad" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.jartool" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.javadoc" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.xml.dom" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.desktop" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.logging" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.charsets" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.compiler" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.dynalink" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.jconsole" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.jpackage" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.jsobject" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.compiler" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.net.http" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.crypto.ec" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.scripting" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.httpserver" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.jdwp.agent" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.localedata" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.management" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.naming.dns" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.naming.rmi" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.instrument" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.management" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.sql.rowset" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.xml.crypto" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.internal.ed" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.internal.le" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.internal.md" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.nio.mapmode" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.unsupported" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.smartcardio" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.internal.opt" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.datatransfer" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.accessibility" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.hotspot.agent" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.security.auth" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.security.jgss" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.security.jgss" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.security.sasl" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.graal.compiler" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.internal.vm.ci" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.management.jfr" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.management.rmi" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/java.transaction.xa" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.crypto.cryptoki" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.incubator.vector" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.internal.jvmstat" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.management.agent" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.unsupported.desktop" type="simple" />
+            <root url="jar://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/lib/src.zip!/jdk.graal.compiler.management" type="simple" />
+          </root>
+        </sourcePath>
+      </roots>
+    </jdk>
+    <jdk version="2">
+      <name value="Poetry (condi)" />
+      <type value="Python SDK" />
+      <version value="Python 3.12.11" />
+      <homePath value="$USER_HOME$/Library/Caches/pypoetry/virtualenvs/condi-OWIuMNKn-py3.12/bin/python" />
+      <roots>
+        <annotationsPath>
+          <root type="composite" />
+        </annotationsPath>
+        <classPath>
+          <root type="composite">
+            <root url="file:///opt/homebrew/Cellar/python@3.12/3.12.11/Frameworks/Python.framework/Versions/3.12/lib/python3.12" type="simple" />
+            <root url="file:///opt/homebrew/Cellar/python@3.12/3.12.11/Frameworks/Python.framework/Versions/3.12/lib/python3.12/lib-dynload" type="simple" />
+            <root url="file://$USER_HOME$/Library/Caches/pypoetry/virtualenvs/condi-OWIuMNKn-py3.12/lib/python3.12/site-packages" type="simple" />
+            <root url="file://$USER_HOME$/Library/Caches/JetBrains/IntelliJIdea2025.2/python_stubs/1707209478" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stdlib" type="simple" />
+          </root>
+        </classPath>
+        <javadocPath>
+          <root type="composite" />
+        </javadocPath>
+        <sourcePath>
+          <root type="composite" />
+        </sourcePath>
+      </roots>
+      <additional ASSOCIATED_PROJECT_PATH="$USER_HOME$/src/condi" SDK_UUID="dfee01d9-4e62-4d63-b3e0-7131be263e03" IS_POETRY="true">
+        <setting name="FLAVOR_ID" value="VirtualEnvSdkFlavor" />
+        <setting name="FLAVOR_DATA" value="{}" />
+      </additional>
+    </jdk>
+    <jdk version="2">
+      <name value="Poetry (deviceNotify)" />
+      <type value="Python SDK" />
+      <version value="Python 3.12.8" />
+      <homePath value="$USER_HOME$/Library/Caches/pypoetry/virtualenvs/devicenotify-RMbmZtRR-py3.12/bin/python" />
+      <roots>
+        <annotationsPath>
+          <root type="composite" />
+        </annotationsPath>
+        <classPath>
+          <root type="composite">
+            <root url="file:///opt/homebrew/Cellar/python@3.12/3.12.8/Frameworks/Python.framework/Versions/3.12/lib/python3.12" type="simple" />
+            <root url="file:///opt/homebrew/Cellar/python@3.12/3.12.8/Frameworks/Python.framework/Versions/3.12/lib/python3.12/lib-dynload" type="simple" />
+            <root url="file://$USER_HOME$/Library/Caches/pypoetry/virtualenvs/devicenotify-RMbmZtRR-py3.12/lib/python3.12/site-packages" type="simple" />
+            <root url="file://$USER_HOME$/src/deviceNotify/src" type="simple" />
+            <root url="file://$USER_HOME$/Library/Caches/JetBrains/IntelliJIdea2024.2/python_stubs/1459795784" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/python-skeletons" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stdlib" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/gdb" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/six" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/boto" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/cffi" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/hvac" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/mock" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pika" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pytz" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/toml" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/tqdm" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/zstd" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/first" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/fpdf2" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/ldap3" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/polib" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pyjks" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pyxdg" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/redis" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/regex" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/retry" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/ujson" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/uWSGI" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/WebOb" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/bleach" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/caldav" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/docker" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/docopt" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/flake8" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/gevent" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/hdbcli" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/ibm-db" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/nanoid" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/passpy" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/peewee" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/Pillow" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/psutil" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pyasn1" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pycurl" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pygit2" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pynput" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pysftp" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/PyYAML" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/qrbill" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/qrcode" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/zxcvbn" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/boltons" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/chevron" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/inifile" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/libsass" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/netaddr" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/olefile" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/passlib" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pexpect" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pyaudio" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/PyMySQL" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pywin32" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/seaborn" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/shapely" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/slumber" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/unidiff" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/vobject" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/WTForms" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/aiofiles" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/assertpy" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/capturer" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/colorama" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/croniter" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/docutils" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/ExifRead" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/greenlet" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/html5lib" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/httplib2" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/jmespath" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/keyboard" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/lzstring" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/Markdown" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/networkx" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/oauthlib" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/openpyxl" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/paramiko" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/psycopg2" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pyflakes" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/Pygments" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pyserial" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/requests" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/RPi.GPIO" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/str2bool" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/tabulate" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/toposort" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/untangle" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/waitress" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/braintree" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/decorator" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/fanstatic" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/icalendar" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/paho-mqtt" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/playsound" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/PyAutoGUI" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pyOpenSSL" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pyRFC3339" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/PyScreeze" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/reportlab" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/ttkthemes" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/wurlitzer" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/xmltodict" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/cachetools" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/commonmark" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/dateparser" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/defusedxml" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/Deprecated" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/Flask-Cors" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/jsonschema" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/portpicker" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pyfarmhash" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/Send2Trash" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/setuptools" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/simplejson" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/SQLAlchemy" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/tensorflow" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/entrypoints" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/flake8-2020" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/JACK-Client" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/mysqlclient" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/opentracing" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pep8-naming" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pycocotools" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pyinstaller" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/python-jose" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/python-nmap" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/python-xlib" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/workalendar" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/aws-xray-sdk" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/console-menu" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/editdistance" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/parsimonious" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/usersettings" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/whatthepatch" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/click-spinner" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/Flask-Migrate" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/humanfriendly" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/python-gflags" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/beautifulsoup4" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/flake8-bugbear" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/Flask-SocketIO" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/python-crontab" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/python-slugify" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/singledispatch" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/flake8-builtins" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/flake8-simplify" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/influxdb-client" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/mypy-extensions" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/python-datemath" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/python-dateutil" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/dockerfile-parse" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/Flask-SQLAlchemy" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/s2clientprotocol" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/flake8-docstrings" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/requests-oauthlib" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/translationstring" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/click-default-group" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/pytest-lazy-fixture" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/flake8-rst-docstrings" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/flake8-typing-imports" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/tree-sitter-languages" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stubs/antlr4-python3-runtime" type="simple" />
+          </root>
+        </classPath>
+        <javadocPath>
+          <root type="composite" />
+        </javadocPath>
+        <sourcePath>
+          <root type="composite" />
+        </sourcePath>
+      </roots>
+      <additional ASSOCIATED_PROJECT_PATH="$USER_HOME$/src/deviceNotify" SDK_UUID="9b0b281c-73c4-44a3-a0e7-a17926a25c92" IS_POETRY="true">
+        <setting name="FLAVOR_ID" value="VirtualEnvSdkFlavor" />
+        <setting name="FLAVOR_DATA" value="{}" />
+      </additional>
+    </jdk>
+    <jdk version="2">
+      <name value="zulu-17 (mise)" />
+      <type value="JavaSDK" />
+      <version value="Azul Zulu 17.0.16" />
+      <homePath value="$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0" />
+      <roots>
+        <annotationsPath>
+          <root type="composite">
+            <root url="jar://$APPLICATION_HOME_DIR$/plugins/java/lib/resources/jdkAnnotations.jar!/" type="simple" />
+          </root>
+        </annotationsPath>
+        <classPath>
+          <root type="composite">
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/com.azul.crs.client" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/com.azul.tooling" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.base" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.compiler" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.datatransfer" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.desktop" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.instrument" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.logging" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.management" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.management.rmi" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.naming" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.net.http" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.prefs" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.rmi" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.scripting" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.se" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.security.jgss" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.security.sasl" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.smartcardio" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.sql" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.sql.rowset" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.transaction.xa" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.xml" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/java.xml.crypto" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.accessibility" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.attach" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.charsets" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.compiler" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.crypto.cryptoki" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.crypto.ec" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.dynalink" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.editpad" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.hotspot.agent" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.httpserver" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.incubator.foreign" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.incubator.vector" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.internal.ed" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.internal.jvmstat" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.internal.le" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.internal.opt" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.internal.vm.ci" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.internal.vm.compiler" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.internal.vm.compiler.management" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.jartool" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.javadoc" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.jcmd" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.jconsole" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.jdeps" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.jdi" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.jdwp.agent" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.jfr" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.jlink" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.jpackage" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.jshell" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.jsobject" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.jstatd" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.localedata" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.management" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.management.agent" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.management.jfr" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.naming.dns" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.naming.rmi" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.net" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.nio.mapmode" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.random" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.sctp" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.security.auth" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.security.jgss" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.unsupported" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.unsupported.desktop" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.xml.dom" type="simple" />
+            <root url="jrt://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0!/jdk.zipfs" type="simple" />
+          </root>
+        </classPath>
+        <javadocPath>
+          <root type="composite" />
+        </javadocPath>
+        <sourcePath>
+          <root type="composite">
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.se" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.jdi" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.jfr" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.net" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.rmi" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.sql" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.xml" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.jcmd" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.sctp" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.base" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.jdeps" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.jlink" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.zipfs" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.prefs" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.attach" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.jshell" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.jstatd" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.random" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.naming" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.editpad" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.jartool" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.javadoc" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.xml.dom" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.desktop" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.logging" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.charsets" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.compiler" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.dynalink" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.jconsole" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.jpackage" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.jsobject" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.compiler" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.net.http" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.crypto.ec" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.scripting" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.httpserver" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.jdwp.agent" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.localedata" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.management" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.naming.dns" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.naming.rmi" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.instrument" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.management" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.sql.rowset" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.xml.crypto" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.internal.ed" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.internal.le" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.nio.mapmode" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.unsupported" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/com.azul.tooling" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.smartcardio" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.internal.opt" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.datatransfer" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.accessibility" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.hotspot.agent" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.security.auth" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.security.jgss" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.security.jgss" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.security.sasl" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.internal.vm.ci" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.management.jfr" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/com.azul.crs.client" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.management.rmi" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/java.transaction.xa" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.crypto.cryptoki" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.incubator.vector" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.internal.jvmstat" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.management.agent" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.incubator.foreign" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.unsupported.desktop" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.internal.vm.compiler" type="simple" />
+            <root url="jar://$USER_HOME$/.local/share/mise/installs_x86_64/java/zulu-17.60.17.0/lib/src.zip!/jdk.internal.vm.compiler.management" type="simple" />
+          </root>
+        </sourcePath>
+      </roots>
+      <additional />
+    </jdk>
+  </component>
+</application>

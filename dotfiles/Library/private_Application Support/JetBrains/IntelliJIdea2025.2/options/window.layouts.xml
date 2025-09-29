@@ -1,0 +1,133 @@
+<application>
+  <component name="ToolWindowLayout"><![CDATA[{
+  "activeLayoutName": "Java Dev",
+  "layouts": {
+    "Java Dev": {
+      "v2": [
+        {
+          "id": "Project",
+          "order": 0,
+          "contentUiType": "COMBO",
+          "weight": 0.25694445
+        },
+        {
+          "id": "Commit",
+          "order": 1,
+          "weight": 0.25694445
+        },
+        {
+          "id": "Bookmarks",
+          "order": 2,
+          "weight": 0.25694445,
+          "isSplit": true
+        },
+        {
+          "id": "Structure",
+          "order": 3,
+          "weight": 0.25,
+          "isSplit": true
+        },
+        {
+          "id": "Maven",
+          "order": 4,
+          "weight": 0.3302778,
+          "isSplit": true
+        },
+        {
+          "id": "Mise",
+          "order": 5,
+          "isActiveOnStart": true,
+          "isVisible": true,
+          "weight": 0.3302778,
+          "isSplit": true
+        },
+        {
+          "id": "Notifications",
+          "order": 0,
+          "anchor": "BOTTOM",
+          "weight": 0.33022222
+        },
+        {
+          "id": "Version Control",
+          "order": 1,
+          "anchor": "BOTTOM",
+          "weight": 0.51600003
+        },
+        {
+          "id": "Problems",
+          "order": 2,
+          "anchor": "BOTTOM"
+        },
+        {
+          "id": "Problems View",
+          "order": 3,
+          "anchor": "BOTTOM"
+        },
+        {
+          "id": "Terminal",
+          "order": 4,
+          "anchor": "BOTTOM",
+          "weight": 0.51600003
+        },
+        {
+          "id": "Python Packages",
+          "order": 5,
+          "anchor": "BOTTOM",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "Services",
+          "order": 6,
+          "anchor": "BOTTOM",
+          "weight": 0.33022222
+        },
+        {
+          "id": "Run",
+          "order": 7,
+          "anchor": "BOTTOM",
+          "isShowStripeButton": false,
+          "weight": 0.33022222
+        },
+        {
+          "id": "Build",
+          "order": 8,
+          "anchor": "BOTTOM",
+          "weight": 0.33022222
+        },
+        {
+          "id": "Database",
+          "order": 9,
+          "anchor": "BOTTOM",
+          "weight": 0.33022222
+        },
+        {
+          "id": "AIAssistant",
+          "order": 0,
+          "anchor": "RIGHT",
+          "isShowStripeButton": false,
+          "weight": 0.3302778
+        },
+        {
+          "id": "Gradle",
+          "order": 1,
+          "anchor": "RIGHT",
+          "weight": 0.25
+        },
+        {
+          "id": "Python Console",
+          "order": 2,
+          "anchor": "RIGHT",
+          "isShowStripeButton": false,
+          "weight": 0.3302778
+        }
+      ],
+      "unifiedWeights": {
+        "top": 0.33,
+        "left": 0.3302778,
+        "bottom": 0.33022222,
+        "right": 0.3302778
+      }
+    }
+  }
+}]]></component>
+</application>

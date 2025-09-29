@@ -1,0 +1,8 @@
+<application>
+  <component name="com.github.l34130.mise.settings.MiseApplicationSettings">
+    <option name="executablePath" value="$USER_HOME$/bin/mise" />
+  </component>
+  <component name="com.github.l34130.mise.settings.MiseSettings">
+    <option name="executablePath" value="/opt/homebrew/bin/mise" />
+  </component>
+</application>

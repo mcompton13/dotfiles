@@ -1,0 +1,6 @@
+<application>
+  <component name="GitToolBoxBlameAppConfig">
+    <option name="blameInlineDateType" value="AUTO_DATE" />
+    <option name="showBlameWidget" value="false" />
+  </component>
+</application>

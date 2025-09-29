@@ -1,0 +1,18 @@
+<application>
+  <component name="BlockTerminalUsage">
+    <option name="blockTerminalUsedLastTimeMillis" value="1746825351597" />
+    <option name="blockTerminalUsedLastVersion" value="243.26053.27" />
+    <option name="feedbackNotificationShown" value="true" />
+    <shellToExecutedCommandsNumber>
+      <entry key="zsh" value="495" />
+    </shellToExecutedCommandsNumber>
+  </component>
+  <component name="ReworkedTerminalUsage"><![CDATA[{
+  "feedbackNotificationShown": true,
+  "enterKeyPressedTimes": 75
+}]]></component>
+  <component name="TerminalOptionsProvider">
+    <option name="myShellPath" value="/opt/homebrew/bin/fish" />
+    <option name="mySoundBell" value="false" />
+  </component>
+</application>
