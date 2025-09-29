@@ -1,0 +1,13 @@
+[env]
+_.path = { path = ["{{ get_env(name='TRUSTED_PROJECT_ROOT', default='') }}/.git/trusted/"], tools = true }
+
+[tools]
+java = "zulu-17"
+jbang = "latest"
+maven = "3.9"
+mvnd = "latest"
+shellcheck = "latest"
+
+[settings]
+idiomatic_version_file_enable_tools = ["java"]
+experimental = true

@@ -1,0 +1,8 @@
+# Setup environment to use x86_64 tools
+[env]
+MISE_INSTALLS_DIR = '~/.local/share/mise/installs_x86_64'
+MISE_DATA_DIR = '~/.local/share/mise_x86_64'
+MISE_ARCH = 'x86_64'
+
+#[tools]
+#terraform =
