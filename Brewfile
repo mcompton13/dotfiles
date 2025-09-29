@@ -10,15 +10,16 @@ brew "ansible"
 brew "azure-cli"
 brew "bash-completion"
 brew "brew-cask-completion"
-brew "python"
+#brew "python"
 brew "chezmoi"
 brew "cue"
 brew "dagger"
 brew "docker-completion"
 brew "docker-compose-completion"
 brew "docker-machine-completion"
-brew "exa"
+brew "eza"
 brew "exercism"
+brew "fish"
 brew "gem-completion"
 brew "git"
 brew "gradle-completion"
@@ -29,7 +30,8 @@ brew "mackup'
 brew "mas"
 brew "maven-completion"
 brew "nuget"
-brew "nvm"
+brew "neovim"
+#brew "nvm"
 brew "open-completion"
 brew "pip-completion"
 brew "pipx"
@@ -53,12 +55,14 @@ cask "1password"
 cask "brave-browser"
 cask "font-fira-code-nerd-font"
 cask "font-jetbrains-mono-nerd-font"
+cask "ghostty", args: { appdir: "/Applications/Developer Tools" }
 cask "intellij-idea", args: { appdir: "/Applications/Developer Tools" }
-#cask "kaleidoscope", args: { appdir: "/Applications/Developer Tools" }
+cask "kaleidoscope2", args: { appdir: "/Applications/Developer Tools" }
 cask "karabiner-elements", args: { appdir: "/Applications/Utilities" }
 cask "keybase"
 cask "kindavim", args: { appdir: "/Applications/Utilities" }
 cask "microsoft-remote-desktop"
+cask "orbstack", args: { appdir: "/Applications/Developer Tools" }
 cask "postman", args: { appdir: "/Applications/Developer Tools" }
 cask "powershell", args: { appdir: "/Applications/Developer Tools" }
 cask "rancher", args: { appdir: "/Applications/Developer Tools" }
