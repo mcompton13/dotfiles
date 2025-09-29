@@ -1,0 +1,21 @@
+#!/bin/sh
+# Script that uses mise configured environment variables to change the behavior of mise itself.
+# Specifically, this allows setting the MISE_ARCH and MISE_INSTALLS_DIR env vars for a particular
+# source repo to use tools for a different architecture. For example, x86_64 Java on an ARM Mac.
+
+MISE=/opt/homebrew/opt/mise/bin/mise
+ENV=/usr/bin/env
+
+# Intentionally call `mise env` twice to allow resolving `MISE_ENV` which can then enable other
+# `MISE_` environment variables.
+MISE_ENV_VARS="$($MISE env --shell bash --dotenv)"
+# Intend $MISE_ENV_VARS to be split into multiple parameters and passed to `env`, so don't quote
+# shellcheck disable=SC2086
+MISE_ENV_VARS="$($ENV $MISE_ENV_VARS $MISE env --shell bash --dotenv)"
+
+echo "$MISE_ENV_VARS" > ~/mise.env
+
+# Now call `mise` with the environment variables that will be set by `mise` itself
+# Intend $MISE_ENV_VARS to be split into multiple parameters and passed to `env`, so don't quote
+# shellcheck disable=SC2086
+$ENV $MISE_ENV_VARS $MISE "$@"
