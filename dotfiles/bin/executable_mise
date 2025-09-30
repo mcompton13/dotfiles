@@ -6,6 +6,8 @@
 MISE=/opt/homebrew/opt/mise/bin/mise
 ENV=/usr/bin/env
 
+#echo "executing 'mise $@'" >&2
+
 # Intentionally call `mise env` twice to allow resolving `MISE_ENV` which can then enable other
 # `MISE_` environment variables.
 MISE_ENV_VARS="$($MISE env --shell bash --dotenv)"
@@ -13,7 +15,8 @@ MISE_ENV_VARS="$($MISE env --shell bash --dotenv)"
 # shellcheck disable=SC2086
 MISE_ENV_VARS="$($ENV $MISE_ENV_VARS $MISE env --shell bash --dotenv)"
 
-echo "$MISE_ENV_VARS" > ~/mise.env
+#echo "Writing MISE_ENV_VARS to ~/mise.env" >&2
+#echo "$MISE_ENV_VARS" > ~/mise.env
 
 # Now call `mise` with the environment variables that will be set by `mise` itself
 # Intend $MISE_ENV_VARS to be split into multiple parameters and passed to `env`, so don't quote
