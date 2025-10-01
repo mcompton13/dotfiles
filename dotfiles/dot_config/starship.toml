@@ -7,6 +7,7 @@ $git_state\
 $git_status\
 $line_break\
 $python\
+$sudo\
 $jobs\
 $cmd_duration\
 $status\
@@ -15,37 +16,36 @@ $character"""
 
 [username]
 format = '([$user]($style)@)'
+style_root = 'bold red'
 style_user = 'bold bright-green'
+# Always show the username...
+show_always = true
+# ...but not if it's my most common username
 aliases = { "mcompton" = '' }
 
 [hostname]
-format = '[$hostname]($style):'
-style = 'bold cyan'
+format = '[$hostname](bold cyan):'
 
 [directory]
 # Uses unicode zero-width space to set the style between regular and read only
 format = '[​]($style)[$read_only]($read_only_style)[$path](prev_fg)'
 read_only = '​'
 read_only_style = 'bold red'
-fish_style_pwd_dir_length = 1
 style = "bold blue"
+fish_style_pwd_dir_length = 1
 truncate_to_repo = false
 truncation_length = 8
 truncation_symbol = '…/'
 
 [git_branch]
-format = "[ $branch]($style)"
-style = "bold bright-purple"
+format = "[ $branch](bold bright-purple)"
 
 [git_state]
-format = '\([$state( $progress_current/$progress_total)]($style)\) '
-style = "bold bright-purple"
+format = '\([$state( $progress_current/$progress_total)](bold bright-purple)\) '
 
 [git_status]
-# Treats conflicted through deleted as a generic "modified" with a * indicator,
+# Treats conflicted through deleted as a generic "modified" with a △ indicator,
 # each is set to unicode zero-width space so they don't show up in the prompt
-#format = "[[(*$conflicted$untracked$modified$staged$renamed$deleted)]($style)($ahead_behind$stashed)]($style)"
-#format = "[($ahead_behind$stashed)[(*$all_status)]($style)]($style)"
 format = "[$ahead_behind(△$conflicted$deleted$renamed$modified$typechanged$staged$untracked)($stashed)]($style)"
 #style = "bold 218"
 style = "bold white"
@@ -60,24 +60,26 @@ behind = '↓'
 stashed = "≡"
 
 [python]
-format = "[$virtualenv]($style) "
-style = "bright-black"
+format = "[$virtualenv](bright-black) "
+
+[sudo]
+disabled = false
+format = '[$symbol ](bold blue)'
+symbol = '𝘚'
 
 [jobs]
+format = '[$number$symbol ](bold green)'
 symbol = '⧾'
-format = '[$number$symbol]($style) '
-style = "bold green"
 
 [cmd_duration]
-format = "([$duration]($style) )"
-style = "bold yellow"
+format = "[$duration ](bold yellow)"
 
 [status]
+disabled = false
 style = 'bold red'
 success_style = 'hidden'
 format = '[$int‼ ]($style)'
 map_symbol = true
-disabled = false
 
 [shlvl]
 disabled = false
@@ -90,4 +92,4 @@ threshold = 0
 [character]
 success_symbol = "[❯](bold white)"
 error_symbol = "[❯](bold red)"
-vimcmd_symbol = "[❮](bold green)"
+vimcmd_symbol = "[❮](bold white)"
