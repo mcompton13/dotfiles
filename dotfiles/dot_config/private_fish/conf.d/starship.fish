@@ -1,3 +1,7 @@
+function fish_preexec --on-event fish_preexec
+    #echo "CMD: $argv"
+end
+
 function fish_prompt
     switch "$fish_key_bindings"
         case fish_hybrid_key_bindings fish_vi_key_bindings

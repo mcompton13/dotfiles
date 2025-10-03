@@ -2,90 +2,96 @@ format = """
 $username\
 $hostname\
 $directory\
+$fill\
 $git_branch\
 $git_state\
 $git_status\
+$fill\
+$cmd_duration\
+$status\
 $line_break\
 $python\
 $sudo\
 $jobs\
-$cmd_duration\
-$status\
 $shlvl\
 $character"""
 
 [username]
-format = '([$user]($style)@)'
-style_root = 'bold red'
-style_user = 'bold bright-green'
+format = "([$user]($style)@)"
+style_root = "bold red"
+style_user = "bold bright-green"
 # Always show the username...
 show_always = true
-# ...but not if it's my most common username
-aliases = { "mcompton" = '' }
+# ...but not if it's my usual username
+aliases = { "mcompton" = "" }
 
 [hostname]
-format = '[$hostname](bold cyan):'
+format = "[$hostname](bold cyan):"
 
 [directory]
-# Uses unicode zero-width space to set the style between regular and read only
-format = '[​]($style)[$read_only]($read_only_style)[$path](prev_fg)'
-read_only = '​'
-read_only_style = 'bold red'
+# Uses dash followed by backspace escape `-\b` to set the style between regular and read only
+format = "[-\b]($style)[$read_only]($read_only_style)[$path](prev_fg) "
+read_only = "-\b"
+read_only_style = "bold red"
 style = "bold blue"
 fish_style_pwd_dir_length = 1
 truncate_to_repo = false
 truncation_length = 8
-truncation_symbol = '…/'
+truncation_symbol = "…/"
+
+[fill]
+symbol = " "
 
 [git_branch]
-format = "[ $branch](bold bright-purple)"
+format = "[$branch](bold bright-purple) "
 
 [git_state]
 format = '\([$state( $progress_current/$progress_total)](bold bright-purple)\) '
 
 [git_status]
 # Treats conflicted through deleted as a generic "modified" with a △ indicator,
-# each is set to unicode zero-width space so they don't show up in the prompt
-format = "[$ahead_behind(△$conflicted$deleted$renamed$modified$typechanged$staged$untracked)($stashed)]($style)"
+# each is set to a dash followed by backspace escape `-\b` so they don't show up in the prompt
+format = "[$ahead_behind(△$conflicted$deleted$renamed$modified$typechanged$staged)($stashed)]($style) "
 #style = "bold 218"
 style = "bold white"
-conflicted = "​"
-untracked = "​"
-modified = "​"
-staged = "​"
-renamed = "​"
-deleted = "​"
-ahead = '↑'
-behind = '↓'
+conflicted = "-\b"
+untracked = "-\b"
+modified = "-\b"
+typechanged = "-\b"
+staged = "-\b"
+renamed = "-\b"
+deleted = "-\b"
+ahead = "↑"
+behind = "↓"
 stashed = "≡"
+
+[jobs]
+format = "[$number$symbol ](bold green)"
+symbol = "⧾"
+
+[cmd_duration]
+format = "[$duration ](bold yellow)"
 
 [python]
 format = "[$virtualenv](bright-black) "
 
 [sudo]
 disabled = false
-format = '[$symbol ](bold blue)'
-symbol = '𝘚'
-
-[jobs]
-format = '[$number$symbol ](bold green)'
-symbol = '⧾'
-
-[cmd_duration]
-format = "[$duration ](bold yellow)"
+format = "[$symbol ](bold blue)"
+symbol = "𝘚"
 
 [status]
 disabled = false
-style = 'bold red'
-success_style = 'hidden'
-format = '[$int‼ ]($style)'
+style = "bold red"
+success_style = "hidden"
+format = "[$int‼ ]($style)"
 map_symbol = true
 
 [shlvl]
 disabled = false
-format = '[$symbol](bold white)'
+format = "[$symbol](bold white)"
 repeat = true
-symbol = '❯'
+symbol = "❯"
 repeat_offset = 1
 threshold = 0
 
