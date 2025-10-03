@@ -2,50 +2,46 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NSStatusItem Preferred Position Item-0</key>
+	<real>417</real>
 	<key>NSWindow Frame SUUpdateAlert</key>
-	<string>656 451 620 392 0 0 1920 1177 </string>
+	<string>590 545 620 398 0 0 1800 1125 </string>
+	<key>NSWindow Frame SUUpdateAlertSmall</key>
+	<string>590 774 620 169 0 0 1800 1125 </string>
 	<key>SUEnableAutomaticChecks</key>
 	<true/>
 	<key>SUHasLaunchedBefore</key>
 	<true/>
 	<key>SULastCheckTime</key>
-	<date>2021-01-29T17:35:24Z</date>
-	<key>SUSendProfileInfo</key>
-	<false/>
+	<date>2025-10-03T14:11:11Z</date>
 	<key>SUUpdateGroupIdentifier</key>
-	<integer>3368788372</integer>
+	<integer>3304087955</integer>
 	<key>SUUpdateRelaunchingMarker</key>
-	<false/>
+	<true/>
 	<key>allowAnyShortcut</key>
 	<true/>
-	<key>almostMaximize</key>
-	<data>
-	YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMS
-	AAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAChC1UkbnVsbAgRGiQpMjdJTFFT
-	VQAAAAAAAAEBAAAAAAAAAAwAAAAAAAAAAAAAAAAAAABb
-	</data>
 	<key>alternateDefaultShortcuts</key>
-	<false/>
+	<true/>
 	<key>bottomHalf</key>
 	<dict>
 		<key>keyCode</key>
-		<integer>125</integer>
+		<integer>38</integer>
 		<key>modifierFlags</key>
 		<integer>1835008</integer>
 	</dict>
 	<key>bottomLeft</key>
 	<dict>
 		<key>keyCode</key>
-		<integer>123</integer>
+		<integer>107</integer>
 		<key>modifierFlags</key>
-		<integer>1966080</integer>
+		<integer>262144</integer>
 	</dict>
 	<key>bottomRight</key>
 	<dict>
 		<key>keyCode</key>
-		<integer>125</integer>
+		<integer>107</integer>
 		<key>modifierFlags</key>
-		<integer>1966080</integer>
+		<integer>1048576</integer>
 	</dict>
 	<key>center</key>
 	<dict>
@@ -54,15 +50,27 @@
 		<key>modifierFlags</key>
 		<integer>1835008</integer>
 	</dict>
-	<key>firstFourth</key>
+	<key>centerHalf</key>
 	<dict>
 		<key>keyCode</key>
-		<integer>122</integer>
+		<integer>107</integer>
 		<key>modifierFlags</key>
-		<integer>1835008</integer>
+		<integer>1310720</integer>
 	</dict>
+	<key>centerThird</key>
+	<dict/>
+	<key>centerTwoThirds</key>
+	<dict/>
+	<key>cycleSizesIsChanged</key>
+	<true/>
+	<key>firstThird</key>
+	<dict/>
+	<key>firstTwoThirds</key>
+	<dict/>
 	<key>gapSize</key>
-	<real>1</real>
+	<real>0.0</real>
+	<key>internalTilingNotified</key>
+	<true/>
 	<key>larger</key>
 	<dict>
 		<key>keyCode</key>
@@ -70,99 +78,57 @@
 		<key>modifierFlags</key>
 		<integer>1835008</integer>
 	</dict>
-	<key>lastFourth</key>
-	<dict>
-		<key>keyCode</key>
-		<integer>118</integer>
-		<key>modifierFlags</key>
-		<integer>1835008</integer>
-	</dict>
+	<key>lastThird</key>
+	<dict/>
+	<key>lastTwoThirds</key>
+	<dict/>
 	<key>lastVersion</key>
-	<string>47</string>
+	<string>97</string>
 	<key>launchOnLogin</key>
 	<true/>
 	<key>leftHalf</key>
-	<dict>
-		<key>keyCode</key>
-		<integer>123</integer>
-		<key>modifierFlags</key>
-		<integer>1835008</integer>
-	</dict>
-	<key>maximize</key>
-	<dict>
-		<key>keyCode</key>
-		<integer>3</integer>
-		<key>modifierFlags</key>
-		<integer>1835008</integer>
-	</dict>
-	<key>maximizeHeight</key>
-	<dict>
-		<key>keyCode</key>
-		<integer>80</integer>
-		<key>modifierFlags</key>
-		<integer>1835008</integer>
-	</dict>
-	<key>moveDown</key>
-	<dict>
-		<key>keyCode</key>
-		<integer>38</integer>
-		<key>modifierFlags</key>
-		<integer>1835008</integer>
-	</dict>
-	<key>moveLeft</key>
 	<dict>
 		<key>keyCode</key>
 		<integer>4</integer>
 		<key>modifierFlags</key>
 		<integer>1835008</integer>
 	</dict>
-	<key>moveRight</key>
+	<key>maximize</key>
 	<dict>
 		<key>keyCode</key>
-		<integer>37</integer>
+		<integer>107</integer>
 		<key>modifierFlags</key>
-		<integer>1835008</integer>
+		<integer>1179648</integer>
 	</dict>
-	<key>moveUp</key>
-	<dict>
-		<key>keyCode</key>
-		<integer>40</integer>
-		<key>modifierFlags</key>
-		<integer>1835008</integer>
-	</dict>
+	<key>maximizeHeight</key>
+	<dict/>
 	<key>nextDisplay</key>
-	<data>
-	YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMS
-	AAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAChC1UkbnVsbAgRGiQpMjdJTFFT
-	VQAAAAAAAAEBAAAAAAAAAAwAAAAAAAAAAAAAAAAAAABb
-	</data>
+	<dict/>
 	<key>previousDisplay</key>
-	<data>
-	YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMS
-	AAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAChC1UkbnVsbAgRGiQpMjdJTFFT
-	VQAAAAAAAAEBAAAAAAAAAAwAAAAAAAAAAAAAAAAAAABb
-	</data>
+	<dict/>
+	<key>reflowTodo</key>
+	<dict>
+		<key>keyCode</key>
+		<integer>45</integer>
+		<key>modifierFlags</key>
+		<integer>786432</integer>
+	</dict>
 	<key>restore</key>
 	<dict>
 		<key>keyCode</key>
-		<integer>51</integer>
+		<integer>32</integer>
 		<key>modifierFlags</key>
 		<integer>1835008</integer>
 	</dict>
 	<key>rightHalf</key>
 	<dict>
 		<key>keyCode</key>
-		<integer>124</integer>
+		<integer>37</integer>
 		<key>modifierFlags</key>
 		<integer>1835008</integer>
 	</dict>
-	<key>secondFourth</key>
-	<dict>
-		<key>keyCode</key>
-		<integer>120</integer>
-		<key>modifierFlags</key>
-		<integer>1835008</integer>
-	</dict>
+	<key>selectedCycleSizes</key>
+	<integer>23</integer>
 	<key>smaller</key>
 	<dict>
 		<key>keyCode</key>
@@ -170,35 +136,39 @@
 		<key>modifierFlags</key>
 		<integer>1835008</integer>
 	</dict>
+	<key>stageSize</key>
+	<real>-1</real>
 	<key>subsequentExecutionMode</key>
 	<integer>0</integer>
-	<key>thirdFourth</key>
+	<key>todo</key>
+	<integer>1</integer>
+	<key>toggleTodo</key>
 	<dict>
 		<key>keyCode</key>
-		<integer>99</integer>
+		<integer>11</integer>
 		<key>modifierFlags</key>
-		<integer>1835008</integer>
+		<integer>786432</integer>
 	</dict>
 	<key>topHalf</key>
 	<dict>
 		<key>keyCode</key>
-		<integer>126</integer>
+		<integer>40</integer>
 		<key>modifierFlags</key>
 		<integer>1835008</integer>
 	</dict>
 	<key>topLeft</key>
 	<dict>
 		<key>keyCode</key>
-		<integer>126</integer>
+		<integer>107</integer>
 		<key>modifierFlags</key>
-		<integer>1966080</integer>
+		<integer>131072</integer>
 	</dict>
 	<key>topRight</key>
 	<dict>
 		<key>keyCode</key>
-		<integer>124</integer>
+		<integer>107</integer>
 		<key>modifierFlags</key>
-		<integer>1966080</integer>
+		<integer>524288</integer>
 	</dict>
 </dict>
 </plist>
