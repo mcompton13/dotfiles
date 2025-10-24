@@ -1,0 +1,56 @@
+{{- /* chezmoi:modify-template */ -}}
+
+{{- $brave_conf := fromJson .chezmoi.stdin  }}
+
+{{- $brave_conf := $brave_conf | setValueAtPath "brave.ai_chat.autocomplete_provider_enabled" false }}
+{{- $brave_conf := $brave_conf | setValueAtPath "brave.ai_chat.context_menu_enabled" false }}
+{{- $brave_conf := $brave_conf | setValueAtPath "brave.ai_chat.show_toolbar_button" false }}
+
+{{- $brave_conf := $brave_conf | setValueAtPath "brave.brave_vpn.show_button" false }}
+
+{{- $brave_conf := $brave_conf | setValueAtPath "brave.wallet.show_wallet_icon_on_toolbar" false }}
+
+{{- $brave_conf := $brave_conf | setValueAtPath "omnibox.prevent_url_elisions" true }}
+
+{{- $brave_conf := $brave_conf | setValueAtPath "default_search_provider.guid" "485bf7d3-0215-45af-87dc-538868000501" }}
+{{- $brave_conf := $brave_conf | setValueAtPath "brave.default_private_search_provider_guid" "485bf7d3-0215-45af-87dc-538868000501" }}
+
+{{- $brave_conf := $brave_conf | setValueAtPath "brave.enable_window_closing_confirm" true }}
+{{- $brave_conf := $brave_conf | setValueAtPath "brave.has_seen_brave_welcome_page" true }}
+
+{{- $brave_conf := $brave_conf | setValueAtPath "brave.branded_wallpaper_notification_dismissed" true }}
+{{- $brave_conf := $brave_conf | setValueAtPath "brave.new_tab_page.show_branded_background_image" false }}
+
+{{- $brave_conf := $brave_conf | setValueAtPath "brave.rewards.show_brave_rewards_button_in_location_bar" false }}
+
+{{- $brave_conf := $brave_conf | setValueAtPath "brave.speedreader.enabled_for_all_sites" true }}
+
+{{- $brave_conf := $brave_conf | setValueAtPath "media_router.enable_media_router" false }}
+
+
+{{- $brave_conf := $brave_conf | setValueAtPath "profile.default_content_setting_values.anti_abuse" 2 }}
+{{- $brave_conf := $brave_conf | setValueAtPath "profile.default_content_setting_values.cookies" 1 }}
+
+{{- $brave_conf := $brave_conf | setValueAtPath "profile.default_content_setting_values.images" 2 }}
+
+
+{{- $allowed_image_sites := list }}
+{{- $allowed_image_sites := append $allowed_image_sites "amazon.com" }}
+{{- $allowed_image_sites := append $allowed_image_sites "appointy.com" }}
+{{- $allowed_image_sites := append $allowed_image_sites "bestbuy.com" }}
+{{- $allowed_image_sites := append $allowed_image_sites "convergepay.com" }}
+{{- $allowed_image_sites := append $allowed_image_sites "cox.com" }}
+{{- $allowed_image_sites := append $allowed_image_sites "docupet.com" }}
+{{- $allowed_image_sites := append $allowed_image_sites "github.com" }}
+{{- $allowed_image_sites := append $allowed_image_sites "gov" }}
+{{- $allowed_image_sites := append $allowed_image_sites "ibm.com" }}
+{{- $allowed_image_sites := append $allowed_image_sites "itron.com" }}
+{{- $allowed_image_sites := append $allowed_image_sites "wikipedia.org" }}
+{{- $allowed_image_sites := append $allowed_image_sites "workday.com" }}
+
+{{- range $allowed_image_sites }}
+  {{- $site_key := print "[*.]" . ",*" }}
+  {{- $brave_conf := $brave_conf | setValueAtPath (list "profile" "content_settings" "exceptions" "images" $site_key "setting") 1 }}
+{{- end }}
+
+{{- $brave_conf | toJson }}
