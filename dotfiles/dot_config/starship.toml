@@ -7,17 +7,19 @@ $git_branch\
 $git_state\
 $git_status\
 $fill\
+$fill\
+$fill\
 $cmd_duration\
 $status\
 $line_break\
 $python\
 $sudo\
 $jobs\
-$shlvl\
-$character"""
+$character\
+$shlvl """
 
 [username]
-format = "([$user]($style)@)"
+format = "([$user]($style)[@](bold fg:none))"
 style_root = "bold red"
 style_user = "bold bright-green"
 # Always show the username...
@@ -26,17 +28,18 @@ show_always = true
 aliases = { "mcompton" = "" }
 
 [hostname]
-format = "[$hostname](bold cyan):"
+format = "[$hostname](bold cyan)[:](bold fg:none)"
 
 [directory]
-# Uses dash followed by backspace escape `-\b` to set the style between regular and read only
-format = "[-\b]($style)[$read_only]($read_only_style)[$path](prev_fg) "
-read_only = "-\b"
+# Styles a non-printable character 0x02 (START_OF_TEXT) to change the style (color) between regular
+# and read-only directories
+format = "[\u0002]($style)[$read_only]($read_only_style)[$path](prev_fg)[/ ](bold fg:none)"
+read_only = "\u0002"
 read_only_style = "bold red"
 style = "bold blue"
 fish_style_pwd_dir_length = 1
 truncate_to_repo = false
-truncation_length = 8
+truncation_length = 6
 truncation_symbol = "…/"
 
 [fill]
@@ -49,53 +52,60 @@ format = "[$branch](bold bright-purple) "
 format = '\([$state( $progress_current/$progress_total)](bold bright-purple)\) '
 
 [git_status]
-# Treats conflicted through deleted as a generic "modified" with a △ indicator,
-# each is set to a dash followed by backspace escape `-\b` so they don't show up in the prompt
+# Treats conflicted through deleted as a generic "modified" with a △ indicator, each is set to a
+# non-printable character 0x02 (START_OF_TEXT) so they don't show up in the prompt
 format = "[$ahead_behind(△$conflicted$deleted$renamed$modified$typechanged$staged)($stashed)]($style) "
 #style = "bold 218"
-style = "bold white"
-conflicted = "-\b"
-untracked = "-\b"
-modified = "-\b"
-typechanged = "-\b"
-staged = "-\b"
-renamed = "-\b"
-deleted = "-\b"
+style = "bold fg:none"
 ahead = "↑"
 behind = "↓"
+conflicted = "\u0002"
+untracked = "\u0002"
+modified = "\u0002"
+typechanged = "\u0002"
+staged = "\u0002"
+renamed = "\u0002"
+deleted = "\u0002"
 stashed = "≡"
 
-[jobs]
-format = "[$number$symbol ](bold green)"
-symbol = "⧾"
-
 [cmd_duration]
-format = "[$duration ](bold yellow)"
+format = "( [$duration](bold yellow))"
+
+[status]
+disabled = false
+style = "bold red"
+success_style = "hidden"
+format = "( [✘$int]($style))"
+map_symbol = true
 
 [python]
 format = "[$virtualenv](bright-black) "
+# Only display if the venv is active, not if the dir happens to hold Python files
+# see https://github.com/starship/starship/pull/6689
+detect_extensions = []
+detect_files = []
 
 [sudo]
 disabled = false
 format = "[$symbol ](bold blue)"
 symbol = "𝘚"
 
-[status]
-disabled = false
-style = "bold red"
-success_style = "hidden"
-format = "[$int‼ ]($style)"
-map_symbol = true
+[jobs]
+format = "[$number$symbol ](bold green)"
+symbol = "⧾"
 
 [shlvl]
 disabled = false
-format = "[$symbol](bold white)"
+format = "[$symbol](prev_fg)"
 repeat = true
 symbol = "❯"
 repeat_offset = 1
 threshold = 0
 
 [character]
-success_symbol = "[❯](bold white)"
+format = "$symbol"
+success_symbol = "[❯](bold fg:bright-green)"
 error_symbol = "[❯](bold red)"
-vimcmd_symbol = "[❮](bold white)"
+vimcmd_symbol = "[❯](bold fg:none)"
+vimcmd_visual_symbol = "[❯](bold fg:bright-cyan)"
+
