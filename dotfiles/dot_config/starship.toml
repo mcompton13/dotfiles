@@ -1,22 +1,138 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# ⎡ ~/.local/share/chezmoi/ ⌈‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾⌉ use_chezmoi ↑≡ ⎤
+# ╰╌❯ chezmoi apply ~/.config/starship.toml                                ❮╌╯
+
+# ⎛ ~/.local/share/chezmoi/ ⎰‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾⎱ use_chezmoi ↑≡ ⎞
+# ╰╌❯ chezmoi apply ~/.config/starship.toml                                ❮╌╯
+
+# ⎛ ~/.local/share/chezmoi/ ⎰‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾⎞
+# ╰╌❯ chezmoi apply ~/.config/starship.toml                                ❮╌╯
+
+# ⎛ ~/.local/share/chezmoi/ ⎰‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾⎞
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ❮╯
+
+# ⎛ ~/.local/share/chezmoi/ ⎰‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾⎞
+# ⎝ ❯ chezmoi apply ~/.config/starship.toml                                  ⎠
+
+# ⎛ ~/.local/share/chezmoi/ ⎰‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾⎞
+# ⎜ ❯ chezmoi apply ~/.config/starship.toml                                  ⎜
+
+# ~/.local/share/chezmoi/ ⎰‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾⎞
+# ❯ chezmoi apply ~/.config/starship.toml                                    ⎝
+
+# ~/.local/share/chezmoi/ ⎰‾‾‾‾‾‾‾‾⎱ use_chezmoi ↑△≡ ⎰‾‾‾‾‾‾‾‾⎱ 3.9 (condi) ⎰⎞
+# ❯ chezmoi apply ~/.config/starship.toml                             1✘ 3s ○╯
+
+# ⎛⎱ ~/.local/share/chezmoi/ ⎰‾‾‾‾‾‾‾⎱ use_chezmoi ↑△≡ ⎰‾‾‾‾‾‾⎱ 3.9 (condi) ⎰⎞
+# ╰❯ chezmoi apply ~/.config/starship.toml                            1✘ 3s ○╯
+
+# ⎛ ~/.local/share/chezmoi/ ⎱▁▁▁▁▁▁▁▁⎰ use_chezmoi ↑△≡ ⎱▁▁▁▁▁▁▁⎰ 3.9 (condi) ⎞
+# ╰❯ chezmoi apply ~/.config/starship.toml                            1✘ 3s ○╯
+
+# ⎛ ~/.local/share/chezmoi/ ⎱▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁⎰⎞
+# ╰❯ chezmoi apply ~/.config/starship.toml                            1✘ 3s ○╯
+
+# ╭ ~/.local/share/chezmoi/ ╮▁▁▁▁▁▁▁╭ use_chezmoi ↑△≡ ╮▁▁▁▁▁▁▁▁╱ 3.9 (condi) ╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                            1✘ 3s ○╯
+
+# ╭ ~/.local/share/chezmoi/ ╮▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁╭╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                            1✘ 3s ○╯
+
+# ╭ ~/.local/share/chezmoi/ ╯▔▔▔▔▔▔▔▔╰ use_chezmoi ↑△≡ ╯▔▔▔▔▔▔▔╰ 3.9 (condi) ╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                            1✘ 3s ○╯
+
+# ⎛ ~/.local/share/chezmoi/ ⎰‾‾‾‾‾‾‾‾⎱ use_chezmoi ↑△≡ ⎰‾‾‾‾‾‾‾⎱ 3.9 (condi) ⎞
+# ╰❯ chezmoi apply ~/.config/starship.toml                            1✘ 3s ○╯
+
+# ⎛ ~/.local/share/chezmoi/ ⎰‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾⎞
+# ╰❯ chezmoi apply ~/.config/starship.toml                            1✘ 3s ○╯
+
+# ╭ ~/.local/share/chezmoi/ ╭───────╮ use_chezmoi ↑△≡ ╭────────╮ 3.9 (condi) ╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                            1✘ 3s ○╯
+
+# ╭❨ ~/.local/share/chezmoi/ ❩──────❨ use_chezmoi ↑△≡ ❩───────❨ 3.9 (condi) ❩╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                 ❨❩╯
+
+# ╭⧼ ~/.local/share/chezmoi/ ⧽──────⧼ use_chezmoi ↑△≡ ⧽───────⧼ 3.9 (condi) ⧽╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭⧺ ~/.local/share/chezmoi/ ⧺──────⧺ use_chezmoi ↑△≡ ⧺───────⧺ 3.9 (condi) ⧺╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭⧾ ~/.local/share/chezmoi/ ⧾──────⧾ use_chezmoi ↑△≡ ⧾───────⧾ 3.9 (condi) ⧾╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭∔ ~/.local/share/chezmoi/ ∔──────∔ use_chezmoi ↑△≡ ∔───────∔ 3.9 (condi) ∔╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭∺ ~/.local/share/chezmoi/ ∺──────∺ use_chezmoi ↑△≡ ∺───────∺ 3.9 (condi) ∺╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭⋮ ~/.local/share/chezmoi/ ⋮──────⋮ use_chezmoi ↑△≡ ⋮───────⋮ 3.9 (condi) ⋮╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭÷ ~/.local/share/chezmoi/ ÷──────÷ use_chezmoi ↑△≡ ÷───────÷ 3.9 (condi) ÷╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭⨫ ~/.local/share/chezmoi/ ⨬──────⨫ use_chezmoi ↑△≡ ⨬───────⩫ 3.9 (condi) ⨬╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭○ ~/.local/share/chezmoi/ ◯───────○ use_chezmoi ↑△≡ ○──────○ 3.9 (condi) ○╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭⧷ ~/.local/share/chezmoi/ ⧷───────⧷ use_chezmoi ↑△≡ ⧷──────⧷ 3.9 (condi) ⧷╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭⊝ ~/.local/share/chezmoi/ ⊝───────⊝ use_chezmoi ↑△≡ ⊝──────⊝ 3.9 (condi) ⊝╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭⊰ ~/.local/share/chezmoi/ ⊱───────⊰ use_chezmoi ↑△≡ ⊱──────⊰ 3.9 (condi) ⊱╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭¦ ~/.local/share/chezmoi/ ¦───────¦ use_chezmoi ↑△≡ ¦──────¦ 3.9 (condi) ¦╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭⊹ ~/.local/share/chezmoi/ ⊹───────⊹ use_chezmoi ↑△≡ ⊹──────⊹ 3.9 (condi) ⊹╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭⸭ ~/.local/share/chezmoi/ ⸭───────⸭ use_chezmoi ↑△≡ ⸭──────⸭ 3.9 (condi) ⸭╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ╭∶ ~/.local/share/chezmoi/ ∶───────∶ use_chezmoi ↑△≡ ∶──────∶ 3.9 (condi) ∶╮
+# ╰❯ chezmoi apply ~/.config/starship.toml                                  ○╯
+
+# ⊹
+
+#[╭⋮](239) $username\
+#
+
+add_newline = false
+
 format = """
-$username\
-$hostname\
-$directory\
-$fill\
-$git_branch\
-$git_state\
-$git_status\
-$fill\
-$fill\
-$fill\
-$cmd_duration\
-$status\
+[\u0002](238 bold)$sudo[⡁](prev_fg bold)$username$hostname$directory[\u0002](238 bold)$sudo[](prev_fg bold)\
+([ ](238 bold)$git_branch$git_state$git_status)[\u0002](238 bold)$sudo[⢈](prev_fg bold)\
+$fill(([⡁](238 bold)$java)( $python)[⢈](238 bold))\
 $line_break\
-$python\
-$sudo\
-$jobs\
-$character\
-$shlvl """
+$character$shlvl """
+
+
+# Java:      
+# Python: 󰌠
+# Kuberentes: 󱃾
+# Docker: 
+# ◉····
+# ◌····
+# 󰇙···󰇙····
+# ⡁text/⢈····⢈
+# ⡁text⢈····⢈  some other text ⢁ ⢣ someText ⡈⢁  ⢣  ⠢ ⡱⢎⡱⢎
+# ૰ ॰ 𑂻 𑇇𑙃 𑅴𑈽𑓆 𑑏 ৽ 󰇙፧⢈ .Caas/ ⁛ master ⁛ d
+# ─ ─
+
+# This handles the right side of the bottom line automatically
+#right_format = """❮[╌](239)$status$cmd_duration[╯](239)"""
+# right_format = """([⡁](239)$status$cmd_duration$jobs[⢈](239 bold))"""
+right_format = """$status$cmd_duration$jobs"""
 
 [username]
 format = "([$user]($style)[@](bold fg:none))"
@@ -33,7 +149,7 @@ format = "[$hostname](bold cyan)[:](bold fg:none)"
 [directory]
 # Styles a non-printable character 0x02 (START_OF_TEXT) to change the style (color) between regular
 # and read-only directories
-format = "[\u0002]($style)[$read_only]($read_only_style)[$path](prev_fg)[/ ](bold fg:none)"
+format = "[\u0002]($style)[$read_only]($read_only_style)[$path](bold prev_fg)[/](bold)"
 read_only = "\u0002"
 read_only_style = "bold red"
 style = "bold blue"
@@ -43,20 +159,26 @@ truncation_length = 6
 truncation_symbol = "…/"
 
 [fill]
-symbol = " "
+symbol = "·"
+#symbol = "─"
+#symbol = "╌"
+#symbol = " "
+#symbol = "‾"
+style = "bold 238"
 
 [git_branch]
-format = "[$branch](bold bright-purple) "
+# format = "[●](239) [$branch](bold bright-purple) "
+format = "[$branch](bold bright-purple)"
 
 [git_state]
-format = '\([$state( $progress_current/$progress_total)](bold bright-purple)\) '
+format = '( \([$state( $progress_current/$progress_total)](bold bright-purple)\))'
 
 [git_status]
 # Treats conflicted through deleted as a generic "modified" with a △ indicator, each is set to a
 # non-printable character 0x02 (START_OF_TEXT) so they don't show up in the prompt
-format = "[$ahead_behind(△$conflicted$deleted$renamed$modified$typechanged$staged)($stashed)]($style) "
+format = "( [$ahead_behind(△$conflicted$deleted$renamed$modified$typechanged$staged)($stashed)]($style))"
 #style = "bold 218"
-style = "bold fg:none"
+style = "bold"
 ahead = "↑"
 behind = "↓"
 conflicted = "\u0002"
@@ -69,17 +191,28 @@ deleted = "\u0002"
 stashed = "≡"
 
 [cmd_duration]
-format = "( [$duration](bold yellow))"
+format = " [$duration](bold yellow)"
 
 [status]
 disabled = false
-style = "bold red"
-success_style = "hidden"
-format = "( [✘$int]($style))"
-map_symbol = true
+success_style = "bold green dimmed"
+failure_style = "bold red"
+symbol = '✘'
+pipestatus_separator = '|'
+# success_symbol = '[✔︎](bold)'
+format = "[$int$symbol]($style)"
+pipestatus_segment_format = "[$int]($style)"
+pipestatus_format = '$pipestatus[$symbol]($style)'
+pipestatus = true
+map_symbol = false
+
+[java]
+format = "[](#E76F00 bold) [${version}](#5382A1 bold)"
+version_format = "${major}.${minor}"
 
 [python]
-format = "[$virtualenv](bright-black) "
+version_format = "$major.$minor"
+format = '[󰌠](#FFD343) [$version \($virtualenv\)](#3776AB Bold)'
 # Only display if the venv is active, not if the dir happens to hold Python files
 # see https://github.com/starship/starship/pull/6689
 detect_extensions = []
@@ -87,16 +220,28 @@ detect_files = []
 
 [sudo]
 disabled = false
-format = "[$symbol ](bold blue)"
-symbol = "𝘚"
+format = "[$symbol](bold red)"
+# symbol = "𝘚 "
+# symbol = "▶"
+# symbol = "❱"
+# symbol = "◍"
+# symbol = "◉"
+# symbol = "𑑎"
+# symbol = "‼︎"
+# symbol = "⠇"
+# symbol = "⁅"
+# symbol = "⋮"
+# symbol = "∶"
+ symbol = "\u0002"
 
 [jobs]
-format = "[$number$symbol ](bold green)"
+format = "[ $number$symbol](bold green)"
 symbol = "⧾"
+# symbol = " "
 
 [shlvl]
 disabled = false
-format = "[$symbol](prev_fg)"
+format = "[$symbol](bold prev_fg)"
 repeat = true
 symbol = "❯"
 repeat_offset = 1
@@ -104,7 +249,7 @@ threshold = 0
 
 [character]
 format = "$symbol"
-success_symbol = "[❯](bold fg:bright-green)"
+success_symbol = "[❯](bold fg:none)"
 error_symbol = "[❯](bold red)"
 vimcmd_symbol = "[❯](bold fg:none)"
 vimcmd_visual_symbol = "[❯](bold fg:bright-cyan)"
