@@ -1,0 +1,11 @@
+# OS and editor junk
+**/.DS_Store
+**/*.sw[poq]
+**/*~
+
+# Never manage: contains secrets or machine-specific state
+Library/Application Support/Syncthing/config.xml
+Library/Containers/com.microsoft.teams2/**/app_settings.json
+
+# IntelliJ caches and machine state (dot-aoh.1)
+Library/Application Support/JetBrains/*/options/{vcs-inputs,mavenIndicesState,other,vim_settings_local,trusted-paths,recentProjects}.xml
