@@ -1,6 +1,3 @@
-# Don't check in stuff that goes into "build" output dir
-out/
-
 # VIM temp files
 *.sw[poq]
 
