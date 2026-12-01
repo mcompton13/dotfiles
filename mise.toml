@@ -5,3 +5,69 @@ shellcheck = "0.11.0"
 shfmt = "3.14.1"
 bats = "1.14.0"
 actionlint = "1.7.12"
+
+[tasks.lint]
+description = "Lint shell scripts with ShellCheck and shfmt"
+sources = [
+  "dotfiles/**/*.sh",
+  "dotfiles/**/*.bash",
+  "dotfiles/bin/executable_allow_master_branch_commit",
+  "dotfiles/bin/executable_find-up",
+  "dotfiles/bin/executable_idea",
+  "dotfiles/bin/executable_mise",
+  "dotfiles/bin/executable_next-dns-ip",
+  "dotfiles/bin/executable_prevent_master_branch_commit",
+  "dotfiles/bin/executable_shift-tz-12h",
+  "dotfiles/bin/executable_smartpage",
+  "dotfiles/bin/executable_sshrc",
+  "dotfiles/bin/executable_use-tailscale-dns",
+  "macos-setup.sh",
+  "mise",
+  "**/run_*",
+]
+run = '''
+shellcheck_status=0
+shellcheck {% for file in task_source_files() %}{{ file | quote }} {% endfor %} || shellcheck_status=$?
+shfmt_status=0
+shfmt -d {% for file in task_source_files() %}{{ file | quote }} {% endfor %} || shfmt_status=$?
+test "$shellcheck_status" -eq 0 && test "$shfmt_status" -eq 0
+'''
+
+[tasks.fmt]
+description = "Format shell scripts with shfmt"
+sources = [
+  "dotfiles/**/*.sh",
+  "dotfiles/**/*.bash",
+  "dotfiles/bin/executable_afind",
+  "dotfiles/bin/executable_allow_master_branch_commit",
+  "dotfiles/bin/executable_find-up",
+  "dotfiles/bin/executable_idea",
+  "dotfiles/bin/executable_mise",
+  "dotfiles/bin/executable_next-dns-ip",
+  "dotfiles/bin/executable_prevent_master_branch_commit",
+  "dotfiles/bin/executable_shift-tz-12h",
+  "dotfiles/bin/executable_smartpage",
+  "dotfiles/bin/executable_sshrc",
+  "dotfiles/bin/executable_use-tailscale-dns",
+  "macos-setup.sh",
+  "mise",
+  "**/run_*",
+]
+run = '''
+shfmt -w {% for file in task_source_files() %}{{ file | quote }} {% endfor %}
+'''
+
+[tasks.test]
+description = "Run Bats tests"
+run = "bats tests/"
+
+[tasks.check]
+description = "Dry-run chezmoi apply against a temporary home"
+run = '''
+temp_home="$(mktemp -d)"
+trap 'rm -rf "$temp_home"' EXIT
+preferences="$temp_home/Library/Application Support/BraveSoftware/Brave-Browser/Default/Preferences"
+mkdir -p "$(dirname "$preferences")"
+printf '{}' > "$preferences"
+HOME="$temp_home" chezmoi --source "$MISE_PROJECT_ROOT" --destination "$temp_home" apply --dry-run
+'''
