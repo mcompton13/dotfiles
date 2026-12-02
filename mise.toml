@@ -5,57 +5,20 @@ shellcheck = "0.11.0"
 shfmt = "3.14.1"
 bats = "1.14.0"
 actionlint = "1.7.12"
+hk = { version = "2.15.0", workflow = "release.yml" }
+pkl = "0.33.1"
 
 [tasks.lint]
-description = "Lint shell scripts with ShellCheck and shfmt"
-sources = [
-  "dotfiles/**/*.sh",
-  "dotfiles/**/*.bash",
-  "dotfiles/bin/executable_allow_master_branch_commit",
-  "dotfiles/bin/executable_find-up",
-  "dotfiles/bin/executable_idea",
-  "dotfiles/bin/executable_mise",
-  "dotfiles/bin/executable_next-dns-ip",
-  "dotfiles/bin/executable_prevent_master_branch_commit",
-  "dotfiles/bin/executable_shift-tz-12h",
-  "dotfiles/bin/executable_smartpage",
-  "dotfiles/bin/executable_sshrc",
-  "dotfiles/bin/executable_use-tailscale-dns",
-  "macos-setup.sh",
-  "mise",
-  "**/run_*",
-]
-run = '''
-shellcheck_status=0
-shellcheck {% for file in task_source_files() %}{{ file | quote }} {% endfor %} || shellcheck_status=$?
-shfmt_status=0
-shfmt -d {% for file in task_source_files() %}{{ file | quote }} {% endfor %} || shfmt_status=$?
-test "$shellcheck_status" -eq 0 && test "$shfmt_status" -eq 0
-'''
+description = "Lint shell scripts and workflows with hk"
+run = "hk check --all"
 
 [tasks.fmt]
-description = "Format shell scripts with shfmt"
-sources = [
-  "dotfiles/**/*.sh",
-  "dotfiles/**/*.bash",
-  "dotfiles/bin/executable_afind",
-  "dotfiles/bin/executable_allow_master_branch_commit",
-  "dotfiles/bin/executable_find-up",
-  "dotfiles/bin/executable_idea",
-  "dotfiles/bin/executable_mise",
-  "dotfiles/bin/executable_next-dns-ip",
-  "dotfiles/bin/executable_prevent_master_branch_commit",
-  "dotfiles/bin/executable_shift-tz-12h",
-  "dotfiles/bin/executable_smartpage",
-  "dotfiles/bin/executable_sshrc",
-  "dotfiles/bin/executable_use-tailscale-dns",
-  "macos-setup.sh",
-  "mise",
-  "**/run_*",
-]
-run = '''
-shfmt -w {% for file in task_source_files() %}{{ file | quote }} {% endfor %}
-'''
+description = "Format shell scripts with hk"
+run = "hk fix --all --step shfmt"
+
+[tasks.setup-hooks]
+description = "Point git at the tracked hooks in .beads/hooks (once per clone)"
+run = "git config core.hooksPath .beads/hooks"
 
 [tasks.test]
 description = "Run Bats tests"

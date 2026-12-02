@@ -131,6 +131,7 @@ bd prime                # Refresh Beads context
 
 ```bash
 ./mise install
+./mise run setup-hooks  # once per clone: enables the git hooks (hk lint on pre-commit)
 ./mise run lint
 ./mise run fmt
 ./mise run test
