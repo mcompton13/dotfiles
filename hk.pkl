@@ -1,17 +1,26 @@
 amends "hk:/Config.pkl"
 import "hk:/Builtins.pkl"
 
+local jactionlint = (Builtins.actionlint) {
+    check = "jactionlint {{files}}"
+}
+
+local mise = (Builtins.mise) {
+    check = "./mise fmt --check"
+    fix = "./mise fmt"
+}
+
 local linters = new Mapping<String, Step> {
-    ["actionlint"] = Builtins.actionlint
-    ["mise"] = Builtins.mise
+    ["jactionlint"] = jactionlint
+    ["mise"] = mise
     ["hk"] = Builtins.hk_validate
     ["shellcheck"] = Builtins.shellcheck
     ["shfmt"] = Builtins.shfmt
 }
 
 local checks = new Mapping<String, Step> {
-    ["actionlint"] = Builtins.actionlint
-    ["mise"] = Builtins.mise
+    ["jactionlint"] = jactionlint
+    ["mise"] = mise
     ["hk"] = Builtins.hk_validate
 }
 
