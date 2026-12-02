@@ -9,7 +9,7 @@ hk = { version = "2.15.0", workflow = "release.yml" }
 pkl = "0.33.1"
 
 [tasks.lint]
-description = "Lint shell scripts and workflows with hk"
+description = "Lint workflows and validate project tooling with hk"
 run = "hk check --all"
 
 [tasks.fmt]

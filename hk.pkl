@@ -9,13 +9,19 @@ local linters = new Mapping<String, Step> {
     ["shfmt"] = Builtins.shfmt
 }
 
+local checks = new Mapping<String, Step> {
+    ["actionlint"] = Builtins.actionlint
+    ["mise"] = Builtins.mise
+    ["hk"] = Builtins.hk_validate
+}
+
 hooks {
     ["pre-commit"] {
         fix = true
         stash = "git"
         steps = linters
     }
-    ["check"] { steps = linters }
+    ["check"] { steps = checks }
     ["fix"] {
         fix = true
         steps = linters
