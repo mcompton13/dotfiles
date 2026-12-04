@@ -2,8 +2,10 @@
 **/.DS_Store
 **/*.sw[poq]
 **/*~
+**/*.md
 
 # Never manage: contains secrets or machine-specific state
+.config/fish/fish_variables
 Library/Application Support/Syncthing/config.xml
 Library/Containers/com.microsoft.teams2/**/app_settings.json
 
