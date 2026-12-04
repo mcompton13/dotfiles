@@ -3,17 +3,20 @@
 # Specifically, this allows setting the MISE_ARCH and MISE_INSTALLS_DIR env vars for a particular
 # source repo to use tools for a different architecture. For example, x86_64 Java on an ARM Mac.
 
-MISE=/opt/homebrew/opt/mise/bin/mise
+MISE_PREFIX="$(brew --prefix mise)" || exit "$?"
+MISE="$MISE_PREFIX/bin/mise"
+# Mise selects shim targets from PATH; symlinks to this wrapper lose the tool name.
+export PATH="$MISE_PREFIX/bin:$PATH"
 ENV=/usr/bin/env
 
 #echo "executing 'mise $@'" >&2
 
 # Intentionally call `mise env` twice to allow resolving `MISE_ENV` which can then enable other
 # `MISE_` environment variables.
-MISE_ENV_VARS="$($MISE env --shell bash --dotenv)"
+MISE_ENV_VARS="$("$MISE" env --shell bash --dotenv)"
 # Intend $MISE_ENV_VARS to be split into multiple parameters and passed to `env`, so don't quote
 # shellcheck disable=SC2086
-MISE_ENV_VARS="$($ENV $MISE_ENV_VARS $MISE env --shell bash --dotenv)"
+MISE_ENV_VARS="$($ENV $MISE_ENV_VARS "$MISE" env --shell bash --dotenv)"
 
 #echo "Writing MISE_ENV_VARS to ~/mise.env" >&2
 #echo "$MISE_ENV_VARS" > ~/mise.env
@@ -21,4 +24,4 @@ MISE_ENV_VARS="$($ENV $MISE_ENV_VARS $MISE env --shell bash --dotenv)"
 # Now call `mise` with the environment variables that will be set by `mise` itself
 # Intend $MISE_ENV_VARS to be split into multiple parameters and passed to `env`, so don't quote
 # shellcheck disable=SC2086
-$ENV $MISE_ENV_VARS $MISE "$@"
+$ENV $MISE_ENV_VARS "$MISE" "$@"
