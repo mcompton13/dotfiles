@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "$PWD/.mise/installs/demo/1/bin/project-tool" "$@"

@@ -1,12 +1,20 @@
 [tools]
 bats = "1.14.0"
-"aqua:gastownhall/beads" = "1.3.4"
+beads = "1.3.4"
 chezmoi = "2.74.2"
 hk = { version = "2.15.0", workflow = "release.yml" }
 jactionlint = "2.7.0"
 pkl = "0.33.1"
 shellcheck = "0.11.0"
 shfmt = "3.14.1"
+
+[tool_alias]
+beads = "aqua:gastownhall/beads"
+fish = "aqua:fish-shell/fish-shell"
+
+[env]
+# Tracked here with the other versions; installed on demand by `mise exec`, not by `mise install`.
+TEST_FISH_VERSION = "4.9.3"
 
 [tasks.lint]
 description = "Lint workflows and validate project tooling with hk"
@@ -22,7 +30,7 @@ run = "git config core.hooksPath .beads/hooks"
 
 [tasks.test]
 description = "Run Bats tests"
-run = "bats tests/"
+run = "./mise exec fish@{{env.TEST_FISH_VERSION}} -- bats tests/"
 
 [tasks.check]
 description = "Dry-run chezmoi apply against a temporary home"

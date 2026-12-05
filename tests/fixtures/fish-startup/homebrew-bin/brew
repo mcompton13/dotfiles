@@ -1,0 +1,8 @@
+#!/bin/sh
+# shellcheck disable=SC2154,SC2016,SC2249
+printf 'brew:%s\n' "$*" >>"$TEST_EVENT_LOG"
+if [ "$1" = "--prefix" ] && [ "$2" = "mise" ]; then
+  printf '%s\n' "$TEST_MISE_PREFIX"
+else
+  exit 1
+fi

@@ -1,0 +1,11 @@
+#!/bin/sh
+# shellcheck disable=SC2154,SC2016,SC2249
+printf 'mise:%s\n' "$*" >>"$TEST_EVENT_LOG"
+case "$*" in
+  "activate fish")
+    printf 'function mise\n    command "%s/bin/mise" $argv\nend\n' "$TEST_MISE_PREFIX"
+    ;;
+  "activate fish --shims")
+    printf 'fish_add_path --prepend "%s/.local/share/mise/shims"\n' "$HOME"
+    ;;
+esac

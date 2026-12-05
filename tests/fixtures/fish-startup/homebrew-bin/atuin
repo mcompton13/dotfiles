@@ -1,0 +1,6 @@
+#!/bin/sh
+# shellcheck disable=SC2154,SC2016,SC2249
+printf 'atuin:%s\n' "$*" >>"$TEST_EVENT_LOG"
+if [ "$1" = "uuid" ]; then
+  printf 'test-session-id\n'
+fi

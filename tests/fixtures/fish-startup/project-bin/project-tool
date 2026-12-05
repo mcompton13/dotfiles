@@ -1,0 +1,2 @@
+#!/bin/sh
+printf 'selected-project-tool\n'

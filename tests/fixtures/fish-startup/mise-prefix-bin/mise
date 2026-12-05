@@ -1,0 +1,3 @@
+#!/bin/sh
+# shellcheck disable=SC2154,SC2016,SC2249
+printf 'prefix:%s\n' "$*" >>"$TEST_EVENT_LOG"
