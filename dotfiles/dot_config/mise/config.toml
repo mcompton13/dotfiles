@@ -1,13 +1,28 @@
 [env]
-_.path = { path = ["{{ get_env(name='TRUSTED_PROJECT_ROOT', default='') }}/.git/trusted/"], tools = true }
+_.path = [
+    { path = ["{{ get_env(name='TRUSTED_PROJECT_ROOT', default='') }}/.git/trusted/"], tools = true },
+    "/usr/local/bin"
+]
 
 [tools]
-java = "zulu-17"
+azure-cli = "latest"
+beads = "latest"
+copilot = "latest"
+dive = "latest"
+java = "zulu-21"
 jbang = "latest"
 maven = "3.9"
 mvnd = "latest"
+node = "latest"
 shellcheck = "latest"
+shfmt = "latest"
+sonar-scanner-cli = "latest"
+
+[tool_alias]
+beads = "aqua:gastownhall/beads"
 
 [settings]
 idiomatic_version_file_enable_tools = ["java"]
+python.uv_venv_auto = "create|source"
 experimental = true
+activate_shims = false
