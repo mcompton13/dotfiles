@@ -1,5 +1,5 @@
 theme = Base16GruvboxDarkHard
 keybind = global:cmd+shift+control+option+semicolon=toggle_quick_terminal
+keybind = global:cmd+shift+control+option+backquote=toggle_quick_terminal
 background-opacity = 0.92
 background-blur = 20
-
