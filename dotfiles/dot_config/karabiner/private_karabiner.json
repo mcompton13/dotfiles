@@ -4,20 +4,203 @@
             "complex_modifications": {
                 "rules": [
                     {
-                        "description": "Exposé current app windows with fn-shift F3",
+                        "description": "⌥ + ENTER to APPLICATION (to pop up context menu)",
+                        "manipulators": [
+                            {
+                                "conditions": [
+                                    {
+                                        "bundle_identifiers": [
+                                            "^com\\.jetbrains\\.intellij$",
+                                            "^md\\.obsidian$",
+                                            "^dev\\.zed\\.Zed$"
+                                        ],
+                                        "type": "frontmost_application_unless"
+                                    }
+                                ],
+                                "from": {
+                                    "key_code": "return_or_enter",
+                                    "modifiers": {
+                                        "mandatory": ["option"],
+                                        "optional": ["caps_lock"]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "key_code": "application",
+                                        "modifiers": []
+                                    }
+                                ],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
+                        "description": "🌐 ⇪ to ⇪",
+                        "manipulators": [
+                            {
+                                "from": {
+                                    "key_code": "caps_lock",
+                                    "modifiers": {
+                                        "mandatory": ["fn"],
+                                        "optional": ["caps_lock"]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "hold_down_milliseconds": 200,
+                                        "key_code": "caps_lock"
+                                    }
+                                ],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
+                        "description": "🌐 Escape to Escape",
+                        "manipulators": [
+                            {
+                                "from": {
+                                    "key_code": "escape",
+                                    "modifiers": { "mandatory": ["fn"] }
+                                },
+                                "to": [{ "key_code": "escape" }],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
+                        "description": "Disable Escape",
+                        "manipulators": [
+                            {
+                                "from": {
+                                    "key_code": "escape",
+                                    "modifiers": { "optional": ["any"] }
+                                },
+                                "to_if_alone": [{ "key_code": "vk_none" }],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
+                        "description": "Quit application by pressing ⌘ q twice",
+                        "manipulators": [
+                            {
+                                "conditions": [
+                                    {
+                                        "name": "command-q",
+                                        "type": "variable_if",
+                                        "value": 1
+                                    }
+                                ],
+                                "from": {
+                                    "key_code": "q",
+                                    "modifiers": {
+                                        "mandatory": ["command"],
+                                        "optional": ["caps_lock"]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "key_code": "q",
+                                        "modifiers": ["left_command"]
+                                    }
+                                ],
+                                "type": "basic"
+                            },
+                            {
+                                "from": {
+                                    "key_code": "q",
+                                    "modifiers": {
+                                        "mandatory": ["command"],
+                                        "optional": ["caps_lock"]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "set_variable": {
+                                            "name": "command-q",
+                                            "value": 1
+                                        }
+                                    }
+                                ],
+                                "to_delayed_action": {
+                                    "to_if_canceled": [
+                                        {
+                                            "set_variable": {
+                                                "name": "command-q",
+                                                "value": 0
+                                            }
+                                        }
+                                    ],
+                                    "to_if_invoked": [
+                                        {
+                                            "set_variable": {
+                                                "name": "command-q",
+                                                "value": 0
+                                            }
+                                        }
+                                    ]
+                                },
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
+                        "description": "🌐 ⇧ F3 to ⇧ F13 (For exposé current app windows with)",
                         "manipulators": [
                             {
                                 "from": {
                                     "key_code": "f3",
                                     "modifiers": { "mandatory": ["fn", "left_shift"] }
                                 },
-                                "to": [{ "key_code": "f14" }],
+                                "to": [
+                                    {
+                                        "key_code": "f13",
+                                        "modifiers": ["right_shift"]
+                                    }
+                                ],
                                 "type": "basic"
                             }
                         ]
                     },
                     {
-                        "description": "Increase or degrease keyboard birghtness with fn-shift F1 and F2",
+                        "description": "🌐 ⌃ F3 to ⌃ F13 (For show desktop)",
+                        "manipulators": [
+                            {
+                                "from": {
+                                    "key_code": "f3",
+                                    "modifiers": { "mandatory": ["fn", "left_control"] }
+                                },
+                                "to": [
+                                    {
+                                        "key_code": "f13",
+                                        "modifiers": ["right_control"]
+                                    }
+                                ],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
+                        "description": "🌐 ⇧ F6 to ⇧ F16 (For show notification center)",
+                        "manipulators": [
+                            {
+                                "from": {
+                                    "key_code": "f6",
+                                    "modifiers": { "mandatory": ["fn", "left_shift"] }
+                                },
+                                "to": [
+                                    {
+                                        "key_code": "f16",
+                                        "modifiers": ["right_shift"]
+                                    }
+                                ],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
+                        "description": "Increase or degrease keyboard birghtness with 🌐 ⇧ F1 and F2",
                         "manipulators": [
                             {
                                 "from": {
@@ -48,20 +231,8 @@
                         ]
                     },
                     {
-                        "description": "Remap ESC to F20",
-                        "manipulators": [
-                            {
-                                "from": {
-                                    "key_code": "escape",
-                                    "modifiers": { "optional": ["caps_lock"] }
-                                },
-                                "to": [{ "key_code": "f20" }],
-                                "type": "basic"
-                            }
-                        ]
-                    },
-                    {
                         "description": "Map caps_lock key to Meta key (⌘⌃⌥) or CTRL+[ (in IntelliJ only) when pressed alone",
+                        "enabled": false,
                         "manipulators": [
                             {
                                 "conditions": [
@@ -118,7 +289,7 @@
                         ]
                     },
                     {
-                        "description": "Meta + simultaneous h and l to ⌘⇧ + F14",
+                        "description": "Meta + simultaneous ← and → to ⌘⇧ + F14",
                         "manipulators": [
                             {
                                 "from": {
@@ -127,8 +298,8 @@
                                         "optional": ["caps_lock"]
                                     },
                                     "simultaneous": [
-                                        { "key_code": "h" },
-                                        { "key_code": "l" }
+                                        { "key_code": "left_arrow" },
+                                        { "key_code": "right_arrow" }
                                     ],
                                     "simultaneous_options": {
                                         "key_down_order": "insensitive",
@@ -147,7 +318,7 @@
                         ]
                     },
                     {
-                        "description": "Meta + simultaneous j and k to ⌘⌃ + F14",
+                        "description": "Meta + simultaneous ↓ and → to ⌃ F14",
                         "manipulators": [
                             {
                                 "from": {
@@ -156,37 +327,8 @@
                                         "optional": ["caps_lock"]
                                     },
                                     "simultaneous": [
-                                        { "key_code": "j" },
-                                        { "key_code": "k" }
-                                    ],
-                                    "simultaneous_options": {
-                                        "key_down_order": "insensitive",
-                                        "key_up_order": "insensitive"
-                                    }
-                                },
-                                "parameters": { "basic.simultaneous_threshold_milliseconds": 50 },
-                                "to": [
-                                    {
-                                        "key_code": "f14",
-                                        "modifiers": ["right_command", "right_control"]
-                                    }
-                                ],
-                                "type": "basic"
-                            }
-                        ]
-                    },
-                    {
-                        "description": "Meta + simultaneous h and j to ⌃ + F14",
-                        "manipulators": [
-                            {
-                                "from": {
-                                    "modifiers": {
-                                        "mandatory": ["right_command", "right_control", "right_option"],
-                                        "optional": ["caps_lock"]
-                                    },
-                                    "simultaneous": [
-                                        { "key_code": "h" },
-                                        { "key_code": "j" }
+                                        { "key_code": "down_arrow" },
+                                        { "key_code": "left_arrow" }
                                     ],
                                     "simultaneous_options": {
                                         "key_down_order": "insensitive",
@@ -205,7 +347,7 @@
                         ]
                     },
                     {
-                        "description": "Meta + simultaneous h and k to ⇧ + F14",
+                        "description": "Meta + simultaneous ↑ and ← to ⇧ + F14",
                         "manipulators": [
                             {
                                 "from": {
@@ -214,8 +356,8 @@
                                         "optional": ["caps_lock"]
                                     },
                                     "simultaneous": [
-                                        { "key_code": "h" },
-                                        { "key_code": "k" }
+                                        { "key_code": "up_arrow" },
+                                        { "key_code": "left_arrow" }
                                     ],
                                     "simultaneous_options": {
                                         "key_down_order": "insensitive",
@@ -234,7 +376,7 @@
                         ]
                     },
                     {
-                        "description": "Meta + simultaneous j and l to ⌘ + F14",
+                        "description": "Meta + simultaneous ↓ and → to ⌘ F14",
                         "manipulators": [
                             {
                                 "from": {
@@ -243,8 +385,8 @@
                                         "optional": ["caps_lock"]
                                     },
                                     "simultaneous": [
-                                        { "key_code": "j" },
-                                        { "key_code": "l" }
+                                        { "key_code": "down_arrow" },
+                                        { "key_code": "right_arrow" }
                                     ],
                                     "simultaneous_options": {
                                         "key_down_order": "insensitive",
@@ -263,7 +405,7 @@
                         ]
                     },
                     {
-                        "description": "Meta + simultaneous k and l to ⌥ + F14",
+                        "description": "Meta + simultaneous ↑ and → to ⌥ F14",
                         "manipulators": [
                             {
                                 "from": {
@@ -272,8 +414,8 @@
                                         "optional": ["caps_lock"]
                                     },
                                     "simultaneous": [
-                                        { "key_code": "k" },
-                                        { "key_code": "l" }
+                                        { "key_code": "up_arrow" },
+                                        { "key_code": "right_arrow" }
                                     ],
                                     "simultaneous_options": {
                                         "key_down_order": "insensitive",
@@ -718,17 +860,18 @@
                                         "optional": ["caps_lock"]
                                     }
                                 },
-                                "to": [{ "shell_command": "open /System/Applications/System\\ Preferences.app" }],
+                                "to": [{ "shell_command": "open /System/Applications/System\\ Settings.app" }],
                                 "type": "basic"
                             }
                         ]
                     }
                 ]
             },
+            "devices": [],
             "fn_function_keys": [
                 {
                     "from": { "key_code": "f6" },
-                    "to": [{ "key_code": "f13" }]
+                    "to": [{ "key_code": "f16" }]
                 }
             ],
             "name": "Default profile",
