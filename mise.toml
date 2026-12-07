@@ -21,6 +21,10 @@ TEST_FISH_VERSION = "4.9.3"
 description = "Lint workflows and validate project tooling with hk"
 run = "hk check --all"
 
+[tasks."lint:ci"]
+description = "Run lints quietly with a GitHub Actions summary"
+run = "./mise run lint --quiet --github-annotations"
+
 [tasks.fmt]
 description = "Format shell scripts with hk"
 run = "hk fix --all --step shfmt"

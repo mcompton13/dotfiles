@@ -64,6 +64,7 @@ This protocol applies when ending a Beads implementation workflow. It is subordi
 ./mise install
 ./mise run setup-hooks  # once per clone: enables the git hooks (hk lint on pre-commit)
 ./mise run lint
+./mise run lint:ci
 ./mise run fmt
 ./mise run test
 ./mise run check
