@@ -11,10 +11,11 @@ local mise = (Builtins.mise) {
 }
 
 local ghostty = new Step {
-    glob = "dotfiles/dot_config/ghostty/config"
+    glob = List("dotfiles/dot_config/ghostty/config", "dotfiles/dot_config/ghostty/themes/*")
     check = """
         if command -v ghostty >/dev/null 2>&1; then
-            ghostty +validate-config --config-file={{files}}
+            # Resolve custom themes from the repo, not the user's home (which is empty in CI).
+            XDG_CONFIG_HOME="$PWD/dotfiles/dot_config" ghostty +validate-config --config-file="$PWD/dotfiles/dot_config/ghostty/config"
         elif [ "${GITHUB_ACTIONS:-}" = "true" ]; then
             echo "::error::Ghostty config validation failed: ghostty is not on PATH"
             exit 1
