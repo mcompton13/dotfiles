@@ -4,6 +4,7 @@ beads = "1.3.4"
 chezmoi = "2.74.2"
 hk = { version = "2.15.0", workflow = "release.yml" }
 jactionlint = "2.7.0"
+jq = "1.8.2"
 pkl = "0.33.1"
 shellcheck = "0.11.0"
 shfmt = "3.14.1"

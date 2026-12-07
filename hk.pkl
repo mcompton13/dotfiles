@@ -15,8 +15,29 @@ local ghostty = new Step {
     check = """
         if command -v ghostty >/dev/null 2>&1; then
             ghostty +validate-config --config-file={{files}}
+        elif [ "${GITHUB_ACTIONS:-}" = "true" ]; then
+            echo "::error::Ghostty config validation failed: ghostty is not on PATH"
+            exit 1
         else
             echo "WARNING: skipping Ghostty config validation: ghostty is not on PATH" >&2
+        fi
+        """
+}
+
+// karabiner_cli lints complex-modifications assets, so wrap the profile's rules in one.
+local karabiner = new Step {
+    glob = "dotfiles/dot_config/private_karabiner/private_karabiner.json"
+    check = """
+        if command -v karabiner_cli >/dev/null 2>&1; then
+            asset="$(mktemp)"
+            trap 'rm -f "$asset"' EXIT
+            jq '{title: "lint", rules: .profiles[0].complex_modifications.rules}' {{files}} > "$asset"
+            karabiner_cli --lint-complex-modifications "$asset"
+        elif [ "${GITHUB_ACTIONS:-}" = "true" ]; then
+            echo "::error::Karabiner config validation failed: karabiner_cli is not on PATH"
+            exit 1
+        else
+            echo "WARNING: skipping Karabiner config validation: karabiner_cli is not on PATH" >&2
         fi
         """
 }
@@ -25,6 +46,7 @@ local linters = new Mapping<String, Step> {
     ["jactionlint"] = jactionlint
     ["mise"] = mise
     ["ghostty"] = ghostty
+    ["karabiner"] = karabiner
     ["hk"] = Builtins.hk_validate
     ["shellcheck"] = Builtins.shellcheck
     ["shfmt"] = Builtins.shfmt
@@ -34,6 +56,7 @@ local checks = new Mapping<String, Step> {
     ["jactionlint"] = jactionlint
     ["mise"] = mise
     ["ghostty"] = ghostty
+    ["karabiner"] = karabiner
     ["hk"] = Builtins.hk_validate
 }
 
