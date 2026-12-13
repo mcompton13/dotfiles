@@ -1,5 +1,27 @@
 {{- /* chezmoi:modify-template */ -}}
 
+{{- /* Managed allowlist: stable UI choices, URL display, and default content settings.
+     Image exceptions below are curated. Sync additions from Brave's UI with
+     ./mise run sync-brave-image-exceptions; use --dry-run to preview without writing.
+     New DNS hosts use [*.]hostname,* unless covered by a parent wildcard.
+     Existing exact exceptions are preserved; IP/context-specific rules stay exact.
+     brave.ai_chat.autocomplete_provider_enabled
+     brave.ai_chat.context_menu_enabled
+     brave.ai_chat.show_toolbar_button
+     brave.brave_vpn.show_button
+     brave.wallet.show_wallet_icon_on_toolbar
+     omnibox.prevent_url_elisions
+     brave.enable_window_closing_confirm
+     brave.new_tab_page.show_branded_background_image
+     brave.rewards.show_brave_rewards_button_in_location_bar
+     brave.speedreader.enabled_for_all_sites
+     media_router.enable_media_router
+     profile.default_content_setting_values.anti_abuse
+     profile.default_content_setting_values.cookies
+     profile.default_content_setting_values.images
+     DuckDuckGo default and private search providers are selected by their GUID.
+     Onboarding/notification markers are omitted because they are generated.
+*/ -}}
 {{- $brave_conf := fromJson .chezmoi.stdin  }}
 
 {{- $brave_conf := $brave_conf | setValueAtPath "brave.ai_chat.autocomplete_provider_enabled" false }}
@@ -16,9 +38,7 @@
 {{- $brave_conf := $brave_conf | setValueAtPath "brave.default_private_search_provider_guid" "485bf7d3-0215-45af-87dc-538868000501" }}
 
 {{- $brave_conf := $brave_conf | setValueAtPath "brave.enable_window_closing_confirm" true }}
-{{- $brave_conf := $brave_conf | setValueAtPath "brave.has_seen_brave_welcome_page" true }}
 
-{{- $brave_conf := $brave_conf | setValueAtPath "brave.branded_wallpaper_notification_dismissed" true }}
 {{- $brave_conf := $brave_conf | setValueAtPath "brave.new_tab_page.show_branded_background_image" false }}
 
 {{- $brave_conf := $brave_conf | setValueAtPath "brave.rewards.show_brave_rewards_button_in_location_bar" false }}
@@ -27,30 +47,40 @@
 
 {{- $brave_conf := $brave_conf | setValueAtPath "media_router.enable_media_router" false }}
 
-
 {{- $brave_conf := $brave_conf | setValueAtPath "profile.default_content_setting_values.anti_abuse" 2 }}
 {{- $brave_conf := $brave_conf | setValueAtPath "profile.default_content_setting_values.cookies" 1 }}
-
 {{- $brave_conf := $brave_conf | setValueAtPath "profile.default_content_setting_values.images" 2 }}
 
+{{- $allowed_image_exceptions := list }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]amazon.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]appointy.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]archive.ph,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]bestbuy.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]cleanbrowsing.org,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]convergepay.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]cox.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]docupet.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]explainxkcd.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]factsmgt.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]github.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]gov,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]ground.news,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]ibm.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]itron.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]jdx.dev,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]jetbrains-ide-services.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]microsoft.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]microsoftonline.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]myworkday.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]nextdns.io,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]score.dev,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]skillsoftcompliance.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]wikipedia.org,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]wolframalpha.com,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]workday.com,*" }}
 
-{{- $allowed_image_sites := list }}
-{{- $allowed_image_sites := append $allowed_image_sites "amazon.com" }}
-{{- $allowed_image_sites := append $allowed_image_sites "appointy.com" }}
-{{- $allowed_image_sites := append $allowed_image_sites "bestbuy.com" }}
-{{- $allowed_image_sites := append $allowed_image_sites "convergepay.com" }}
-{{- $allowed_image_sites := append $allowed_image_sites "cox.com" }}
-{{- $allowed_image_sites := append $allowed_image_sites "docupet.com" }}
-{{- $allowed_image_sites := append $allowed_image_sites "github.com" }}
-{{- $allowed_image_sites := append $allowed_image_sites "gov" }}
-{{- $allowed_image_sites := append $allowed_image_sites "ibm.com" }}
-{{- $allowed_image_sites := append $allowed_image_sites "itron.com" }}
-{{- $allowed_image_sites := append $allowed_image_sites "wikipedia.org" }}
-{{- $allowed_image_sites := append $allowed_image_sites "workday.com" }}
-
-{{- range $allowed_image_sites }}
-  {{- $site_key := print "[*.]" . ",*" }}
-  {{- $brave_conf := $brave_conf | setValueAtPath (list "profile" "content_settings" "exceptions" "images" $site_key "setting") 1 }}
+{{- range $allowed_image_exceptions }}
+  {{- $brave_conf := $brave_conf | setValueAtPath (list "profile" "content_settings" "exceptions" "images" . "setting") 1 }}
 {{- end }}
 
 {{- $brave_conf | toJson }}
