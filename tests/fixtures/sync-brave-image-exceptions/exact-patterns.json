@@ -1,0 +1,13 @@
+{
+  "profile": {
+    "content_settings": {
+      "exceptions": {
+        "images": {
+          "http://192.168.1.1:80,*": {"setting": 1},
+          "http://[::1]:80,*": {"setting": 1},
+          "https://embed.invalid:443,https://top.invalid:443": {"setting": 1}
+        }
+      }
+    }
+  }
+}

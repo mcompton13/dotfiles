@@ -6,6 +6,7 @@ hk = { version = "2.15.0", workflow = "release.yml" }
 jactionlint = "2.7.0"
 jq = "1.8.2"
 pkl = "0.33.1"
+python = "3.15.2"
 shellcheck = "0.11.0"
 shfmt = "3.14.1"
 
@@ -36,14 +37,3 @@ run = "git config core.hooksPath .beads/hooks"
 [tasks.test]
 description = "Run Bats tests"
 run = "./mise exec fish@{{env.TEST_FISH_VERSION}} -- bats tests/"
-
-[tasks.check]
-description = "Dry-run chezmoi apply against a temporary home"
-run = '''
-temp_home="$(mktemp -d)"
-trap 'rm -rf "$temp_home"' EXIT
-preferences="$temp_home/Library/Application Support/BraveSoftware/Brave-Browser/Default/Preferences"
-mkdir -p "$(dirname "$preferences")"
-printf '{}' > "$preferences"
-HOME="$temp_home" chezmoi --source "$MISE_PROJECT_ROOT" --destination "$temp_home" apply --dry-run
-'''

@@ -1,0 +1,8 @@
+Unrelated preferences before the list.
+{{- $allowed_image_exceptions := list }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]z.invalid,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]example.invalid,*" }}
+{{- $allowed_image_exceptions := append $allowed_image_exceptions "[*.]z.invalid,*" }}
+
+{{- range $allowed_image_exceptions }}
+Unrelated preferences after the list.

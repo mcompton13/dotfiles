@@ -1,0 +1,15 @@
+{
+  "unrelated": "do-not-copy",
+  "profile": {
+    "content_settings": {
+      "exceptions": {
+        "images": {
+          "https://new.invalid:443,*": {"setting": 1, "last_modified": "do-not-copy"},
+          "[*.]z.invalid,*": {"setting": 1},
+          "https://blocked.invalid:443,*": {"setting": 2},
+          "https://unset.invalid:443,*": {}
+        }
+      }
+    }
+  }
+}

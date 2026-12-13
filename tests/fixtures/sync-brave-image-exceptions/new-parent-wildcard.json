@@ -1,0 +1,13 @@
+{
+  "profile": {
+    "content_settings": {
+      "exceptions": {
+        "images": {
+          "https://shop.new.invalid:443,*": {"setting": 1},
+          "https://new.invalid:443,*": {"setting": 1},
+          "https://only.subdomain.invalid:443,*": {"setting": 1}
+        }
+      }
+    }
+  }
+}

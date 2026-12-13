@@ -1,0 +1,14 @@
+{
+  "profile": {
+    "content_settings": {
+      "exceptions": {
+        "images": {
+          "https://shop.example.invalid:443,*": {"setting": 1},
+          "https://deep.shop.example.invalid:443,*": {"setting": 1},
+          "https://example.invalid:443,*": {"setting": 1},
+          "https://notexample.invalid:443,*": {"setting": 1}
+        }
+      }
+    }
+  }
+}
