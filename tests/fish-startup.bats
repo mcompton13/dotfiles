@@ -1,5 +1,6 @@
 #!/usr/bin/env bats
-# shellcheck disable=SC2154,SC2292
+# Bats supplies test-directory variables and run's status/output (SC2154).
+# shellcheck disable=SC2154
 
 # Pinned in mise.toml [env] so it stays in sync with the other tool versions.
 FISH_VERSION="${TEST_FISH_VERSION:?run through ./mise run test}"
@@ -80,7 +81,7 @@ assert_event_before() {
   second_line="$(grep -nFx "$2" "$TEST_EVENT_LOG")"
   first_line="${first_line%%:*}"
   second_line="${second_line%%:*}"
-  [ "$first_line" -lt "$second_line" ]
+  [[ "$first_line" -lt "$second_line" ]]
 }
 
 assert_event_absent() {
@@ -92,7 +93,7 @@ assert_event_absent() {
 assert_single_interactive_activation() {
   local activation_count
   activation_count="$(grep -Fxc 'mise:activate fish' "$TEST_EVENT_LOG" || true)"
-  [ "$activation_count" -eq 1 ]
+  [[ "$activation_count" -eq 1 ]]
 }
 
 @test "Fish scripts parse and a broken syntax fixture is rejected" {
@@ -100,9 +101,9 @@ assert_single_interactive_activation() {
     "$FISH_SOURCE"/conf.d/*.fish \
     "$FISH_SOURCE"/functions/*.fish \
     "$FISH_SOURCE"/completions/*.fish; do
-    [ -L "$script" ] && continue
+    [[ -L "$script" ]] && continue
     run "$FISH_BIN" --no-config -n "$script"
-    [ "$status" -eq 0 ] || {
+    [[ "$status" -eq 0 ]] || {
       printf 'Fish syntax failed in %s:\n%s\n' "$script" "$output" >&2
       return 1
     }
@@ -117,7 +118,7 @@ assert_single_interactive_activation() {
 
 @test "conf.d startup order and baseline PATH are preserved" {
   run fish_run -i "$FIXTURES/checks/path-order.fish"
-  [ "$status" -eq 0 ]
+  [[ "$status" -eq 0 ]]
   assert_event_before 'orbstack-init' 'baseline-complete'
   assert_event_before 'baseline-complete' 'mise:activate fish'
   assert_event_before 'mise:activate fish' 'mise-complete'
@@ -131,13 +132,13 @@ assert_single_interactive_activation() {
     "$TEST_CONFIG/conf.d/__user-paths.fish"
 
   run fish_run -i "$FIXTURES/checks/path-order.fish"
-  [ "$status" -ne 0 ]
+  [[ "$status" -ne 0 ]]
 }
 
 @test "enabled interactive mise activation runs once and substitutes the wrapper path" {
   run fish_run -i -c 'mise wrapper-probe'
 
-  [ "$status" -eq 0 ]
+  [[ "$status" -eq 0 ]]
   assert_single_interactive_activation
   grep -Fqx 'mise:wrapper-probe' "$TEST_EVENT_LOG"
   assert_event_absent 'prefix:wrapper-probe'
@@ -147,7 +148,7 @@ assert_single_interactive_activation() {
   TEST_MISE_FISH_AUTO_ACTIVATE=0
   run fish_run -i -c 'exit'
 
-  [ "$status" -eq 0 ]
+  [[ "$status" -eq 0 ]]
   assert_event_absent 'brew:'
   assert_event_absent 'mise:'
 }
@@ -157,8 +158,8 @@ assert_single_interactive_activation() {
     "$TEST_CONFIG/conf.d/mise-activate.fish"
 
   run fish_run -i -c 'exit'
-  [ "$status" -eq 0 ]
-  [ "$(grep -Fxc 'mise:activate fish' "$TEST_EVENT_LOG" || true)" -eq 2 ] || {
+  [[ "$status" -eq 0 ]]
+  [[ "$(grep -Fxc 'mise:activate fish' "$TEST_EVENT_LOG" || true)" -eq 2 ]] || {
     cat "$TEST_EVENT_LOG" >&2
     return 1
   }
@@ -170,9 +171,10 @@ assert_single_interactive_activation() {
 }
 
 @test "vendor config loads only from the isolated test tree" {
+  # Fish, not the enclosing Bash test, must expand these variables.
   # shellcheck disable=SC2016
   run fish_run -i -c 'printf "%s\n" $__fish_vendor_confdirs $__fish_vendor_funcdirs $__fish_vendor_compdirs'
-  [ "$status" -eq 0 ]
+  [[ "$status" -eq 0 ]]
   grep -Fqx 'vendor-sentinel' "$TEST_EVENT_LOG" || {
     printf 'vendor sentinel did not run: isolated vendor dir was not loaded\n' >&2
     return 1
@@ -183,7 +185,7 @@ assert_single_interactive_activation() {
   # these tests environment-dependent, so fail loudly instead.
   local dir
   while IFS= read -r dir; do
-    [ -n "$dir" ] || continue
+    [[ -n "$dir" ]] || continue
     [[ "$dir" == "$BATS_TEST_TMPDIR"/* ]] && continue
     if compgen -G "$dir/*.fish" >/dev/null; then
       printf 'host vendor Fish files would affect startup: %s\n' "$dir" >&2
@@ -196,7 +198,7 @@ assert_single_interactive_activation() {
 @test "the user-level mise-activate.fish mask shadows the vendor snippet" {
   run fish_run -i -c 'exit'
 
-  [ "$status" -eq 0 ]
+  [[ "$status" -eq 0 ]]
   assert_single_interactive_activation
 }
 
@@ -205,25 +207,25 @@ assert_single_interactive_activation() {
 
   run fish_run -i -c 'exit'
 
-  [ "$status" -eq 0 ]
-  [ "$(grep -Fxc 'mise:activate fish' "$TEST_EVENT_LOG" || true)" -eq 2 ]
+  [[ "$status" -eq 0 ]]
+  [[ "$(grep -Fxc 'mise:activate fish' "$TEST_EVENT_LOG" || true)" -eq 2 ]]
 }
 
 @test "non-interactive shims take precedence and resolve a project tool" {
   run fish_run "$FIXTURES/checks/project-tool.fish"
 
-  [ "$status" -eq 0 ]
-  [ "$(grep -Fxc 'mise:activate fish --shims' "$TEST_EVENT_LOG" || true)" -eq 1 ]
+  [[ "$status" -eq 0 ]]
+  [[ "$(grep -Fxc 'mise:activate fish --shims' "$TEST_EVENT_LOG" || true)" -eq 1 ]]
   assert_event_absent 'brew:'
 }
 
 @test "optional OrbStack startup is skipped when missing and failures stay visible" {
   rm -f "$TEST_HOME/.orbstack/shell/init2.fish"
   run fish_run -i -c 'exit'
-  [ "$status" -eq 0 ]
+  [[ "$status" -eq 0 ]]
   assert_event_absent 'orbstack-init'
   run fish_run -i "$FIXTURES/checks/orbstack-skipped.fish"
-  [ "$status" -eq 0 ]
+  [[ "$status" -eq 0 ]]
 
   cp -f "$FIXTURES/negative/orbstack-init-failure.fish" \
     "$TEST_HOME/.orbstack/shell/init2.fish"
@@ -234,27 +236,27 @@ assert_single_interactive_activation() {
 @test "vi, Atuin, and fzf bindings remain active" {
   run fish_run -i "$FIXTURES/checks/bindings.fish"
 
-  [ "$status" -eq 0 ]
+  [[ "$status" -eq 0 ]]
 }
 
 @test "vendor mask, removed snippets, README, and fish_variables state remain correct" {
   if grep -Eq '^[[:space:]]*[^#[:space:]]' "$FISH_SOURCE/conf.d/mise-activate.fish"; then
     return 1
   fi
-  [ ! -e "$FISH_SOURCE/conf.d/orbstack.fish" ]
-  [ ! -e "$FISH_SOURCE/fish_variables" ]
-  [ -f "$FISH_SOURCE/conf.d/README.md" ]
+  [[ ! -e "$FISH_SOURCE/conf.d/orbstack.fish" ]]
+  [[ ! -e "$FISH_SOURCE/fish_variables" ]]
+  [[ -f "$FISH_SOURCE/conf.d/README.md" ]]
 
   run "$CHEZMOI_BIN" --source "$ROOT" --destination "$TEST_HOME" \
     managed "$TEST_HOME/.config/fish/conf.d/README.md"
-  [ "$status" -eq 0 ]
-  [ -z "$output" ]
+  [[ "$status" -eq 0 ]]
+  [[ -z "$output" ]]
 
   TEST_CHEZMOI_SOURCE="$BATS_TEST_TMPDIR/chezmoi-source"
   mkdir -p "$TEST_CHEZMOI_SOURCE/dot_config/private_fish"
   cp -f "$ROOT/dotfiles/.chezmoiignore" "$TEST_CHEZMOI_SOURCE/.chezmoiignore"
   : >"$TEST_CHEZMOI_SOURCE/dot_config/private_fish/fish_variables"
   run "$CHEZMOI_BIN" --source "$TEST_CHEZMOI_SOURCE" --destination "$TEST_HOME" ignored
-  [ "$status" -eq 0 ]
+  [[ "$status" -eq 0 ]]
   [[ "$output" == *".config/fish/fish_variables"* ]]
 }

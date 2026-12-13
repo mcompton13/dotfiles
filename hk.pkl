@@ -10,6 +10,16 @@ local mise = (Builtins.mise) {
     fix = "./mise fmt"
 }
 
+local shellcheck_bats = new Step {
+    glob = "**/*.bats"
+    check = Builtins.shellcheck.check
+}
+
+local shfmt_bats = new Step {
+    glob = "**/*.bats"
+    check_diff = Builtins.shfmt.check_diff
+}
+
 local ghostty = new Step {
     glob = List("dotfiles/dot_config/ghostty/config", "dotfiles/dot_config/ghostty/themes/*")
     check = """
@@ -50,6 +60,7 @@ local linters = new Mapping<String, Step> {
     ["karabiner"] = karabiner
     ["hk"] = Builtins.hk_validate
     ["shellcheck"] = Builtins.shellcheck
+    ["shellcheck-bats"] = shellcheck_bats
     ["shfmt"] = Builtins.shfmt
 }
 
@@ -59,6 +70,8 @@ local checks = new Mapping<String, Step> {
     ["ghostty"] = ghostty
     ["karabiner"] = karabiner
     ["hk"] = Builtins.hk_validate
+    ["shellcheck-bats"] = shellcheck_bats
+    ["shfmt-bats"] = shfmt_bats
 }
 
 hooks {
