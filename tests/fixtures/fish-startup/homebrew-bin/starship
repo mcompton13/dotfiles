@@ -1,2 +1,21 @@
 #!/bin/sh
-exit 0
+
+# The Bats startup harness supplies TEST_STARSHIP_LOG through the environment.
+# shellcheck disable=SC2154
+printf '%s\n' "$*" >>"$TEST_STARSHIP_LOG"
+
+if [ "$#" -ne 3 ] || [ "$1" != init ] || [ "$2" != fish ] || [ "$3" != --print-full-init ]; then
+  printf '%s\n' 'unexpected Starship invocation' >&2
+  exit 64
+fi
+
+cat <<'FISH'
+set -gx STARSHIP_SHELL fish
+set -gx VIRTUAL_ENV_DISABLE_PROMPT 1
+function fish_prompt
+    printf '%s' starship-prompt-sentinel
+end
+function fish_right_prompt
+    printf '%s' starship-right-prompt-sentinel
+end
+FISH

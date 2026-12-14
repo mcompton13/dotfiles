@@ -18,6 +18,7 @@ fish = "aqua:fish-shell/fish-shell"
 [env]
 # Tracked here with the other versions; installed on demand by `mise exec`, not by `mise install`.
 TEST_FISH_VERSION = "4.9.3"
+TEST_STARSHIP_VERSION = "1.27.0"
 
 [tasks.lint]
 description = "Lint workflows and validate project tooling with hk"

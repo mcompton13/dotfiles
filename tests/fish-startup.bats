@@ -22,6 +22,7 @@ setup() {
   TEST_ORBSTACK_PATH="$BATS_TEST_TMPDIR/orbstack/bin"
   TEST_MISE_PREFIX="$BATS_TEST_TMPDIR/mise"
   TEST_EVENT_LOG="$BATS_TEST_TMPDIR/events.log"
+  TEST_STARSHIP_LOG="$BATS_TEST_TMPDIR/starship.log"
   TEST_PROJECT_ROOT="$BATS_TEST_TMPDIR/project"
   TEST_PATH="$TEST_HOMEBREW_PATH:/usr/bin:/bin"
 
@@ -68,11 +69,20 @@ fish_run() {
     XDG_STATE_HOME="$TEST_XDG_STATE_HOME" \
     MISE_FISH_AUTO_ACTIVATE="${TEST_MISE_FISH_AUTO_ACTIVATE-}" \
     TEST_EVENT_LOG="$TEST_EVENT_LOG" \
+    TEST_STARSHIP_LOG="$TEST_STARSHIP_LOG" \
     TEST_HOMEBREW_PATH="$TEST_HOMEBREW_PATH" \
     TEST_MISE_PREFIX="$TEST_MISE_PREFIX" \
     TEST_ORBSTACK_PATH="$TEST_ORBSTACK_PATH" \
     PROJECT_ROOT="$TEST_PROJECT_ROOT" \
     "$FISH_BIN" "$@"
+}
+
+assert_starship_init_called() {
+  local init_command init_count
+  IFS= read -r init_command <"$TEST_STARSHIP_LOG"
+  [[ "$init_command" = 'init fish --print-full-init' ]]
+  init_count="$(wc -l <"$TEST_STARSHIP_LOG")"
+  [[ "$init_count" -eq 1 ]]
 }
 
 assert_event_before() {
@@ -231,6 +241,39 @@ assert_single_interactive_activation() {
     "$TEST_HOME/.orbstack/shell/init2.fish"
   run fish_run -i -c 'exit'
   [[ "$output" == *orb-init-failure-sentinel-command* ]]
+}
+
+@test "interactive Fish sources generated Starship init from PATH" {
+  # Fish, not the enclosing Bash test, must expand the generated init's variables.
+  # shellcheck disable=SC2016
+  run fish_run -i -c 'fish_prompt; printf "\n"; fish_right_prompt; printf "\n%s\n%s\n" "$STARSHIP_SHELL" "$VIRTUAL_ENV_DISABLE_PROMPT"'
+
+  [[ "$status" -eq 0 ]]
+  [[ "$output" == *starship-prompt-sentinel* ]]
+  [[ "$output" == *starship-right-prompt-sentinel* ]]
+  [[ "$output" == *$'\nfish\n1'* ]]
+  assert_starship_init_called
+}
+
+@test "non-interactive Fish does not invoke Starship" {
+  : >"$TEST_STARSHIP_LOG"
+  run fish_run -c 'exit'
+
+  [[ "$status" -eq 0 ]]
+  [[ ! -s "$TEST_STARSHIP_LOG" ]]
+}
+
+@test "missing Starship leaves an existing prompt intact and reports the error" {
+  cp -f "$FIXTURES/checks/starship-existing-prompt.fish" \
+    "$TEST_CONFIG/conf.d/__00-starship-existing-prompt.fish"
+  rm -f "$TEST_HOMEBREW_PATH/starship"
+
+  run fish_run -i -c 'fish_prompt'
+
+  [[ "$status" -eq 0 ]]
+  [[ "$output" == *existing-prompt-sentinel* ]]
+  [[ "$output" == *"starship: executable not found"* ]]
+  [[ ! -e "$TEST_STARSHIP_LOG" ]]
 }
 
 @test "vi, Atuin, and fzf bindings remain active" {
