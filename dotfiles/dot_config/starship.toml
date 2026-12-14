@@ -171,7 +171,7 @@ style = "bold 238"
 format = "[$branch](bold bright-purple)"
 
 [git_state]
-format = '( \([$state( $progress_current/$progress_total)](bold bright-purple)\))'
+format = ' [$state( $progress_current/$progress_total)](bold bright-purple)'
 
 [git_status]
 # Treats conflicted through deleted as a generic "modified" with a △ indicator, each is set to a
@@ -253,4 +253,3 @@ success_symbol = "[❯](bold fg:none)"
 error_symbol = "[❯](bold red)"
 vimcmd_symbol = "[❯](bold fg:none)"
 vimcmd_visual_symbol = "[❯](bold fg:bright-cyan)"
-
