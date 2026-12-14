@@ -1,0 +1,9 @@
+line-length = 100
+# Assume Python 3.15
+target-version = "py315"
+extend-exclude = ["dotfiles/bin/ChromeAppDownloader.py"]
+force-exclude = true
+
+[lint.per-file-ignores]
+# Chezmoi executable_ templates get executable permissions when applied, not in the source tree.
+"dotfiles/bin/executable_random_chores.py" = ["EXE001"]

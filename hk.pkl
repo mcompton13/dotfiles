@@ -62,6 +62,8 @@ local linters = new Mapping<String, Step> {
     ["shellcheck"] = Builtins.shellcheck
     ["shellcheck-bats"] = shellcheck_bats
     ["shfmt"] = Builtins.shfmt
+    ["ruff"] = Builtins.ruff
+    ["ruff-format"] = Builtins.ruff_format
 }
 
 local checks = new Mapping<String, Step> {
@@ -72,6 +74,8 @@ local checks = new Mapping<String, Step> {
     ["hk"] = Builtins.hk_validate
     ["shellcheck-bats"] = shellcheck_bats
     ["shfmt-bats"] = shfmt_bats
+    ["ruff"] = Builtins.ruff
+    ["ruff-format"] = Builtins.ruff_format
 }
 
 hooks {

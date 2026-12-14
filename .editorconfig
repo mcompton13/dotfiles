@@ -13,3 +13,7 @@ indent_size = 2
 # A shfmt specific key
 # noinspection EditorConfigKeyCorrectness
 switch_case_indent = true
+
+[*.py]
+indent_style = space
+indent_size = 4
