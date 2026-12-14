@@ -42,13 +42,18 @@ assert_pattern_absent() {
 }
 
 prepare_mise_task() {
-  python3 - "$repo/mise.toml" "$home" <<'PY'
+  local python_version
+  python_version="$("$BATS_TEST_DIRNAME/../mise" --cd "$BATS_TEST_DIRNAME/.." current python)"
+  python3 - "$repo/mise.toml" "$home" "$python_version" <<'PY'
 import json
 from pathlib import Path
 import sys
 
-destination, home = sys.argv[1:]
-Path(destination).write_text(f"[env]\nHOME = {json.dumps(home)}\n")
+destination, home, python_version = sys.argv[1:]
+Path(destination).write_text(
+    f"[tools]\npython = {json.dumps(python_version)}\n\n"
+    f"[env]\nHOME = {json.dumps(home)}\n"
+)
 PY
 }
 
