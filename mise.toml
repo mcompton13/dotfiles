@@ -10,6 +10,7 @@ python = "3.15.2"
 ruff = "0.17.7"
 shellcheck = "0.11.0"
 shfmt = "3.14.1"
+uv = "0.13.10"
 
 [tool_alias]
 beads = "aqua:gastownhall/beads"
@@ -37,5 +38,13 @@ description = "Point git at the tracked hooks in .beads/hooks (once per clone)"
 run = "git config core.hooksPath .beads/hooks"
 
 [tasks.test]
+description = "Run pytest and Bats tests"
+depends = ["test:pytest", "test:bats"]
+
+[tasks."test:pytest"]
+description = "Run pytest tests"
+run = "./mise exec -- uv run --locked pytest"
+
+[tasks."test:bats"]
 description = "Run Bats tests"
-run = "./mise exec fish@{{env.TEST_FISH_VERSION}} -- bats tests/"
+run = "./mise exec -- bats tests/"
