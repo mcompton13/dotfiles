@@ -10,6 +10,7 @@ setup() {
   FISH_SOURCE="$ROOT/dotfiles/dot_config/private_fish"
   FIXTURES="$BATS_TEST_DIRNAME/fixtures/fish-startup"
   FISH_BIN="$("$ROOT/mise" exec fish@"$FISH_VERSION" -- which fish)"
+  FZF_BIN="$("$ROOT/mise" which fzf)"
   CHEZMOI_BIN="$("$ROOT/mise" which chezmoi)"
   TEST_HOME="$BATS_TEST_TMPDIR/home"
   TEST_XDG_CONFIG_HOME="$BATS_TEST_TMPDIR/config"
@@ -44,6 +45,7 @@ setup() {
   cp -Rf "$FISH_SOURCE/completions" "$TEST_CONFIG/"
 
   cp -f "$FIXTURES/homebrew-bin/"* "$TEST_HOMEBREW_PATH/"
+  ln -s "$FZF_BIN" "$TEST_HOMEBREW_PATH/fzf"
   cp -f "$FIXTURES/home-bin/"* "$TEST_HOME/bin/"
   cp -f "$FIXTURES/mise-prefix-bin/"* "$TEST_MISE_PREFIX/bin/"
   cp -f "$FIXTURES/shims/"* "$TEST_HOME/.local/share/mise/shims/"
@@ -280,6 +282,25 @@ assert_single_interactive_activation() {
   run fish_run -i "$FIXTURES/checks/bindings.fish"
 
   [[ "$status" -eq 0 ]]
+  [[ -z "$output" ]]
+}
+
+@test "non-interactive Fish does not initialize fzf or require its executable" {
+  rm -f "$TEST_HOMEBREW_PATH/fzf"
+
+  run fish_run -c 'functions -q fzf-file-widget; and exit 1; exit 0'
+
+  [[ "$status" -eq 0 ]]
+  [[ -z "$output" ]]
+}
+
+@test "missing fzf reports the error and preserves Atuin bindings" {
+  rm -f "$TEST_HOMEBREW_PATH/fzf"
+
+  run fish_run -i -c 'functions -q fzf-file-widget; and exit 1; bind \cr | string match -q "*_atuin_search*"; or exit 1; bind -M insert \cr | string match -q "*_atuin_search*"'
+
+  [[ "$status" -eq 0 ]]
+  [[ "$output" == 'fzf: executable not found; Fish key bindings were not initialized' ]]
 }
 
 @test "vendor mask, removed snippets, README, and fish_variables state remain correct" {
