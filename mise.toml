@@ -1,4 +1,5 @@
 [tools]
+atuin = "18.26.0"
 bats = "1.14.0"
 beads = "1.3.4"
 chezmoi = "2.74.2"

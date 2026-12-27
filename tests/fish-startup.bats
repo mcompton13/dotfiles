@@ -11,6 +11,7 @@ setup() {
   FIXTURES="$BATS_TEST_DIRNAME/fixtures/fish-startup"
   FISH_BIN="$("$ROOT/mise" exec fish@"$FISH_VERSION" -- which fish)"
   FZF_BIN="$("$ROOT/mise" which fzf)"
+  ATUIN_BIN="$("$ROOT/mise" which atuin)"
   CHEZMOI_BIN="$("$ROOT/mise" which chezmoi)"
   TEST_HOME="$BATS_TEST_TMPDIR/home"
   TEST_XDG_CONFIG_HOME="$BATS_TEST_TMPDIR/config"
@@ -46,6 +47,7 @@ setup() {
 
   cp -f "$FIXTURES/homebrew-bin/"* "$TEST_HOMEBREW_PATH/"
   ln -s "$FZF_BIN" "$TEST_HOMEBREW_PATH/fzf"
+  ln -s "$ATUIN_BIN" "$TEST_HOMEBREW_PATH/atuin"
   cp -f "$FIXTURES/home-bin/"* "$TEST_HOME/bin/"
   cp -f "$FIXTURES/mise-prefix-bin/"* "$TEST_MISE_PREFIX/bin/"
   cp -f "$FIXTURES/shims/"* "$TEST_HOME/.local/share/mise/shims/"
@@ -134,8 +136,7 @@ assert_single_interactive_activation() {
   assert_event_before 'orbstack-init' 'baseline-complete'
   assert_event_before 'baseline-complete' 'mise:activate fish'
   assert_event_before 'mise:activate fish' 'mise-complete'
-  assert_event_before 'mise-complete' 'atuin:uuid'
-  assert_event_before 'atuin:uuid' 'ordinary-complete'
+  assert_event_before 'mise-complete' 'ordinary-complete'
   assert_single_interactive_activation
 }
 
@@ -279,10 +280,35 @@ assert_single_interactive_activation() {
 }
 
 @test "vi, Atuin, and fzf bindings remain active" {
-  run fish_run -i "$FIXTURES/checks/bindings.fish"
+  bats_require_minimum_version 1.5.0
+  run --separate-stderr fish_run -i "$FIXTURES/checks/bindings.fish"
+
+  [[ "$status" -eq 0 ]] || {
+    printf 'Fish bindings check failed (status %s):\n%s\n%s\n' \
+      "$status" "$stderr" "$output" >&2
+    return 1
+  }
+  # Interactive initialization emits cursor-control sequences on stdout.
+  [[ -z "$stderr" ]]
+}
+
+@test "the bindings assertion reports the key map and actual binding on failure" {
+  # Fish, not the enclosing Bash test, expands argv.
+  # shellcheck disable=SC2016
+  run fish_run -i -c 'bind -M insert \cr backward-char; source "$argv[1]"' \
+    "$FIXTURES/checks/bindings.fish"
+
+  [[ "$status" -ne 0 ]]
+  [[ "$output" == *"Expected _atuin_search for "*" in insert key map; got:"* ]]
+  [[ "$output" == *backward-char* ]]
+}
+
+@test "Atuin records history except in private mode" {
+  # Fish, not the enclosing Bash test, expands the variables in this command.
+  # shellcheck disable=SC2016
+  run fish_run -i -c 'set -g fish_private_mode 1; _atuin_preexec private-mode-sentinel; test -z "$ATUIN_HISTORY_ID"; or exit 1; set -e fish_private_mode; _atuin_preexec history-recording-sentinel; test -n "$ATUIN_HISTORY_ID"'
 
   [[ "$status" -eq 0 ]]
-  [[ -z "$output" ]]
 }
 
 @test "non-interactive Fish does not initialize fzf or require its executable" {
