@@ -1,8 +1,0 @@
-<application>
-  <component name="CommonFeedbackSurveyService"><![CDATA[{
-  "feedbackSurveyToNumberNotificationShows": {
-    "new_terminal": 1,
-    "reworked_terminal": 1
-  }
-}]]></component>
-</application>

@@ -4,6 +4,8 @@
 **/*~
 **/*.md
 
+**/__pycache__/**
+
 # Never manage: contains secrets or machine-specific state
 .config/fish/fish_variables
 Library/Application Support/Syncthing/config.xml
@@ -11,3 +13,31 @@ Library/Containers/com.microsoft.teams2/**/app_settings.json
 
 # IntelliJ caches and machine state (dot-aoh.1)
 Library/Application Support/JetBrains/*/options/{vcs-inputs,mavenIndicesState,other,vim_settings_local,trusted-paths,recentProjects}.xml
+
+# IntelliJ search, operation, and bundled-template history (dot-aoh.2)
+Library/Application Support/JetBrains/*/options/{baseRefactoring,customization,find,findUsages,git_toolbox_branches,print,templates,usageView}.xml
+
+# IntelliJ feedback, onboarding, migration, and plugin release-note state (dot-aoh.2)
+Library/Application Support/JetBrains/*/options/{AIOnboardingPromoWindowAdvisor,CommonFeedbackSurveyService,ConversationToolStoreService,DontShowAgainFeedbackService,GitLink,McpToolsStoreService,PyCharmCEFeedbackService,contributorSummary,full.line,github-copilot.local,gitlab,ide-features-trainer,ide.general.local,jupyter-settings-v2,k2-feedback,log-categories,pycharm-job-survey-service,qodana,rust.feedback,settingsSync,settingsSyncLocal,textmate,toolWindowRegistration,web-types-npm-loader}.xml
+
+# IntelliJ machine-local paths, SDKs, databases, and discovered defaults (dot-aoh.2)
+Library/Application Support/JetBrains/*/options/{console-font,csvSettings,databaseDrivers,databaseSettings,docker-tools,IntelliLang,javaRuleManager,keymapFlags,kubernetes-settings,nodejs,path.macros,proxy.settings,pySdk,remote-servers}.xml
+
+# IntelliJ generated indexes and data-view state (dot-aoh.2)
+Library/Application Support/JetBrains/*/options/{applicationLibraries,dataViewsSettings}.xml
+
+# IntelliJ private work-repository style and spellchecker data (dot-aoh.2)
+Library/Application Support/JetBrains/*/codestyles/*.xml
+Library/Application Support/JetBrains/*/options/{code.style.schemes,project.default,spellchecker-dictionary}.xml
+
+# IntelliJ local projects, workspaces, statistics, and plugin/runtime state (dot-aoh.2)
+Library/Application Support/JetBrains/*/{workspace,workspaces,plugins,scratches,shelf}/**
+Library/Application Support/JetBrains/*/options/{CommandCompletion,EventLogAllowedList,WorktreeSettings,actionSummary,dailyLocalStatistics,data_source_mapping,externally-opened-files,features.usage.statistics,inline.factors.completion,jdk.table,kotlin-onboarding,lightEdit,mavenIndicesState,pluginFreezes,pluginUpdateSources,profilerRunConfigurations,projectView,recentProjects,systemPythonService,trusted-paths,updates,usage.statistics,window.state}.xml
+Library/Application Support/JetBrains/*/options/{air*,agent*,llm*,mcp*,Mcp*}.xml
+
+# IntelliJ plugin enablement, which is local state (dot-aoh.2)
+Library/Application Support/JetBrains/*/disabled_plugins.txt
+
+# IntelliJ preferences intentionally deferred to separate reviews (dot-aoh.2)
+Library/Application Support/JetBrains/*/options/{GrepConsole,parameter.hints}.xml
+Library/Application Support/JetBrains/*/colors/_@user_Default.icls
