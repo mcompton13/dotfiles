@@ -1,0 +1,265 @@
+<application>
+  <component name="ToolWindowLayout"><![CDATA[{
+  "activeLayoutName": "Java Dev",
+  "layouts": {
+    "Java Dev": {
+      "v2": [
+        {
+          "id": "Merge Requests",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "Backup and Sync History",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "Pull Requests",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "Learn",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "Project",
+          "order": 0,
+          "contentUiType": "COMBO",
+          "weight": 0.25694445
+        },
+        {
+          "id": "Commit",
+          "order": 1,
+          "weight": 0.25694445
+        },
+        {
+          "id": "Bookmarks",
+          "order": 2,
+          "weight": 0.25694445,
+          "isSplit": true
+        },
+        {
+          "id": "Structure",
+          "order": 3,
+          "weight": 0.25,
+          "isSplit": true
+        },
+        {
+          "id": "Maven",
+          "order": 4,
+          "weight": 0.3302778,
+          "isSplit": true
+        },
+        {
+          "id": "GitHub Copilot Chat",
+          "order": 5,
+          "weight": 0.3304961,
+          "isSplit": true
+        },
+        {
+          "id": "Mise",
+          "order": 6,
+          "weight": 0.3304961,
+          "isSplit": true
+        },
+        {
+          "id": "Welcome to SonarQube for IDE",
+          "order": 7,
+          "isShowStripeButton": false
+        },
+        {
+          "id": "Database Changes",
+          "anchor": "BOTTOM",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "TypeScript",
+          "anchor": "BOTTOM",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "Profiler",
+          "anchor": "BOTTOM",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "GitHub Copilot MCP Log",
+          "anchor": "BOTTOM",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "TODO",
+          "anchor": "BOTTOM",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "File Transfer",
+          "anchor": "BOTTOM",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "HfCacheToolWindow",
+          "anchor": "BOTTOM",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "Notifications",
+          "order": 0,
+          "anchor": "BOTTOM",
+          "weight": 0.33022222
+        },
+        {
+          "id": "Version Control",
+          "order": 1,
+          "anchor": "BOTTOM",
+          "weight": 0.51600003
+        },
+        {
+          "id": "Problems",
+          "order": 2,
+          "anchor": "BOTTOM"
+        },
+        {
+          "id": "Problems View",
+          "order": 3,
+          "anchor": "BOTTOM"
+        },
+        {
+          "id": "Terminal",
+          "order": 4,
+          "anchor": "BOTTOM",
+          "weight": 0.51600003
+        },
+        {
+          "id": "Services",
+          "order": 5,
+          "anchor": "BOTTOM",
+          "weight": 0.33022222
+        },
+        {
+          "id": "Run",
+          "order": 6,
+          "anchor": "BOTTOM",
+          "isShowStripeButton": false,
+          "weight": 0.33022222
+        },
+        {
+          "id": "Build",
+          "order": 7,
+          "anchor": "BOTTOM",
+          "weight": 0.33022222
+        },
+        {
+          "id": "Database",
+          "order": 8,
+          "anchor": "BOTTOM",
+          "weight": 0.33022222
+        },
+        {
+          "id": "SonarQube for IDE",
+          "order": 9,
+          "anchor": "BOTTOM",
+          "isShowStripeButton": false,
+          "weight": 0.3303502
+        },
+        {
+          "id": "Find",
+          "order": 10,
+          "anchor": "BOTTOM",
+          "isShowStripeButton": false,
+          "weight": 0.3303502
+        },
+        {
+          "id": "Plots",
+          "anchor": "RIGHT",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "Endpoints",
+          "anchor": "RIGHT",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "documentation.v2",
+          "anchor": "RIGHT",
+          "isShowStripeButton": false,
+          "isSplit": true
+        },
+        {
+          "id": "Beans",
+          "anchor": "RIGHT",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "SciView",
+          "anchor": "RIGHT",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "Jupyter Variables",
+          "anchor": "RIGHT",
+          "isShowStripeButton": false,
+          "isSplit": true
+        },
+        {
+          "id": "AIAssistant",
+          "order": 0,
+          "anchor": "RIGHT",
+          "isShowStripeButton": false,
+          "weight": 0.3302778
+        },
+        {
+          "id": "Gradle",
+          "order": 1,
+          "anchor": "RIGHT",
+          "weight": 0.25
+        },
+        {
+          "id": "Python Console",
+          "order": 2,
+          "anchor": "RIGHT",
+          "isShowStripeButton": false,
+          "weight": 0.3302778
+        },
+        {
+          "id": "JBang",
+          "order": 3,
+          "anchor": "RIGHT",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "github.copilotToolWindow",
+          "order": 4,
+          "anchor": "RIGHT",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "Python Packages",
+          "order": 5,
+          "anchor": "RIGHT",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "GitHub Coding Agent Jobs",
+          "order": 6,
+          "anchor": "RIGHT",
+          "isShowStripeButton": false
+        },
+        {
+          "id": "Coverage",
+          "order": 7,
+          "anchor": "RIGHT",
+          "isShowStripeButton": false,
+          "weight": 0.3304961,
+          "isSplit": true
+        }
+      ],
+      "unifiedWeights": {
+        "top": 0.33,
+        "left": 0.3304961,
+        "bottom": 0.33022222,
+        "right": 0.3304961
+      }
+    }
+  }
+}]]></component>
+</application>

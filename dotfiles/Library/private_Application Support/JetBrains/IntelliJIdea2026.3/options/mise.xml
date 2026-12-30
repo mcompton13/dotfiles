@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<application>
+  <component name="com.github.l34130.mise.settings.MiseApplicationSettings">
+    <option name="executablePath" value="$USER_HOME$/bin/mise"/>
+  </component>
+</application>
