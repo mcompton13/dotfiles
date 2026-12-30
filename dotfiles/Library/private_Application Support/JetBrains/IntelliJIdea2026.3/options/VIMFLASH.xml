@@ -1,0 +1,12 @@
+<application>
+  <component name="VIMFLASH">
+    <option name="autoJumpWhenSingle" value="true" />
+    <option name="labelBg" value="-265785" />
+    <option name="labelFg" value="-14868447" />
+    <option name="labelHitBg" value="-265785" />
+    <option name="matchBg" value="-344785" />
+    <option name="matchFg" value="-14868447" />
+    <option name="matchNearestBg" value="-98279" />
+    <option name="matchNearestFg" value="-14868447" />
+  </component>
+</application>

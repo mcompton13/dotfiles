@@ -1,0 +1,16 @@
+<keymap version="1" name="macOS copy" parent="Mac OS X 10.5+">
+  <action id="ActivateBookmarksToolWindow" />
+  <action id="EditorSplitLine" />
+  <action id="GotoDeclaration">
+    <mouse-shortcut keystroke="meta button1" />
+    <mouse-shortcut keystroke="Force touch" />
+    <mouse-shortcut keystroke="button2" />
+    <keyboard-shortcut first-keystroke="ctrl alt enter" />
+    <mouse-shortcut keystroke="control alt button1" />
+    <keyboard-shortcut first-keystroke="meta enter" />
+  </action>
+  <action id="RunAnything" />
+  <action id="Terminal.ClearBuffer" />
+  <action id="Terminal.Escape" />
+  <action id="Terminal.SwitchFocusToEditor" />
+</keymap>
