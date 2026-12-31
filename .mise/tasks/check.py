@@ -30,6 +30,8 @@ def check_temporary_home(repo: Path, home: Path) -> None:
         str(home),
         "apply",
     ]
+    # The modify_ scripts need the interpreter from .chezmoi.toml.tmpl.
+    run_in_home(command[:-1] + ["init"], home)
     run_in_home(command + ["--force", str(preferences)], home)
     first_apply = preferences.read_bytes()
     run_in_home(command + ["--force", str(preferences)], home)
@@ -62,7 +64,17 @@ def seed_preferences(home: Path) -> Path:
 
 
 def run_in_home(command: list[str], home: Path) -> None:
-    subprocess.run(command, env={**os.environ, "HOME": str(home)}, check=True)
+    subprocess.run(command, env={**os.environ, "HOME": str(home), **mise_directories()}, check=True)
+
+
+def mise_directories() -> dict[str, str]:
+    # Keep installed tools visible to the modify_ scripts under the temporary HOME.
+    home = Path.home()
+    return {
+        "MISE_DATA_DIR": os.environ.get("MISE_DATA_DIR", str(home / ".local/share/mise")),
+        "MISE_CACHE_DIR": os.environ.get("MISE_CACHE_DIR", str(home / "Library/Caches/mise")),
+        "MISE_STATE_DIR": os.environ.get("MISE_STATE_DIR", str(home / ".local/state/mise")),
+    }
 
 
 def verify_preferences(preferences: object) -> None:

@@ -1,0 +1,15 @@
+<application>
+  <component name="EditorSettings">
+    <option name="LINE_NUMERATION" value="ABSOLUTE"/>
+    <option name="UNMANAGED" value="kept"/>
+  </component>
+  <component name="InlayHintsSettings">
+    <option name="enabled" value="false"/>
+  </component>
+  <component name="TodoConfiguration">
+    <pattern icon="default" pattern="\btodo\b">
+      <option name="FOREGROUND" value="1d2021"/>
+    </pattern>
+    <pattern icon="default" pattern="\bnote\b:?"/>
+  </component>
+</application>

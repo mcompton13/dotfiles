@@ -1,0 +1,28 @@
+{{- $repo := dir .chezmoi.sourceDir }}
+# textconv only changes what `chezmoi diff` displays; status and apply are unaffected.
+
+[interpreters.py]
+command = "env"
+# Chezmoi runs modify_ scripts from a temporary path and arbitrary cwd; keep imports and mise tool resolution repo-local.
+args = [{{ printf "PYTHONPATH=%s" (joinPath $repo "tools") | quote }}, {{ joinPath $repo "mise" | quote }}, "--cd", {{ $repo | quote }}, "exec", "--", "uv", "run", "--locked", "python"]
+
+[[textconv]]
+    pattern = "**/*.plist"
+    command = "plutil"
+    args = ["-convert", "xml1", "-o", "-", "-"]
+
+#[[textconv]]
+#    pattern = "**/*.json"
+#    command = "jq"
+#    args = [ ]
+
+[[textconv]]
+    pattern = "**/Brave-Browser/**/Preferences"
+    command = "jq"
+    args = [ ]
+
+[[textconv]]
+    pattern = "**/JetBrains/IntelliJIdea*/**/*.{xml,icls}"
+    command = "env"
+    # This is just to run the intellij_settings.normalize py script via `uv` via `mise` via `env`
+    args = [{{ printf "PYTHONPATH=%s" (joinPath $repo "tools") | quote }}, {{ joinPath $repo "mise" | quote }}, "--cd", {{ $repo | quote }}, "exec", "--", "uv", "run", "--locked", "python", "-m", "intellij_settings.normalize"]

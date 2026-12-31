@@ -1,0 +1,15 @@
+<application>
+  <component name="RunnerLayoutSettings">
+    <runner id="Debug">
+      <ViewImpl>
+        <option name="ID" value="ConsoleContent"/>
+        <option name="placeInGrid" value="right"/>
+        <option name="weight" value="0.5"/>
+      </ViewImpl>
+      <TabImpl>
+        <option name="leftProportion" value="0.25"/>
+      </TabImpl>
+    </runner>
+    <runner id="Unmanaged"/>
+  </component>
+</application>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<application>
+  <component name="EditorSettings">
+    <option name="LINE_NUMERATION" value="HYBRID"/>
+    <option name="UNMANAGED" value="kept"/>
+    <option name="languageBreadcrumbsMap">
+      <map>
+        <entry key="JAVA" value="true"/>
+      </map>
+    </option>
+    <option name="IS_ENSURE_NEWLINE_AT_EOF" value="true"/>
+    <option name="REMOVE_TRAILING_BLANK_LINES" value="true"/>
+    <option name="IS_WHITESPACES_SHOWN" value="true"/>
+    <option name="IS_LEADING_WHITESPACES_SHOWN" value="false"/>
+    <option name="IS_INNER_WHITESPACES_SHOWN" value="false"/>
+    <option name="ADDITIONAL_PAGE_AT_BOTTOM" value="true"/>
+  </component>
+  <component name="InlayHintsSettings"/>
+  <component name="TodoConfiguration">
+    <pattern icon="question" pattern="\btodo\b.*">
+      <option name="FOREGROUND" value="1d2021"/>
+    </pattern>
+    <pattern icon="default" pattern="\bnote\b:?"/>
+    <pattern pattern="\bfixme\b.*" icon="important"/>
+    <pattern pattern="\bmatt\b.*" icon="important" useCustomColors="true">
+      <option name="FOREGROUND" value="fb4934"/>
+      <option name="FONT_TYPE" value="2"/>
+      <option name="ERROR_STRIPE_COLOR" value="fb4934"/>
+    </pattern>
+    <pattern pattern="\bxxx\b.*"/>
+  </component>
+  <component name="CodeInsightSettings">
+    <option name="ADD_UNAMBIGIOUS_IMPORTS_ON_THE_FLY" value="true"/>
+  </component>
+  <component name="DaemonCodeAnalyzerSettings">
+    <option name="AUTOREPARSE_DELAY" value="0"/>
+  </component>
+  <component name="JavaCodeFoldingSettings">
+    <option name="collapseAccessors" value="true"/>
+  </component>
+  <component name="CodeVisionSettings">
+    <option name="enabled" value="false"/>
+    <option name="defaultPosition" value="Right"/>
+    <option name="codeVisionGroupToPosition">
+      <map>
+        <entry key="change.signature" value="Default"/>
+        <entry key="component.usage" value="Default"/>
+        <entry key="inheritors" value="Default"/>
+        <entry key="problems" value="Default"/>
+        <entry key="python.web.structure" value="Default"/>
+        <entry key="references" value="Default"/>
+        <entry key="rename" value="Default"/>
+        <entry key="vcs.code.vision" value="Default"/>
+      </map>
+    </option>
+  </component>
+</application>

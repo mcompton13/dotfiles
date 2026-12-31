@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<application>
+  <component name="TextDiffSettings">
+    <option name="PLACES_MAP">
+      <entry key="Default">
+        <PlaceSettings>
+          <option name="IGNORE_POLICY" value="TRIM_WHITESPACES"/>
+          <option name="SHOW_WHITESPACES" value="true"/>
+        </PlaceSettings>
+      </entry>
+    </option>
+  </component>
+</application>
