@@ -1,1 +1,186 @@
-inoremap <C-]> <ESC>
+" ==============================================================================
+" General
+" ==============================================================================
+
+" Keep this first: <leader> mappings use the leader set when they are defined.
+let mapleader=" "
+nnoremap <Space> <Nop>
+
+" increase the timeoutlen (default: 1000), don't add space around the equal sign
+set timeoutlen=40000
+
+" Show current vim mode
+set showmode
+set visualbell
+
+" Keep context lines and columns around the cursor
+set scrolloff=4
+set sidescrolloff=4
+
+" Restore the original VIM mode after refactoring
+set idearefactormode=keep
+
+" ==============================================================================
+" Plugins (vim-flash mappings are under Navigation)
+" ==============================================================================
+
+set commentary
+set matchit
+
+set anyobject
+" Text object keys, chosen to match mini.ai in LazyVim: e = subword, g = document
+let g:anyobject_map_anysubword = "e"
+let g:anyobject_map_anydocument = "g"
+
+set highlightedyank
+let g:highlightedyank_highlight_color = "rgba(254, 128, 25, 255)"
+let g:highlightedyank_highlight_foreground_color = "rgba(29, 32, 33, 255)"
+
+set which-key
+let g:WhichKey_ShowVimActions = "true"
+
+" ==============================================================================
+" Search
+" ==============================================================================
+
+" Search as characters are entered
+set incsearch
+" Highlight search results
+set hlsearch
+" If a pattern contains an uppercase letter, searching is case sensitive,
+" otherwise, it is not.
+set ignorecase
+set smartcase
+
+" Clear search highlight with escape
+nnoremap <Esc> :noh<CR><Esc>
+
+" ==============================================================================
+" Editing and clipboard
+" ==============================================================================
+
+" Fix for Copilot plugin text box to add new lines instead of submitting prompt
+inoremap <S-CR> <C-r>="\n"<CR><Down><Home><C-o>==
+
+" Replace text without yanking deleted text
+vmap <leader>d "_dP
+
+" Delete without yanking
+nmap <leader>d "_d
+nmap <leader>D "_d$
+
+" Change without yanking
+nmap <leader>c "_c
+nmap <leader>C "_C
+
+" Yank to OS clipboard
+nmap <leader>y "*y
+vmap <leader>y "*y
+nmap <leader>Y "*y$
+vmap <leader>Y "*y$
+
+" Paste from OS clipboard
+nmap <leader>p "*p
+nmap <leader>P "*P
+
+" ==============================================================================
+" Navigation: splits and tabs
+" ==============================================================================
+
+" Move between splits with Ctrl and h/j/k/l
+nmap <C-h> <C-w>h
+nmap <C-j> <C-w>j
+nmap <C-k> <C-w>k
+nmap <C-l> <C-w>l
+
+" Change selected tabs
+nmap H <Action>(PreviousTab)
+nmap L <Action>(NextTab)
+
+" ==============================================================================
+" Navigation: vim-flash
+" ==============================================================================
+
+nmap <CR> <Action>(flash.search)
+xmap <CR> <Action>(flash.search)
+xmap gj <Action>(flash.search)
+xmap gs <Action>(flash.search)
+
+" Enhance vim f (find for char in characters to the right of the current cursor)
+nmap f <Action>(flash.find)
+xmap f <Action>(flash.find)
+" Enhance vim F (find for char in characters to the left of the current cursor)
+nmap F <Action>(flash.find_backward)
+xmap F <Action>(flash.find_backward)
+" Enhance vim t (till for char in characters to the right of the current cursor)
+nmap t <Action>(flash.till)
+xmap t <Action>(flash.till)
+" Enhance vim T (till for char in characters to the left of the current cursor)
+nmap T <Action>(flash.till_backward)
+xmap T <Action>(flash.till_backward)
+
+" Enhance vim ; (Repeat the last f/F/t/T search)
+nmap ; <Action>(flash.repeat)
+xmap ; <Action>(flash.repeat)
+" Enhance vim , (Repeat the last f/F/t/T search backward)
+nmap , <Action>(flash.repeat_backward)
+xmap , <Action>(flash.repeat_backward)
+
+" Remote operator (after pressing an operator like d, use r to pick target line remotely)
+omap r <Action>(flash.remote)
+
+" ==============================================================================
+" Inlay hints and inline blame: hidden while inserting, shown otherwise
+" ==============================================================================
+
+" A manual toggle lasts only until the next mode transition.
+nnoremap <leader>b :<C-u>call ToggleInlineBlame()<CR>
+nnoremap <leader>h :<C-u>call ToggleInlayHints()<CR>
+
+augroup blameAndHints
+  autocmd!
+  autocmd InsertEnter * call HideBlameAndHints()
+  autocmd InsertLeave * call ShowBlameAndHints()
+augroup END
+
+function! HideBlameAndHints()
+  " InsertEnter runs while IdeaVim is still in Normal mode. After any IDE
+  " action, IdeaVim moves a Normal-mode caret back from the end of the line,
+  " which leaves A/o/O one character short. 'onemore' permits that position.
+  " Workaround for https://youtrack.jetbrains.com/issue/VIM-4400
+  set virtualedit=onemore
+  call SetInlineBlame(0)
+  call SetInlayHints(0)
+  set virtualedit=
+endfunction
+
+function! ShowBlameAndHints()
+  call SetInlineBlame(1)
+  call SetInlayHints(1)
+endfunction
+
+function! ToggleInlineBlame()
+  call SetInlineBlame(!g:inline_blame_enabled)
+endfunction
+
+function! ToggleInlayHints()
+  call SetInlayHints(!g:inlay_hints_enabled)
+endfunction
+
+" These IntelliJ actions are toggles, so keep their state with our mappings.
+let g:inline_blame_enabled = 1
+let g:inlay_hints_enabled = 1
+
+function! SetInlineBlame(enabled)
+  if a:enabled != g:inline_blame_enabled
+    action GitToolBox.ShowInlineBlame
+    let g:inline_blame_enabled = a:enabled
+  endif
+endfunction
+
+function! SetInlayHints(enabled)
+  if a:enabled != g:inlay_hints_enabled
+    action ToggleInlayHintsGloballyAction
+    let g:inlay_hints_enabled = a:enabled
+  endif
+endfunction
