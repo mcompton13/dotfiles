@@ -43,6 +43,10 @@ run = "./mise run lint --quiet --github-annotations"
 description = "Format shell scripts with hk"
 run = "hk fix --all --step shfmt"
 
+[tasks.clean]
+description = "Remove generated caches in out/"
+run = "rm -rfv out"
+
 [tasks.setup-hooks]
 description = "Point git at the tracked hooks in .beads/hooks (once per clone)"
 run = "git config core.hooksPath .beads/hooks"
