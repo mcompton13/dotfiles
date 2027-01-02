@@ -1,4 +1,4 @@
-from __future__ import annotations
+"""Tests that render the tracked Starship prompt configuration."""
 
 import json
 import os
