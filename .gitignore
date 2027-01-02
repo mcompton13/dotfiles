@@ -17,3 +17,6 @@ __pycache__/
 .beads-credential-key
 .beads/proxieddb/
 .beads/interactions.jsonl
+
+# Compiled tool caches, e.g. the Vim grammar for vimscript_lint.py
+out/

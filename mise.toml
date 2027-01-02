@@ -16,12 +16,15 @@ python = "3.15.2"
 ruff = "0.17.7"
 shellcheck = "0.11.0"
 shfmt = "3.14.1"
+tree-sitter = "0.27.3"
+tree-sitter-vim = { version = "0.8.1", asset_pattern = "tree-sitter-vim.tar.gz" }
 uv = "0.13.10"
 
 [tool_alias]
 beads = "aqua:gastownhall/beads"
 fish = "aqua:fish-shell/fish-shell"
 libxml2 = "conda:libxml2"
+tree-sitter-vim = "github:tree-sitter-grammars/tree-sitter-vim"
 
 [env]
 # Tracked here with the other versions; installed on demand by `mise exec`, not by `mise install`.
