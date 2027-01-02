@@ -259,7 +259,7 @@ def test_git_status_shows_ahead_behind_diverged_and_synchronized_states(
     starship.git("-C", str(repo), "push", "origin", "main")
     synchronized = starship.module("git_status", cwd=repo)
     starship.assert_clean(synchronized)
-    assert not re.search(r"↑|↓|⇕", starship.visible(synchronized.stdout))
+    assert not re.search(r"[↑↓⇕]", starship.visible(synchronized.stdout))
 
 
 def test_git_state_appears_during_deterministic_merge_conflict(
